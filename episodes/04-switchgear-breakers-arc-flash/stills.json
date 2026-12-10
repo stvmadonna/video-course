@@ -1,0 +1,8 @@
+[
+  {"at": "s05+8", "name": "lineup-main-bus-feeders"},
+  {"at": "s09+9", "name": "lineup-breaker-racked-out"},
+  {"at": "s12+5", "name": "faults-breaker-fails-main-trips"},
+  {"at": "s18+4", "name": "arc-flash-boundary-and-label"},
+  {"at": "s23+5", "name": "safe-work-test-for-absence-of-voltage"},
+  {"at": "s26+4", "name": "checks-hot-lug-against-its-twins"}
+]
