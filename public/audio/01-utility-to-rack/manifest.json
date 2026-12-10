@@ -1,0 +1,260 @@
+{
+  "s01": {
+    "hash": "fe3fd29f3d0417b0",
+    "provider": "piper",
+    "voice": "en_US-ryan-high",
+    "text": "When the utility fails, the office lights may blink. The servers never notice."
+  },
+  "s02": {
+    "hash": "65c67e3066678c36",
+    "provider": "piper",
+    "voice": "en_US-ryan-high",
+    "text": "That isn't luck. It's a chain of equipment between the power company and the rack, and every link has one job."
+  },
+  "s03": {
+    "hash": "4c03d87f360f9daf",
+    "provider": "piper",
+    "voice": "en_US-ryan-high",
+    "text": "Let's walk it, then cut the power and watch."
+  },
+  "s04": {
+    "hash": "3c181140f0ed3217",
+    "provider": "piper",
+    "voice": "en_US-ryan-high",
+    "text": "Power arrives from the utility at medium voltage, typically 12 to 35 kilovolts."
+  },
+  "s05": {
+    "hash": "e913be6480383183",
+    "provider": "piper",
+    "voice": "en_US-ryan-high",
+    "text": "A transformer steps it down, typically to 480 volts. Less voltage means far more current, so everything downstream is built heavy."
+  },
+  "s06": {
+    "hash": "cbe64b7472c44223",
+    "provider": "piper",
+    "voice": "en_US-ryan-high",
+    "text": "First stop inside is the service switchgear. Its main breaker can cut the building off from the utility; its feeders split the power up."
+  },
+  "s07": {
+    "hash": "a03785c867365edc",
+    "provider": "piper",
+    "voice": "en_US-ryan-high",
+    "text": "Next is the transfer point, where the generators join and the building chooses between utility power and its own."
+  },
+  "s08": {
+    "hash": "5ed3cea3de95c2d5",
+    "provider": "piper",
+    "voice": "en_US-ryan-high",
+    "text": "After it, distribution switchgear, or a switchboard, shares the power out again: to the UPS and to the cooling plant."
+  },
+  "s09": {
+    "hash": "f62da4785c4ac02f",
+    "provider": "piper",
+    "voice": "en_US-ryan-high",
+    "text": "The UPS, the uninterruptible power supply, has three parts. A rectifier turns incoming AC into DC."
+  },
+  "s10": {
+    "hash": "558d3025c52907d9",
+    "provider": "piper",
+    "voice": "en_US-ryan-high",
+    "text": "Batteries sit on that DC bus, always charged. An inverter builds fresh AC for the load."
+  },
+  "s11": {
+    "hash": "cfe02ff103e02708",
+    "provider": "piper",
+    "voice": "en_US-ryan-high",
+    "text": "The servers always run from the inverter, so when the input dies there is nothing to switch."
+  },
+  "s12": {
+    "hash": "fda282ebca458148",
+    "provider": "piper",
+    "voice": "en_US-ryan-high",
+    "text": "Next is a PDU, a power distribution unit. Its transformer steps the voltage down for the racks."
+  },
+  "s13": {
+    "hash": "eabde573ab0662cd",
+    "provider": "piper",
+    "voice": "en_US-ryan-high",
+    "text": "Branch circuits leave from breaker panels in the PDU, from a remote power panel, an RPP, or from tap boxes on a busway."
+  },
+  "s14": {
+    "hash": "9437f54f16f2e80c",
+    "provider": "piper",
+    "voice": "en_US-ryan-high",
+    "text": "Each rack has two rack PDUs, the tall strips at the back: one from side A, one from side B."
+  },
+  "s15": {
+    "hash": "5cc36aac95436051",
+    "provider": "piper",
+    "voice": "en_US-ryan-high",
+    "text": "Every server has two power supplies, one on each. Lose a whole side, and the other carries on alone."
+  },
+  "s16": {
+    "hash": "1e5475dcc3ae9e19",
+    "provider": "piper",
+    "voice": "en_US-ryan-high",
+    "text": "Back to the transfer point. Sites build it in different ways."
+  },
+  "s17": {
+    "hash": "187d1b61fa6b68e6",
+    "provider": "piper",
+    "voice": "en_US-ryan-high",
+    "text": "Most have switchgear on both sides of it."
+  },
+  "s18": {
+    "hash": "173e99a33d047e97",
+    "provider": "piper",
+    "voice": "en_US-ryan-high",
+    "text": "Upstream, service switchgear feeds an automatic transfer switch, an ATS. Downstream, the ATS feeds distribution switchgear."
+  },
+  "s19": {
+    "hash": "f3a6341cadd4915c",
+    "provider": "piper",
+    "voice": "en_US-ryan-high",
+    "text": "The ATS is one cabinet with one moving part: contacts that rest on the utility or on the generator."
+  },
+  "s20": {
+    "hash": "fe53f86f264ab166",
+    "provider": "piper",
+    "voice": "en_US-ryan-high",
+    "text": "Big sites often have no separate ATS. Inside the switchgear, a utility breaker opens and a generator breaker closes, under an automatic controller."
+  },
+  "s21": {
+    "hash": "7afd3f9645387df7",
+    "provider": "piper",
+    "voice": "en_US-ryan-high",
+    "text": "This is one common layout, not every site's design. The site's one-line diagram is the authority."
+  },
+  "s22": {
+    "hash": "7e54d5c813016f42",
+    "provider": "piper",
+    "voice": "en_US-ryan-high",
+    "text": "Now cut the utility and watch the clock. These times are typical; real ones are site settings."
+  },
+  "s23": {
+    "hash": "d9ce8aae5960df31",
+    "provider": "piper",
+    "voice": "en_US-ryan-high",
+    "text": "At zero, the utility is gone. The UPS carries the load instantly from its batteries: no transfer, no gap."
+  },
+  "s24": {
+    "hash": "c4aa9712fc914403",
+    "provider": "piper",
+    "voice": "en_US-ryan-high",
+    "text": "The controller waits a moment to confirm it's a real outage, not a flicker, then sends the generators a start signal."
+  },
+  "s25": {
+    "hash": "fffebcf40d9f06df",
+    "provider": "piper",
+    "voice": "en_US-ryan-high",
+    "text": "The engines crank, fire, and reach speed and voltage in roughly ten seconds."
+  },
+  "s26": {
+    "hash": "f035eb2384826bee",
+    "provider": "piper",
+    "voice": "en_US-ryan-high",
+    "text": "Then the transfer happens, and everything downstream of it is on generator power."
+  },
+  "s27": {
+    "hash": "e67f1640286165fa",
+    "provider": "piper",
+    "voice": "en_US-ryan-high",
+    "text": "The UPS returns to its rectifier and recharges the batteries. Cooling, which was not on the UPS here, restarts."
+  },
+  "s28": {
+    "hash": "a8821df4e7549a35",
+    "provider": "piper",
+    "voice": "en_US-ryan-high",
+    "text": "When the utility returns, nothing moves yet. A retransfer timer runs first, typically several minutes, to prove the utility is stable."
+  },
+  "s29": {
+    "hash": "964ea84a9cde27ee",
+    "provider": "piper",
+    "voice": "en_US-ryan-high",
+    "text": "Only then does the load go back. The generators run unloaded a few minutes to cool down, then stop."
+  },
+  "s30": {
+    "hash": "04ff7adc47971602",
+    "provider": "piper",
+    "voice": "en_US-ryan-high",
+    "text": "So what does a technician check? Four things keep that sequence honest."
+  },
+  "s31": {
+    "hash": "0d43de15b7e13968",
+    "provider": "piper",
+    "voice": "en_US-ryan-high",
+    "text": "Generator runs under real load, because an engine that only idles proves little."
+  },
+  "s32": {
+    "hash": "7a1a031acd75c026",
+    "provider": "piper",
+    "voice": "en_US-ryan-high",
+    "text": "Transfer switch exercises, started from the switch itself, so the start signal and the transfer are proven together."
+  },
+  "s33": {
+    "hash": "2e6342c29409a410",
+    "provider": "piper",
+    "voice": "en_US-ryan-high",
+    "text": "UPS and battery tests, because a string is only as strong as its weakest block."
+  },
+  "s34": {
+    "hash": "32e52d5e9722f4d4",
+    "provider": "piper",
+    "voice": "en_US-ryan-high",
+    "text": "And infrared scans of lugs and breakers under load, to catch a loose connection while it's only warm."
+  },
+  "s35": {
+    "hash": "7ed6eaff15be3c17",
+    "provider": "piper",
+    "voice": "en_US-ryan-high",
+    "text": "One line to keep for an interview."
+  },
+  "s36": {
+    "hash": "aa6d3425a2bc5f2e",
+    "provider": "piper",
+    "voice": "en_US-ryan-high",
+    "text": "Everything downstream of the transfer point gets generator backup, and the UPS covers the gap."
+  },
+  "s37": {
+    "hash": "3cd063662ac774aa",
+    "provider": "piper",
+    "voice": "en_US-ryan-high",
+    "text": "Three questions. One: what carries the servers in the first seconds of an outage?"
+  },
+  "s38": {
+    "hash": "66a882d606ba241b",
+    "provider": "piper",
+    "voice": "en_US-ryan-high",
+    "text": "The UPS, from its batteries."
+  },
+  "s39": {
+    "hash": "9863389dc2cf02b1",
+    "provider": "piper",
+    "voice": "en_US-ryan-high",
+    "text": "Two: where do the generators join the path?"
+  },
+  "s40": {
+    "hash": "eb192f9dd904e66c",
+    "provider": "piper",
+    "voice": "en_US-ryan-high",
+    "text": "At the transfer point: an ATS, or a pair of breakers in the switchgear."
+  },
+  "s41": {
+    "hash": "954108109727a9ac",
+    "provider": "piper",
+    "voice": "en_US-ryan-high",
+    "text": "Three: why wait before going back to the utility?"
+  },
+  "s42": {
+    "hash": "62db77e13061d550",
+    "provider": "piper",
+    "voice": "en_US-ryan-high",
+    "text": "To be sure it is stable, so one outage does not become two."
+  },
+  "s43": {
+    "hash": "ad1637855d5a8a47",
+    "provider": "piper",
+    "voice": "en_US-ryan-high",
+    "text": "Next time: the generator, and what must go right in those ten seconds."
+  }
+}

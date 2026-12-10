@@ -1,7 +1,7 @@
 {
-  "mode": "animatic",
-  "wpm": 150,
-  "generated": "npm run timings",
+  "mode": "voice",
+  "voice": "en_US-ryan-high",
+  "generated": "npm run tts",
   "episode": "01-utility-to-rack",
   "title": "From the utility to the rack",
   "episodeNumber": 1,
@@ -11,7 +11,7 @@
   "titleCard": 4,
   "endCard": 3.5,
   "gap": 0.2,
-  "duration": 294.8,
+  "duration": 267.319,
   "words": 677,
   "chapters": [
     {
@@ -20,55 +20,55 @@
       "start": 4,
       "firstSegment": "s01",
       "lastSegment": "s03",
-      "end": 22.2
+      "end": 18.933
     },
     {
       "id": "the-path",
       "title": "The path",
-      "start": 22.2,
+      "start": 18.933,
       "firstSegment": "s04",
       "lastSegment": "s15",
-      "end": 115
+      "end": 104.317
     },
     {
       "id": "the-transfer-point",
       "title": "The transfer point",
-      "start": 115,
+      "start": 104.317,
       "firstSegment": "s16",
       "lastSegment": "s21",
-      "end": 153.8
+      "end": 143.635
     },
     {
       "id": "the-outage",
       "title": "The outage",
-      "start": 153.8,
+      "start": 143.635,
       "firstSegment": "s22",
       "lastSegment": "s29",
-      "end": 212.6
+      "end": 197.005
     },
     {
       "id": "what-a-tech-checks",
       "title": "What a tech checks",
-      "start": 212.6,
+      "start": 197.005,
       "firstSegment": "s30",
       "lastSegment": "s34",
-      "end": 244.4
+      "end": 224.231
     },
     {
       "id": "the-one-line",
       "title": "The one line",
-      "start": 244.4,
+      "start": 224.231,
       "firstSegment": "s35",
       "lastSegment": "s36",
-      "end": 254.2
+      "end": 232.685
     },
     {
       "id": "recap",
       "title": "Recap",
-      "start": 254.2,
+      "start": 232.685,
       "firstSegment": "s37",
       "lastSegment": "s43",
-      "end": 294.8
+      "end": 267.319
     }
   ],
   "segments": [
@@ -79,10 +79,10 @@
       "text": "When the utility fails, the office lights may blink. The servers never notice.",
       "words": 13,
       "start": 4,
-      "end": 9.2,
-      "duration": 5.2,
+      "end": 8.998,
+      "duration": 4.998,
       "pauseAfter": 0,
-      "audio": null
+      "audio": "audio/01-utility-to-rack/s01.wav"
     },
     {
       "id": "s02",
@@ -90,11 +90,11 @@
       "chapter": "hook",
       "text": "That isn't luck. It's a chain of equipment between the power company and the rack, and every link has one job.",
       "words": 21,
-      "start": 9.4,
-      "end": 17.8,
-      "duration": 8.4,
+      "start": 9.198,
+      "end": 15.404,
+      "duration": 6.206,
       "pauseAfter": 0,
-      "audio": null
+      "audio": "audio/01-utility-to-rack/s02.wav"
     },
     {
       "id": "s03",
@@ -102,11 +102,11 @@
       "chapter": "hook",
       "text": "Let's walk it, then cut the power and watch.",
       "words": 9,
-      "start": 18,
-      "end": 21.6,
-      "duration": 3.6,
+      "start": 15.604,
+      "end": 18.333,
+      "duration": 2.728,
       "pauseAfter": 0.4,
-      "audio": null
+      "audio": "audio/01-utility-to-rack/s03.wav"
     },
     {
       "id": "s04",
@@ -114,11 +114,11 @@
       "chapter": "the-path",
       "text": "Power arrives from the utility at medium voltage, typically 12 to 35 kilovolts.",
       "words": 13,
-      "start": 22.2,
-      "end": 27.4,
-      "duration": 5.2,
+      "start": 18.933,
+      "end": 24.343,
+      "duration": 5.41,
       "pauseAfter": 0,
-      "audio": null
+      "audio": "audio/01-utility-to-rack/s04.wav"
     },
     {
       "id": "s05",
@@ -126,11 +126,11 @@
       "chapter": "the-path",
       "text": "A transformer steps it down, typically to 480 volts. Less voltage means far more current, so everything downstream is built heavy.",
       "words": 21,
-      "start": 27.6,
-      "end": 36,
-      "duration": 8.4,
+      "start": 24.543,
+      "end": 33.442,
+      "duration": 8.899,
       "pauseAfter": 0,
-      "audio": null
+      "audio": "audio/01-utility-to-rack/s05.wav"
     },
     {
       "id": "s06",
@@ -138,11 +138,11 @@
       "chapter": "the-path",
       "text": "First stop inside is the service switchgear. Its main breaker can cut the building off from the utility; its feeders split the power up.",
       "words": 24,
-      "start": 36.2,
-      "end": 45.8,
-      "duration": 9.6,
+      "start": 33.642,
+      "end": 41.3,
+      "duration": 7.657,
       "pauseAfter": 0,
-      "audio": null
+      "audio": "audio/01-utility-to-rack/s06.wav"
     },
     {
       "id": "s07",
@@ -150,11 +150,11 @@
       "chapter": "the-path",
       "text": "Next is the transfer point, where the generators join and the building chooses between utility power and its own.",
       "words": 19,
-      "start": 46,
-      "end": 53.6,
-      "duration": 7.6,
+      "start": 41.5,
+      "end": 47.943,
+      "duration": 6.444,
       "pauseAfter": 0,
-      "audio": null
+      "audio": "audio/01-utility-to-rack/s07.wav"
     },
     {
       "id": "s08",
@@ -162,11 +162,11 @@
       "chapter": "the-path",
       "text": "After it, distribution switchgear, or a switchboard, shares the power out again: to the UPS and to the cooling plant.",
       "words": 20,
-      "start": 53.8,
-      "end": 61.8,
-      "duration": 8,
+      "start": 48.143,
+      "end": 56.166,
+      "duration": 8.023,
       "pauseAfter": 0,
-      "audio": null
+      "audio": "audio/01-utility-to-rack/s08.wav"
     },
     {
       "id": "s09",
@@ -174,11 +174,11 @@
       "chapter": "the-path",
       "text": "The UPS, the uninterruptible power supply, has three parts. A rectifier turns incoming AC into DC.",
       "words": 16,
-      "start": 62,
-      "end": 68.4,
-      "duration": 6.4,
+      "start": 56.366,
+      "end": 63.709,
+      "duration": 7.344,
       "pauseAfter": 0,
-      "audio": null
+      "audio": "audio/01-utility-to-rack/s09.wav"
     },
     {
       "id": "s10",
@@ -186,11 +186,11 @@
       "chapter": "the-path",
       "text": "Batteries sit on that DC bus, always charged. An inverter builds fresh AC for the load.",
       "words": 16,
-      "start": 68.6,
-      "end": 75,
-      "duration": 6.4,
+      "start": 63.909,
+      "end": 69.697,
+      "duration": 5.788,
       "pauseAfter": 0,
-      "audio": null
+      "audio": "audio/01-utility-to-rack/s10.wav"
     },
     {
       "id": "s11",
@@ -198,11 +198,11 @@
       "chapter": "the-path",
       "text": "The servers always run from the inverter, so when the input dies there is nothing to switch.",
       "words": 17,
-      "start": 75.2,
-      "end": 82,
-      "duration": 6.8,
+      "start": 69.897,
+      "end": 74.808,
+      "duration": 4.911,
       "pauseAfter": 0,
-      "audio": null
+      "audio": "audio/01-utility-to-rack/s11.wav"
     },
     {
       "id": "s12",
@@ -210,11 +210,11 @@
       "chapter": "the-path",
       "text": "Next is a PDU, a power distribution unit. Its transformer steps the voltage down for the racks.",
       "words": 17,
-      "start": 82.2,
-      "end": 89,
-      "duration": 6.8,
+      "start": 75.008,
+      "end": 82.038,
+      "duration": 7.03,
       "pauseAfter": 0,
-      "audio": null
+      "audio": "audio/01-utility-to-rack/s12.wav"
     },
     {
       "id": "s13",
@@ -222,11 +222,11 @@
       "chapter": "the-path",
       "text": "Branch circuits leave from breaker panels in the PDU, from a remote power panel, an RPP, or from tap boxes on a busway.",
       "words": 23,
-      "start": 89.2,
-      "end": 98.4,
-      "duration": 9.2,
+      "start": 82.238,
+      "end": 90.83,
+      "duration": 8.591,
       "pauseAfter": 0,
-      "audio": null
+      "audio": "audio/01-utility-to-rack/s13.wav"
     },
     {
       "id": "s14",
@@ -234,11 +234,11 @@
       "chapter": "the-path",
       "text": "Each rack has two rack PDUs, the tall strips at the back: one from side A, one from side B.",
       "words": 20,
-      "start": 98.6,
-      "end": 106.6,
-      "duration": 8,
+      "start": 91.03,
+      "end": 97.462,
+      "duration": 6.432,
       "pauseAfter": 0,
-      "audio": null
+      "audio": "audio/01-utility-to-rack/s14.wav"
     },
     {
       "id": "s15",
@@ -246,11 +246,11 @@
       "chapter": "the-path",
       "text": "Every server has two power supplies, one on each. Lose a whole side, and the other carries on alone.",
       "words": 19,
-      "start": 106.8,
-      "end": 114.4,
-      "duration": 7.6,
+      "start": 97.662,
+      "end": 103.717,
+      "duration": 6.055,
       "pauseAfter": 0.4,
-      "audio": null
+      "audio": "audio/01-utility-to-rack/s15.wav"
     },
     {
       "id": "s16",
@@ -258,11 +258,11 @@
       "chapter": "the-transfer-point",
       "text": "Back to the transfer point. Sites build it in different ways.",
       "words": 11,
-      "start": 115,
-      "end": 119.4,
-      "duration": 4.4,
+      "start": 104.317,
+      "end": 107.713,
+      "duration": 3.396,
       "pauseAfter": 0,
-      "audio": null
+      "audio": "audio/01-utility-to-rack/s16.wav"
     },
     {
       "id": "s17",
@@ -270,11 +270,11 @@
       "chapter": "the-transfer-point",
       "text": "Most have switchgear on both sides of it.",
       "words": 8,
-      "start": 119.6,
-      "end": 122.8,
-      "duration": 3.2,
+      "start": 107.913,
+      "end": 109.953,
+      "duration": 2.04,
       "pauseAfter": 0,
-      "audio": null
+      "audio": "audio/01-utility-to-rack/s17.wav"
     },
     {
       "id": "s18",
@@ -282,11 +282,11 @@
       "chapter": "the-transfer-point",
       "text": "Upstream, service switchgear feeds an automatic transfer switch, an ATS. Downstream, the ATS feeds distribution switchgear.",
       "words": 16,
-      "start": 123,
-      "end": 129.4,
-      "duration": 6.4,
+      "start": 110.153,
+      "end": 119.331,
+      "duration": 9.178,
       "pauseAfter": 0,
-      "audio": null
+      "audio": "audio/01-utility-to-rack/s18.wav"
     },
     {
       "id": "s19",
@@ -294,11 +294,11 @@
       "chapter": "the-transfer-point",
       "text": "The ATS is one cabinet with one moving part: contacts that rest on the utility or on the generator.",
       "words": 19,
-      "start": 129.6,
-      "end": 137.2,
-      "duration": 7.6,
+      "start": 119.531,
+      "end": 126.52,
+      "duration": 6.989,
       "pauseAfter": 0,
-      "audio": null
+      "audio": "audio/01-utility-to-rack/s19.wav"
     },
     {
       "id": "s20",
@@ -306,11 +306,11 @@
       "chapter": "the-transfer-point",
       "text": "Big sites often have no separate ATS. Inside the switchgear, a utility breaker opens and a generator breaker closes, under an automatic controller.",
       "words": 23,
-      "start": 137.4,
-      "end": 146.6,
-      "duration": 9.2,
+      "start": 126.72,
+      "end": 136.513,
+      "duration": 9.793,
       "pauseAfter": 0,
-      "audio": null
+      "audio": "audio/01-utility-to-rack/s20.wav"
     },
     {
       "id": "s21",
@@ -318,11 +318,11 @@
       "chapter": "the-transfer-point",
       "text": "This is one common layout, not every site's design. The site's one-line diagram is the authority.",
       "words": 16,
-      "start": 146.8,
-      "end": 153.2,
-      "duration": 6.4,
+      "start": 136.713,
+      "end": 143.035,
+      "duration": 6.322,
       "pauseAfter": 0.4,
-      "audio": null
+      "audio": "audio/01-utility-to-rack/s21.wav"
     },
     {
       "id": "s22",
@@ -330,11 +330,11 @@
       "chapter": "the-outage",
       "text": "Now cut the utility and watch the clock. These times are typical; real ones are site settings.",
       "words": 17,
-      "start": 153.8,
-      "end": 160.6,
-      "duration": 6.8,
+      "start": 143.635,
+      "end": 149.284,
+      "duration": 5.649,
       "pauseAfter": 0,
-      "audio": null
+      "audio": "audio/01-utility-to-rack/s22.wav"
     },
     {
       "id": "s23",
@@ -342,11 +342,11 @@
       "chapter": "the-outage",
       "text": "At zero, the utility is gone. The UPS carries the load instantly from its batteries: no transfer, no gap.",
       "words": 19,
-      "start": 160.8,
-      "end": 168.4,
-      "duration": 7.6,
+      "start": 149.484,
+      "end": 157.28,
+      "duration": 7.796,
       "pauseAfter": 0,
-      "audio": null
+      "audio": "audio/01-utility-to-rack/s23.wav"
     },
     {
       "id": "s24",
@@ -354,11 +354,11 @@
       "chapter": "the-outage",
       "text": "The controller waits a moment to confirm it's a real outage, not a flicker, then sends the generators a start signal.",
       "words": 21,
-      "start": 168.6,
-      "end": 177,
-      "duration": 8.4,
+      "start": 157.48,
+      "end": 163.691,
+      "duration": 6.211,
       "pauseAfter": 0,
-      "audio": null
+      "audio": "audio/01-utility-to-rack/s24.wav"
     },
     {
       "id": "s25",
@@ -366,11 +366,11 @@
       "chapter": "the-outage",
       "text": "The engines crank, fire, and reach speed and voltage in roughly ten seconds.",
       "words": 13,
-      "start": 177.2,
-      "end": 182.4,
-      "duration": 5.2,
+      "start": 163.891,
+      "end": 168.744,
+      "duration": 4.853,
       "pauseAfter": 0,
-      "audio": null
+      "audio": "audio/01-utility-to-rack/s25.wav"
     },
     {
       "id": "s26",
@@ -378,11 +378,11 @@
       "chapter": "the-outage",
       "text": "Then the transfer happens, and everything downstream of it is on generator power.",
       "words": 13,
-      "start": 182.6,
-      "end": 187.8,
-      "duration": 5.2,
+      "start": 168.944,
+      "end": 173.426,
+      "duration": 4.481,
       "pauseAfter": 0,
-      "audio": null
+      "audio": "audio/01-utility-to-rack/s26.wav"
     },
     {
       "id": "s27",
@@ -390,11 +390,11 @@
       "chapter": "the-outage",
       "text": "The UPS returns to its rectifier and recharges the batteries. Cooling, which was not on the UPS here, restarts.",
       "words": 19,
-      "start": 188,
-      "end": 195.6,
-      "duration": 7.6,
+      "start": 173.626,
+      "end": 181.213,
+      "duration": 7.588,
       "pauseAfter": 0,
-      "audio": null
+      "audio": "audio/01-utility-to-rack/s27.wav"
     },
     {
       "id": "s28",
@@ -402,11 +402,11 @@
       "chapter": "the-outage",
       "text": "When the utility returns, nothing moves yet. A retransfer timer runs first, typically several minutes, to prove the utility is stable.",
       "words": 21,
-      "start": 195.8,
-      "end": 204.2,
-      "duration": 8.4,
+      "start": 181.413,
+      "end": 190.023,
+      "duration": 8.609,
       "pauseAfter": 0,
-      "audio": null
+      "audio": "audio/01-utility-to-rack/s28.wav"
     },
     {
       "id": "s29",
@@ -414,11 +414,11 @@
       "chapter": "the-outage",
       "text": "Only then does the load go back. The generators run unloaded a few minutes to cool down, then stop.",
       "words": 19,
-      "start": 204.4,
-      "end": 212,
-      "duration": 7.6,
+      "start": 190.223,
+      "end": 196.405,
+      "duration": 6.183,
       "pauseAfter": 0.4,
-      "audio": null
+      "audio": "audio/01-utility-to-rack/s29.wav"
     },
     {
       "id": "s30",
@@ -426,11 +426,11 @@
       "chapter": "what-a-tech-checks",
       "text": "So what does a technician check? Four things keep that sequence honest.",
       "words": 12,
-      "start": 212.6,
-      "end": 217.4,
-      "duration": 4.8,
+      "start": 197.005,
+      "end": 201.272,
+      "duration": 4.267,
       "pauseAfter": 0,
-      "audio": null
+      "audio": "audio/01-utility-to-rack/s30.wav"
     },
     {
       "id": "s31",
@@ -438,11 +438,11 @@
       "chapter": "what-a-tech-checks",
       "text": "Generator runs under real load, because an engine that only idles proves little.",
       "words": 13,
-      "start": 217.6,
-      "end": 222.8,
-      "duration": 5.2,
+      "start": 201.472,
+      "end": 205.687,
+      "duration": 4.214,
       "pauseAfter": 0,
-      "audio": null
+      "audio": "audio/01-utility-to-rack/s31.wav"
     },
     {
       "id": "s32",
@@ -450,11 +450,11 @@
       "chapter": "what-a-tech-checks",
       "text": "Transfer switch exercises, started from the switch itself, so the start signal and the transfer are proven together.",
       "words": 18,
-      "start": 223,
-      "end": 230.2,
-      "duration": 7.2,
+      "start": 205.887,
+      "end": 212.586,
+      "duration": 6.699,
       "pauseAfter": 0,
-      "audio": null
+      "audio": "audio/01-utility-to-rack/s32.wav"
     },
     {
       "id": "s33",
@@ -462,11 +462,11 @@
       "chapter": "what-a-tech-checks",
       "text": "UPS and battery tests, because a string is only as strong as its weakest block.",
       "words": 15,
-      "start": 230.4,
-      "end": 236.4,
-      "duration": 6,
+      "start": 212.786,
+      "end": 217.684,
+      "duration": 4.899,
       "pauseAfter": 0,
-      "audio": null
+      "audio": "audio/01-utility-to-rack/s33.wav"
     },
     {
       "id": "s34",
@@ -474,11 +474,11 @@
       "chapter": "what-a-tech-checks",
       "text": "And infrared scans of lugs and breakers under load, to catch a loose connection while it's only warm.",
       "words": 18,
-      "start": 236.6,
-      "end": 243.8,
-      "duration": 7.2,
+      "start": 217.884,
+      "end": 223.631,
+      "duration": 5.747,
       "pauseAfter": 0.4,
-      "audio": null
+      "audio": "audio/01-utility-to-rack/s34.wav"
     },
     {
       "id": "s35",
@@ -486,11 +486,11 @@
       "chapter": "the-one-line",
       "text": "One line to keep for an interview.",
       "words": 7,
-      "start": 244.4,
-      "end": 247.2,
-      "duration": 2.8,
+      "start": 224.231,
+      "end": 225.81,
+      "duration": 1.579,
       "pauseAfter": 0,
-      "audio": null
+      "audio": "audio/01-utility-to-rack/s35.wav"
     },
     {
       "id": "s36",
@@ -498,11 +498,11 @@
       "chapter": "the-one-line",
       "text": "Everything downstream of the transfer point gets generator backup, and the UPS covers the gap.",
       "words": 15,
-      "start": 247.4,
-      "end": 253.4,
-      "duration": 6,
+      "start": 226.01,
+      "end": 231.885,
+      "duration": 5.875,
       "pauseAfter": 0.6,
-      "audio": null
+      "audio": "audio/01-utility-to-rack/s36.wav"
     },
     {
       "id": "s37",
@@ -510,11 +510,11 @@
       "chapter": "recap",
       "text": "Three questions. One: what carries the servers in the first seconds of an outage?",
       "words": 14,
-      "start": 254.2,
-      "end": 259.8,
-      "duration": 5.6,
+      "start": 232.685,
+      "end": 237.602,
+      "duration": 4.917,
       "pauseAfter": 1.6,
-      "audio": null
+      "audio": "audio/01-utility-to-rack/s37.wav"
     },
     {
       "id": "s38",
@@ -522,11 +522,11 @@
       "chapter": "recap",
       "text": "The UPS, from its batteries.",
       "words": 5,
-      "start": 261.6,
-      "end": 263.6,
-      "duration": 2,
+      "start": 239.402,
+      "end": 241.33,
+      "duration": 1.927,
       "pauseAfter": 0,
-      "audio": null
+      "audio": "audio/01-utility-to-rack/s38.wav"
     },
     {
       "id": "s39",
@@ -534,11 +534,11 @@
       "chapter": "recap",
       "text": "Two: where do the generators join the path?",
       "words": 8,
-      "start": 263.8,
-      "end": 267,
-      "duration": 3.2,
+      "start": 241.53,
+      "end": 244.072,
+      "duration": 2.543,
       "pauseAfter": 1.6,
-      "audio": null
+      "audio": "audio/01-utility-to-rack/s39.wav"
     },
     {
       "id": "s40",
@@ -546,11 +546,11 @@
       "chapter": "recap",
       "text": "At the transfer point: an ATS, or a pair of breakers in the switchgear.",
       "words": 14,
-      "start": 268.8,
-      "end": 274.4,
-      "duration": 5.6,
+      "start": 245.872,
+      "end": 250.772,
+      "duration": 4.899,
       "pauseAfter": 0,
-      "audio": null
+      "audio": "audio/01-utility-to-rack/s40.wav"
     },
     {
       "id": "s41",
@@ -558,11 +558,11 @@
       "chapter": "recap",
       "text": "Three: why wait before going back to the utility?",
       "words": 9,
-      "start": 274.6,
-      "end": 278.2,
-      "duration": 3.6,
+      "start": 250.972,
+      "end": 253.7,
+      "duration": 2.728,
       "pauseAfter": 1.6,
-      "audio": null
+      "audio": "audio/01-utility-to-rack/s41.wav"
     },
     {
       "id": "s42",
@@ -570,11 +570,11 @@
       "chapter": "recap",
       "text": "To be sure it is stable, so one outage does not become two.",
       "words": 13,
-      "start": 280,
-      "end": 285.2,
-      "duration": 5.2,
+      "start": 255.5,
+      "end": 258.913,
+      "duration": 3.413,
       "pauseAfter": 0.5,
-      "audio": null
+      "audio": "audio/01-utility-to-rack/s42.wav"
     },
     {
       "id": "s43",
@@ -582,11 +582,11 @@
       "chapter": "recap",
       "text": "Next time: the generator, and what must go right in those ten seconds.",
       "words": 13,
-      "start": 285.9,
-      "end": 291.1,
-      "duration": 5.2,
+      "start": 259.613,
+      "end": 263.619,
+      "duration": 4.005,
       "pauseAfter": 0,
-      "audio": null
+      "audio": "audio/01-utility-to-rack/s43.wav"
     }
   ]
 }
