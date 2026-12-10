@@ -41,7 +41,7 @@ export const TitleCard: React.FC<{t: number; dur: number; series: string; episod
               Episode {episode} of {of}
             </span>
             <span style={{border: `1.5px solid ${theme.rule}`, borderRadius: 8, padding: '3px 18px 5px', color: theme.ink}}>{track}</span>
-            {courseDay != null ? <span style={{color: theme.mute, fontWeight: 500, fontFamily: theme.fontBody}}>Goes with course day {courseDay}</span> : null}
+            {courseDay != null ? <span style={{color: theme.mute, fontWeight: 500, fontFamily: theme.fontBody}}>Goes with course {typeof courseDay === 'string' && /\band\b|,|\bto\b/.test(courseDay) ? 'days' : 'day'} {courseDay}</span> : null}
           </div>
         </div>
         <FlowMotif t={t} y={800} reveal={ramp(t, 0.5, Math.min(dur - 0.4, 3.2))} />

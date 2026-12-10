@@ -11,7 +11,7 @@ import {Carry, ModbusIdea, Reading} from './scenes/modbus';
 import {Hook, Where} from './scenes/model';
 import timingsJson from './timings.json';
 
-// courseDay is text here ("5 and day 7": the two course days whose controls lessons this goes with)
+// courseDay is text here ("5 and 7": the two course days whose controls lessons this goes with)
 export const timings = timingsJson as unknown as Timings;
 
 export const scenes: SceneDef[] = [

@@ -183,7 +183,7 @@ export const Lineup: React.FC<SceneProps> = ({clock}) => {
               const racked = t >= tRack;
               return (
                 <>
-                  <Callout minY={110} x={out.x} y={out.y} dx={190} dy={210} title="Racked out" sub="Rolled forward on its rails" tone="ok" show={ramp(t, tRack + 0.4, tRack + 1.0)} />
+                  <Callout minY={110} x={out.x} y={out.y} dx={190} dy={210} title="Racked out" sub="Rolled out on its rails" tone="ok" show={ramp(t, tRack + 0.4, tRack + 1.0)} />
                   <Callout minY={110} x={bus.x} y={bus.y} dx={330} dy={-250} title={racked ? 'Off the bus' : 'Stabs on the bus'} sub={racked ? 'Shutters cover the live parts' : undefined} tone={racked ? 'ok' : 'warn'} show={up(0.5)} />
                 </>
               );

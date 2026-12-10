@@ -49,6 +49,10 @@
     {"term": "480 V", "alias": "four eighty volts"},
     {"term": "4 to 20 mA", "alias": "four to twenty milliamps"},
     {"term": "one-line", "alias": "one line"},
-    {"term": "retransfer", "alias": "re-transfer", "note": "stress on trans, not on the last syllable"}
+    {"term": "retransfer", "alias": "re-transfer", "note": "stress on trans, not on the last syllable"},
+    {"term": "live", "ipa": "ˈlaɪv", "note": "the adjective, as in a live bus; never the verb in these scripts"},
+    {"term": "lead", "ipa": "ˈliːd", "note": "the lead pump or lead unit, as in leader"},
+    {"term": "Lead-acid", "alias": "led acid"},
+    {"term": "lead-acid", "alias": "led acid"}
   ]
 }

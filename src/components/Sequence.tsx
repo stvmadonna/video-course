@@ -119,7 +119,9 @@ export const Timeline: React.FC<{
   width?: number;
   show?: number;
   laneLabel?: string;
-}> = ({events, now, before, x = 60, y, width = 1800, show = 1, laneLabel = 'Carrying the servers'}) => {
+  /** The amber footnote. The default suits timer values; pass '' for none. */
+  note?: string;
+}> = ({events, now, before, x = 60, y, width = 1800, show = 1, laneLabel = 'Carrying the servers', note = 'Amber times are typical. The real ones are site settings.'}) => {
   const s = easeOut(clamp(show));
   if (s <= 0) return null;
   const n = events.length;
@@ -181,7 +183,7 @@ export const Timeline: React.FC<{
       })}
       <div style={{position: 'absolute', left: x, top: laneY + 44, font: `500 23px/1.2 ${theme.fontBody}`, color: theme.mute}}>
         {laneLabel}
-        <span style={{marginLeft: 22, color: theme.warn}}>Amber times are typical. The real ones are site settings.</span>
+        {note ? <span style={{marginLeft: 22, color: theme.warn}}>{note}</span> : null}
       </div>
     </div>
   );

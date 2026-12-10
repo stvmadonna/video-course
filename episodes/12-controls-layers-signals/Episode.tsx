@@ -10,7 +10,7 @@ import {FourPoints, Signal, ThreeLayers} from './scenes/diagrams';
 import {FieldLayer, Hook, Journey, PanelInside, ServerLost} from './scenes/model';
 import timingsJson from './timings.json';
 
-// courseDay is text here ("3 and day 4": the two course days whose controls lessons this goes with)
+// courseDay is text here ("3 and 4": the two course days whose controls lessons this goes with)
 export const timings = timingsJson as unknown as Timings;
 
 export const scenes: SceneDef[] = [

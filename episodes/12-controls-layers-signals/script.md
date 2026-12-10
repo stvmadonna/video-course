@@ -3,7 +3,7 @@ id: 12-controls-layers-signals
 episode: 12
 title: Controls: layers and signals
 track: Controls
-courseDay: 3 and day 4
+courseDay: 3 and 4
 next: Modbus and BACnet
 titleCard: 4
 endCard: 3.5

@@ -20,7 +20,8 @@ export type Timings = {
   title: string;
   episodeNumber: number;
   track: string;
-  courseDay: number;
+  /** A day number, or text such as "10 and 11" when an episode goes with more than one day. */
+  courseDay: number | string;
   next: string;
   titleCard: number;
   endCard: number;

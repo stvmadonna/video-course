@@ -11,7 +11,7 @@ import {Order} from './scenes/order';
 import {Pid, Shapes} from './scenes/pid';
 import timingsJson from './timings.json';
 
-// courseDay is text here ("6 and day 10": the two course days whose controls lessons this goes
+// courseDay is text here ("6 and 10": the two course days whose controls lessons this goes
 // with), and there is no `next`: the closing scene ends the series.
 export const timings = timingsJson as unknown as Timings;
 

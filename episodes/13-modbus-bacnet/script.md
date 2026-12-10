@@ -3,7 +3,7 @@ id: 13-modbus-bacnet
 episode: 13
 title: Modbus and BACnet
 track: Controls
-courseDay: 5 and day 7
+courseDay: 5 and 7
 next: Loops and the six faults
 titleCard: 4
 endCard: 3.5

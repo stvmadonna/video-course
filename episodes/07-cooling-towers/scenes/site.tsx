@@ -167,7 +167,7 @@ export const Fouling: React.FC<SceneProps> = ({clock}) => {
       </AbsoluteFill>
       <Trend {...PANEL} y={TL_BOTTOM + 22} h={232} title="Tower approach" sub="One example. Typical values." series={[{label: '', colour: flow.cws, pts: APPROACH_TREND}]} now={u} min={4} max={18} show={ramp(t, 0.5, 1.1)} />
       <Trend {...PANEL} y={TL_BOTTOM + 266} h={226} title="Water to the chillers" series={[{label: '', colour: theme.hot, pts: WATER_TREND}]} now={u} min={82} max={96} ticks={[[F.week0, 'Week 0'], [F.week4, 'Week 4'], [F.hot, 'Hot day']]} show={ramp(t, 0.7, 1.3)} />
-      <Timeline events={FOULING} now={now} before={FOULING_BEFORE} y={TL_Y} laneLabel="The tower's approach" show={ramp(t, 0.2, 0.8)} />
+      <Timeline events={FOULING} now={now} before={FOULING_BEFORE} y={TL_Y} laneLabel="The tower's approach" note="Amber times are one example. Every plant fouls at its own pace." show={ramp(t, 0.2, 0.8)} />
       <Note x={PIC.x0 + 20} y={TL_BOTTOM + 8} maxWidth={860} text="One example. Every week and every number shown is typical." show={window_(t, at('s20') + 1.4, at('s21') + 0.2)} />
     </AbsoluteFill>
   );

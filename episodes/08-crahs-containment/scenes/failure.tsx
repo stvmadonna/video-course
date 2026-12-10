@@ -101,7 +101,7 @@ export const FanFailure: React.FC<SceneProps> = ({clock}) => {
       </AbsoluteFill>
       <Trend {...PANEL} y={TL_BOTTOM + 22} h={250} title="Nearest rack inlet" sub="One example. Typical values." series={[{label: '', colour: theme.hot, pts: INLET_TREND}]} now={u} min={70} max={84} limit={{v: INLET_RANGE.hi, label: 'Limit 80.6°F'}} labelBelow show={ramp(t, 0.5, 1.1)} />
       <Trend {...PANEL} y={TL_BOTTOM + 284} h={214} title="Fan speed, other units" series={[{label: '', colour: flow.air, pts: SPEED_TREND}]} now={u} min={50} max={100} fmt={(v) => `${Math.round(v)}%`} ticks={[[F.fail, '0 s'], [F.warm, '3 min'], [F.swap, '45 min']]} show={ramp(t, 0.7, 1.3)} />
-      <Timeline events={FAN_FAILURE} now={now} before={FAN_BEFORE} y={TL_Y} laneLabel="Spare airflow" show={ramp(t, 0.2, 0.8)} />
+      <Timeline events={FAN_FAILURE} now={now} before={FAN_BEFORE} y={TL_Y} laneLabel="Spare airflow" note="Amber times are one example. Every hall responds at its own pace." show={ramp(t, 0.2, 0.8)} />
       <Note x={PIC.x0} y={TL_BOTTOM + 8} maxWidth={860} text="One example. Every time and number shown is typical." show={window_(t, at('s20') + 1.2, at('s21') + 0.2)} />
     </AbsoluteFill>
   );

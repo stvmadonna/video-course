@@ -46,7 +46,7 @@ common layout: draw-out breakers in a low voltage switchgear lineup.
    - Visuals: close on one feeder breaker. Callouts "Trip unit" and "Current sensors".
 8. When its contacts part, an arc forms between them. Arc chutes, stacks of metal plates, split the arc and cool it until it goes out.
    - Visuals: callout "Arc chutes" on top of the breaker.
-9. A feeder breaker can also be racked out: cranked back on its rails until it lets go of the bus. Connected, test, then disconnected.
+9. A feeder breaker can also be racked out: cranked out on its rails until it lets go of the bus. Connected, test, then disconnected.
    - Visuals: the door swings open and the breaker rolls out. A three-position strip steps through Connected, Test, Disconnected.
    - Pause: 0.4
 

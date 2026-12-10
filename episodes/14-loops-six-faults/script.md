@@ -3,7 +3,7 @@ id: 14-loops-six-faults
 episode: 14
 title: Loops and the six faults
 track: Controls
-courseDay: 6 and day 10
+courseDay: 6 and 10
 titleCard: 4
 endCard: 6
 gap: 0.2
