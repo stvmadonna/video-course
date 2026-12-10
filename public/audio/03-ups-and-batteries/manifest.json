@@ -1,240 +1,240 @@
 {
   "s01": {
-    "hash": "67301afacded5c7e",
+    "hash": "84ac0ec1642f2779",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "A flicker on the utility lasts a fraction of a second. For a server, that is long enough to reboot."
   },
   "s02": {
-    "hash": "69837709e10d28ab",
+    "hash": "b8c47bcc2ef03c46",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "The UPS, the uninterruptible power supply, is the only thing between the two. And it works by never switching."
   },
   "s03": {
-    "hash": "bba40afe009c7e97",
+    "hash": "d51dc180431f1f5a",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Here is how."
   },
   "s04": {
-    "hash": "968d025cd6831ddd",
+    "hash": "2be372f2f3a1225a",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Power comes in as AC. A rectifier turns it into DC."
   },
   "s05": {
-    "hash": "b2ea213bd1a172a4",
+    "hash": "1ab2f8b43fa4611b",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "The DC runs along a bus in the middle of the machine, with capacitors to smooth it."
   },
   "s06": {
-    "hash": "77e1ae0a225760da",
+    "hash": "87cdf2b7c99fc95c",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Then an inverter builds brand new AC from it, clean and steady, for the load."
   },
   "s07": {
-    "hash": "9983cd6eb164c98f",
+    "hash": "2a35506556898369",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "AC to DC, and back to AC: that is double conversion. The servers always run from the inverter."
   },
   "s08": {
-    "hash": "4734c4ce50710c73",
+    "hash": "e3eaf3c3f2b9684e",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "The battery hangs on that DC bus. It is many blocks wired in series, one long string, always on charge."
   },
   "s09": {
-    "hash": "35272b1c3dfc6935",
+    "hash": "9cbc2ef6cbe7c887",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "So when the input dies, nothing has to switch. The battery holds the bus up, and the inverter carries on."
   },
   "s10": {
-    "hash": "ed09aee9d13f97f7",
+    "hash": "28a08d76ccb40738",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Series has a catch. The same current runs through every block, so one weak block limits the whole string, and one open block breaks it."
   },
   "s11": {
-    "hash": "12045a4453878568",
+    "hash": "8b9acbd76139fd6b",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Runtime is short on purpose: typically five to ten minutes at full load. It only has to cover the generator start, with margin for a slow one."
   },
   "s12": {
-    "hash": "c47a977a09f137e5",
+    "hash": "eb02fcc759bdb3b0",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Watch one outage from inside the UPS. The times are typical."
   },
   "s13": {
-    "hash": "89069402516a2ead",
+    "hash": "632fff14864a3e93",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "The input is lost. The battery is discharging, and a clock is running: generator power has to arrive before it runs out."
   },
   "s14": {
-    "hash": "3571a03164b591ac",
+    "hash": "d77949b4f570be03",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "About ten seconds on, generator power reaches the input. The rectifier takes the load back gently, so it does not hit the engines all at once."
   },
   "s15": {
-    "hash": "a799c7779dd35600",
+    "hash": "a9d14312463cbc70",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Then it recharges the battery. Until that is done, a second outage has less runtime to draw on."
   },
   "s16": {
-    "hash": "5dcea2ab2f0408fc",
+    "hash": "2adc661514f754cd",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "There are two ways around the inverter. The first is the static bypass: an electronic switch that puts the load straight on the source, in a few thousandths of a second."
   },
   "s17": {
-    "hash": "c8b2cea91a195f5e",
+    "hash": "431a2ce2c4699e55",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "The UPS goes there by itself when the inverter cannot carry the load. It is silent, and the servers do not notice."
   },
   "s18": {
-    "hash": "2c19b2efba9005ac",
+    "hash": "d69148d857ae5deb",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "The second is the maintenance bypass: manual breakers around the whole UPS, so it can be shut down and worked on."
   },
   "s19": {
-    "hash": "933988bf36bafcae",
+    "hash": "c14f642d00015b6b",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "On either one, the load is on raw source power, and the battery is not protecting it."
   },
   "s20": {
-    "hash": "c30523e338290124",
+    "hash": "721065aea2d212f4",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "So the first questions never change. Is the other side healthy, and can it carry everything alone?"
   },
   "s21": {
-    "hash": "a4f26c76bfc53497",
+    "hash": "d49e31025a3bf45b",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Most faults end on static bypass. An inverter fault goes there at once."
   },
   "s22": {
-    "hash": "7c6b28f366a6de36",
+    "hash": "7876ac5f97c88e5d",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Capacitors on the DC bus dry out with age."
   },
   "s23": {
-    "hash": "c8dcb6f812b4be8e",
+    "hash": "0ae7aec3240a0068",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Fans wear out too, and filters clog. Capacitors and fans are both replaced on a schedule, before they fail."
   },
   "s24": {
-    "hash": "8dee5014fcfc510f",
+    "hash": "2865b4449d58dd6d",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Overload: the inverter can run above its rating only briefly, then it transfers too."
   },
   "s25": {
-    "hash": "ce8dca0e4d363f5e",
+    "hash": "09ec8f8f155aaec8",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "The battery has its own failure, thermal runaway: a block heats, draws more charging current, and heats more. Lead-acid and lithium fail in different ways, so follow the site's plan for its chemistry."
   },
   "s26": {
-    "hash": "dcc26d588ff3738a",
+    "hash": "9ad0a226462c5cac",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "So what does a technician check? Five things."
   },
   "s27": {
-    "hash": "92bfddd33994b250",
+    "hash": "8086e2a8dc0001dc",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Readings on every block, trended, because the string's total voltage can hide one bad block."
   },
   "s28": {
-    "hash": "4bdce9ab85bc6cfb",
+    "hash": "a9fed0a4cc75bd72",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Battery room temperature, because heat shortens battery life fast."
   },
   "s29": {
-    "hash": "1ff3566162ef7032",
+    "hash": "5847a5304dc82fd7",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "The alarms and the event log, for transfers nobody noticed."
   },
   "s30": {
-    "hash": "6e370ed54712b5b4",
+    "hash": "3fc1f66c0de2f299",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "The age of the capacitors and fans, against the manufacturer's schedule."
   },
   "s31": {
-    "hash": "52c8edd82fbd937f",
+    "hash": "e241cc06283d7965",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "And a planned transfer to bypass and back, under a written procedure, to prove both paths work."
   },
   "s32": {
-    "hash": "83c2f44dce9e3b26",
+    "hash": "dd6fad90ba9395f2",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "One line to keep for an interview."
   },
   "s33": {
-    "hash": "c2c2a23ae1a729b6",
+    "hash": "1440016462e9bfc8",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "On double conversion there is nothing to switch. On bypass there is nothing protecting the load."
   },
   "s34": {
-    "hash": "15fd28ef2d1d6591",
+    "hash": "3543d3eabd6955a3",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Three questions. One: in normal running, what feeds the load?"
   },
   "s35": {
-    "hash": "fac8e45b99905bc4",
+    "hash": "679812ca0b8ad0d7",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "The inverter, always."
   },
   "s36": {
-    "hash": "9e67040f96c995fa",
+    "hash": "9c2373c86b73bc45",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Two: the display says load on static bypass. What has that side lost?"
   },
   "s37": {
-    "hash": "55cd8c35f332a91c",
+    "hash": "19d3fea15741f633",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Its battery protection. It is on raw source power."
   },
   "s38": {
-    "hash": "15dafbe42fbd1fc7",
+    "hash": "fc3525f591e95545",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Three: why is the string's total voltage not enough to trust a battery?"
   },
   "s39": {
-    "hash": "016bfd41632aa903",
+    "hash": "a2309bfa526955e6",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Because one weak or open block can hide inside a normal total."
   },
   "s40": {
-    "hash": "a55a85853918612b",
+    "hash": "e6b14fbe55938508",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Next time: switchgear, breakers and arc flash."
