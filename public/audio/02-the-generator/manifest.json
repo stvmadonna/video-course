@@ -1,246 +1,246 @@
 {
   "s01": {
-    "hash": "cecac954e0dbc210",
+    "hash": "3117a42f72d7f413",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Ten seconds. That is roughly all the time a standby generator gets, from standing still to carrying the building."
   },
   "s02": {
-    "hash": "5d89fa68a58a918c",
+    "hash": "7bebb59554f19d1a",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Four things have to go right inside those ten seconds. If one of them fails, the UPS batteries are all that is left."
   },
   "s03": {
-    "hash": "0253df603833fd10",
+    "hash": "90c5cf37c13460e4",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "So let's open one up."
   },
   "s04": {
-    "hash": "1aa9a5557dd8c2c3",
+    "hash": "b5edf3c06bf25346",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "A generator set is two machines on one shaft. A diesel engine makes rotation, and an alternator turns that rotation into electricity."
   },
   "s05": {
-    "hash": "0a28dce1b727b6fb",
+    "hash": "01c2d11666da8f34",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Engine speed sets the frequency. The strength of the alternator's spinning magnet sets the voltage."
   },
   "s06": {
-    "hash": "cc8f31e5e6f39eb8",
+    "hash": "a5a37089e7ae3be8",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Everything else keeps those two running. A radiator and fan carry the engine's heat away, and the exhaust leaves through a silencer on the roof."
   },
   "s07": {
-    "hash": "ddb34176d6865197",
+    "hash": "8e0a2ce388cab392",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Fuel comes from a small day tank at the engine, refilled by a pump from the site's bulk tank."
   },
   "s08": {
-    "hash": "4916b162c1d4e68b",
+    "hash": "5fe03a3a276effb2",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "A controller starts, protects and stops the engine. It answers a start signal only when it is left in Auto."
   },
   "s09": {
-    "hash": "bf3fce9689febb89",
+    "hash": "5c16c5b88e89b6d4",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Beside it, the generator breaker connects the alternator to the site."
   },
   "s10": {
-    "hash": "111ad07f72a1cbfe",
+    "hash": "cd119f32f6bb216f",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Two small parts matter more than their size: the starting batteries with their charger, and the block heater."
   },
   "s11": {
-    "hash": "3ea2667cf2da451f",
+    "hash": "858c8a0e7eacb8fa",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "The charger keeps the batteries full and the heater keeps the coolant warm, all year. That is why the engine can fire and take load within seconds."
   },
   "s12": {
-    "hash": "1d04b5f2518edbe8",
+    "hash": "c6db09a9dc8abc77",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Now the start, on a clock. These times are typical, and the real ones are site settings."
   },
   "s13": {
-    "hash": "4c7176232a96fe3c",
+    "hash": "6873effad927e27e",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Utility fails. At the transfer point, the controls wait a moment, then close a contact: two wires that tell the generator to start."
   },
   "s14": {
-    "hash": "8b12227cb0b11328",
+    "hash": "7aeeabc1c1c64d75",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "The controller is in Auto, so it engages the starter, and the batteries crank the engine."
   },
   "s15": {
-    "hash": "ed9706f36918c830",
+    "hash": "045c48c6815caa9a",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Fuel flows and the engine fires. It runs up to speed, and the alternator builds to full voltage and frequency."
   },
   "s16": {
-    "hash": "b18198dcc8667fb9",
+    "hash": "b789518615a2a94c",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "The transfer controls check that both are in range, and only then move the load across."
   },
   "s17": {
-    "hash": "384ce6f8e6ab535b",
+    "hash": "e3210b25abb2e90a",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "About ten seconds, start to finish. All that time, the UPS batteries were carrying the servers."
   },
   "s18": {
-    "hash": "8f1856a223b496c9",
+    "hash": "e6d54be346c9cd5d",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Big sites run several generators onto one shared bus. That takes one more step."
   },
   "s19": {
-    "hash": "bfc6e873d4caa614",
+    "hash": "d6cff1907835b4cb",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "The first one up to speed closes onto a dead bus. There is nothing to match yet."
   },
   "s20": {
-    "hash": "cbfb0eae16ff48c0",
+    "hash": "2022007a49adc384",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Every generator after it must match the bus first: the same voltage, the same frequency, and the waves in step. That is synchronizing."
   },
   "s21": {
-    "hash": "698c6f1acec50f18",
+    "hash": "6e980b0f38accfdb",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Only then does its breaker close, and the generators share the load. Many sites skip all this, with one generator for each transfer switch."
   },
   "s22": {
-    "hash": "5b0d00b45916f3b5",
+    "hash": "fdfbd8b0c5a2878d",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Five things stop a generator. First, it never starts. Weak starting batteries are the usual reason, or a controller left in Off."
   },
   "s23": {
-    "hash": "bfaf3ebb0a27c7f1",
+    "hash": "5c04d581d7bc1c5d",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Second, it runs but will not synchronize. Its breaker stays open, so a healthy engine adds nothing."
   },
   "s24": {
-    "hash": "9b6d2d17f7733b51",
+    "hash": "98c76d12f0bababc",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Third, fuel. Dirty diesel plugs the filters, or the day tank stops refilling, and the engine starves hours into a run."
   },
   "s25": {
-    "hash": "1163776b4e3cbdae",
+    "hash": "e5e4110528d13daa",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Fourth, heat. A clogged radiator only shows under real load, after the temperature has had time to climb."
   },
   "s26": {
-    "hash": "916df99305013834",
+    "hash": "2ca60f6365e5f08f",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Fifth, reverse power. An engine that stops making power gets spun by the others like a motor, so a relay trips it off the bus."
   },
   "s27": {
-    "hash": "89fc275d78ef395a",
+    "hash": "6327b82ea3ab2046",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "So what does a technician check? Five things, most of them on a walk-down."
   },
   "s28": {
-    "hash": "98c6c57ea3702c14",
+    "hash": "65acf185ca4b5f3b",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Starting batteries and their charger, because that is where most failed starts begin."
   },
   "s29": {
-    "hash": "7a594c32a756a365",
+    "hash": "8fe0ed2464a1ff34",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Block heater warm, and fuel and coolant at level."
   },
   "s30": {
-    "hash": "0341193d68765dbb",
+    "hash": "8b20e09512afed1e",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "A monthly run under real load, started from the transfer point, with the readings compared against last month's."
   },
   "s31": {
-    "hash": "92d433f3fd365342",
+    "hash": "04f7871b892aae8e",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "A yearly load bank test where those runs are too light, held long enough for temperatures to level off."
   },
   "s32": {
-    "hash": "ee2cec6791bb43df",
+    "hash": "90ae0d2c6f916172",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "And last, before leaving the yard: the controller, back in Auto."
   },
   "s33": {
-    "hash": "83c2f44dce9e3b26",
+    "hash": "dd6fad90ba9395f2",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "One line to keep for an interview."
   },
   "s34": {
-    "hash": "66c5197aa79be815",
+    "hash": "8e787aa0fdfe6686",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "A generator that starts is not proven. A generator that carries load is."
   },
   "s35": {
-    "hash": "090dbcf04baa28dc",
+    "hash": "13d5da1cadd88c1c",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Three questions. One: what is the most common reason a standby generator fails to start?"
   },
   "s36": {
-    "hash": "149ebbaac0e040fc",
+    "hash": "acd3b51d4a1f3fd7",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Weak or dead starting batteries."
   },
   "s37": {
-    "hash": "90362971cc435b91",
+    "hash": "0239a03a1a33c22c",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Two: what must match before a second generator closes onto a live bus?"
   },
   "s38": {
-    "hash": "31d2c74a14963dc0",
+    "hash": "d31078cdfc2fc749",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Voltage, frequency and timing."
   },
   "s39": {
-    "hash": "dd5f6e99eeed6dfc",
+    "hash": "649fcb521e326ca3",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Three: why run it under load, and not just start it?"
   },
   "s40": {
-    "hash": "3c21bb46bc26fafc",
+    "hash": "34fe9cc2d49a598c",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Because fuel, cooling and load sharing only show their faults under load."
   },
   "s41": {
-    "hash": "9a3ac7c9ebf0d0b9",
+    "hash": "d6773bde6c90063b",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Next time: the UPS and its batteries, and why it never has to switch."
