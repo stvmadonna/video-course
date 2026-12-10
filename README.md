@@ -39,8 +39,9 @@ src/three/                     3D scene wrapper, shots, camera, site and unit bu
 src/explorer/                  the vendored explorer (generated) and its deterministic drivers
 src/theme.ts                   the series theme: colours, fonts, type scale
 scripts/                       timings, tts, voice-samples, render, stills, vendor-explorer
-lexicon.json                   pronunciations (SSML) for the series vocabulary
-voice.config.json              the voice, in one place
+lexicon.json                   pronunciations (SSML, or plain text for Piper) for the series vocabulary
+voice.config.json              the voice and provider (azure or piper), in one place
+voices/                        Piper voice models (gitignored, downloaded on first use)
 public/audio/<id>/             generated voice clips
 out/                           renders and stills
 ```
@@ -155,9 +156,21 @@ the series teaches.
 
 ## Voice
 
-The voice step calls the Azure Speech REST API once per segment, saves one clip per segment,
-measures each clip with `ffprobe` and rewrites `timings.json` from the real lengths (mode
-`voice`). The composition then plays the clips and moves every beat to match.
+The voice step makes one clip per segment, with Azure Speech (REST API) or Piper (local), measures
+each clip with `ffprobe` and rewrites `timings.json` from the real lengths (mode `voice`). The
+composition then plays the clips and moves every beat to match.
+
+- **Provider:** `"provider"` in `voice.config.json`, `"azure"` (the default when it is missing) or
+  `"piper"`. Both write 48 kHz mono WAV clips, so the composition does not care which made them.
+- **Piper** runs in the render container (`piper` is installed there) and needs no key. Its settings
+  are the `"piper"` block: `voice` (a model name such as `en_US-ryan-high`), `sampleVoices`,
+  `lengthScale` (above 1 is slower), `sentenceSilence`. Models live in `voices/` (gitignored); a
+  missing one is downloaded from the rhasspy/piper-voices repository on Hugging Face on first use.
+  Piper reads plain text, so `lexicon.json` is applied as text: aliases and spelled letters as
+  written, an `ipa` term as its `say` text (or as Piper phonemes `[[ ... ]]`). A capital A that
+  is a letter ("A T S", "side A and") becomes "Eh", because Piper reads a bare "A" as "uh".
+  `--dry-run` writes that text to `out/piper-text/<id>/`; `npm run voice-samples` writes MP3s;
+  `--list` shows the installed models.
 
 ```bash
 export AZURE_SPEECH_REGION=eastus     # your Speech resource's region
@@ -170,14 +183,16 @@ npm run tts -- 01-utility-to-rack     # -> public/audio/<id>/sNN.wav and timings
 npm run render -- 01-utility-to-rack  # -> out/01-utility-to-rack.mp4, with voice
 ```
 
-- **Voice:** one value, `voice` in `voice.config.json` (default `en-US-AndrewNeural`). `rate`
-  and `pitch` are there too. Pick by ear from `npm run voice-samples`, then set it once for the
+- **Voice:** one value, `voice` in `voice.config.json` (Azure, default `en-US-AndrewNeural`;
+  Piper: `piper.voice`). `rate` and `pitch` (Azure) are there too. Pick by ear from `npm run voice-samples`, then set it once for the
   series.
 - **Pronunciation:** `lexicon.json`. Each term is spoken through an SSML `<sub alias>`, an IPA
-  `<phoneme>`, or spelled out. It covers BACnet, Modbus, CRAH, CRAC, ATS, UPS, PDU, RPP, VFD,
-  kVA, N+1, 2N and the rest of the series vocabulary. Add a term once and every episode gets it.
-- **Re-runs are cheap:** a segment is re-synthesized only if its text, the voice or the lexicon
-  changed. `--only s05,s12` redoes named segments; `--force` redoes all.
+  `<phoneme>`, or spelled out (for Piper: the alias, the `say` text, or the letters). It covers
+  BACnet, Modbus, CRAH, CRAC, ATS, UPS, PDU, RPP, VFD, kVA, N+1, 2N and the rest of the series
+  vocabulary. Add a term once and every episode gets it.
+- **Re-runs are cheap:** a segment is re-synthesized only if its text, the provider, the voice,
+  the Piper settings or the lexicon changed. `--only s05,s12` redoes named segments; `--force`
+  redoes all.
 - **Network:** the host is `<region>.tts.speech.microsoft.com`. It must be allowed through any
   proxy. The key is sent in the `Ocp-Apim-Subscription-Key` header and never appears on a
   command line or in a log. With no key set, the request is sent without that header.

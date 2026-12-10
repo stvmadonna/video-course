@@ -1,10 +1,10 @@
 {
-  "_about": "Pronunciation lexicon for the voice step. Each entry is applied to the narration as SSML before it is sent to Azure Speech. Give exactly one of: alias (read this text instead, <sub>), ipa (IPA phonemes, <phoneme>), or spell (read letter by letter, <say-as characters>). Matching is case-sensitive and on whole words; longer terms win. Captions always show the term as written.",
+  "_about": "Pronunciation lexicon for the voice step. Each entry is applied to the narration as SSML before it is sent to Azure Speech, or as plain text for Piper (voice.config.json provider). Give exactly one of: alias (read this text instead, <sub>), ipa (IPA phonemes, <phoneme>), or spell (read letter by letter, <say-as characters>). An ipa term may also have say: plain text that plain-text providers (Piper) read instead; without it they get the IPA as Piper phonemes [[ ... ]], which need stress marks. Matching is case-sensitive and on whole words; longer terms win. Captions always show the term as written.",
   "terms": [
     {"term": "BACnet", "alias": "back net"},
     {"term": "Modbus", "alias": "mod bus"},
-    {"term": "CRAH", "ipa": "krɑː", "note": "said as one word, like 'craw'"},
-    {"term": "CRAHs", "ipa": "krɑːz"},
+    {"term": "CRAH", "ipa": "krɑː", "say": "craw", "note": "said as one word, like 'craw'"},
+    {"term": "CRAHs", "ipa": "krɑːz", "say": "craws"},
     {"term": "CRAC", "alias": "crack"},
     {"term": "CRACs", "alias": "cracks"},
     {"term": "ATS", "alias": "A T S"},
