@@ -1,0 +1,6 @@
+{
+  "_about": "Terms only this episode needs. Same format as the series lexicon.json; an entry here wins over the series entry for this episode.",
+  "terms": [
+    {"term": "2 AM", "alias": "two A M", "note": "the next episode's title, spoken in the last segment"}
+  ]
+}

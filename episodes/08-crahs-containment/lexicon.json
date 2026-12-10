@@ -1,0 +1,6 @@
+{
+  "_about": "Pronunciations this episode needs on top of the series lexicon. Same format as the root lexicon.json.",
+  "terms": [
+    {"term": "ASHRAE", "alias": "ash ray", "note": "said as a word: ASH-ray"}
+  ]
+}

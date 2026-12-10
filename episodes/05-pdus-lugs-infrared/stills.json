@@ -1,0 +1,8 @@
+[
+  {"at": "s06+6", "name": "pdu-transformer-and-output-panels"},
+  {"at": "s08+10", "name": "three-ways-to-a-rack"},
+  {"at": "s11+10", "name": "forty-percent-rule-on-failover"},
+  {"at": "s15+5.5", "name": "thermal-view-of-the-tap-boxes"},
+  {"at": "s17+5", "name": "one-phase-against-its-twins"},
+  {"at": "s21+7", "name": "what-monitoring-cannot-see"}
+]

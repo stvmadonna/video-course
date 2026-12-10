@@ -1,0 +1,9 @@
+{
+  "_about": "Terms only episode 12 needs, in the same format as the series lexicon.json (which already covers BACnet, Modbus, CRAH, BMS, EPMS, PLC and '4 to 20 mA'). An entry here wins over a series entry for the same term.",
+  "terms": [
+    {"term": "mA", "alias": "milliamps", "note": "for '4 mA', '20 mA' on their own; the series lexicon handles the whole phrase '4 to 20 mA'"},
+    {"term": "PLCs", "alias": "P L C's"},
+    {"term": "live zero", "ipa": "ˈlaɪv ˈzɪroʊ", "say": "live zero", "note": "live as in alive, not as in 'to live'"},
+    {"term": "live panel", "ipa": "ˈlaɪv ˈpænəl", "say": "live panel", "note": "live as in alive"}
+  ]
+}

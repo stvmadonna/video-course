@@ -1,0 +1,8 @@
+[
+  {"at": "s02+3", "name": "hook-hall-server-inlet"},
+  {"at": "s08+4", "name": "crah-cutaway-five-parts"},
+  {"at": "s14+7", "name": "containment-door-open-and-missing-panel"},
+  {"at": "s17+6", "name": "inlet-recommended-range"},
+  {"at": "s21+6", "name": "fan-failure-room-compensates"},
+  {"at": "s28+4", "name": "checks-filter-pressure-drop"}
+]
