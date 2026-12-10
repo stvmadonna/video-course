@@ -62,6 +62,8 @@ export const SITE_CAM = {
   hall: (t = 0, move?: number): CamKey => ({t, pos: [29, 15, 20], target: [18, 1.2, 0.5], move}),
   /** The plant room: chillers, pumps, exchanger, buffer tank. */
   plant: (t = 0, move?: number): CamKey => ({t, pos: [24, 17, 9], target: [6, 1, -9], move}),
+  /** The two tower cells, seen over the plant room. */
+  towers: (t = 0, move?: number): CamKey => ({t, pos: [27, 14, 2], target: [7, 3, -15.5], move}),
   /** Towers in front, plant room behind: from the yard. */
   yard: (t = 0, move?: number): CamKey => ({t, pos: [30, 17, -38], target: [7, 2.4, -11], move}),
 };
