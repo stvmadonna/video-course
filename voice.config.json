@@ -1,5 +1,5 @@
 {
-  "provider": "piper",
+  "provider": "azure",
   "voice": "en-US-AndrewNeural",
   "locale": "en-US",
   "rate": "0%",

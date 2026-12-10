@@ -99,4 +99,7 @@ export function layout(parsed, durations, extra = {}) {
   };
 }
 
-export const fmtTime = (s) => `${Math.floor(s / 60)}:${String(Math.round(s % 60)).padStart(2, '0')}`;
+export const fmtTime = (s) => {
+  const r = Math.round(s); // round first, so 239.6 s prints 4:00 and not 3:60
+  return `${Math.floor(r / 60)}:${String(r % 60).padStart(2, '0')}`;
+};
