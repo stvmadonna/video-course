@@ -1,0 +1,15 @@
+# Usage (from the repo root on the homelab):
+#   docker compose -f homelab/compose.yml build
+#   docker compose -f homelab/compose.yml run --rm render npm ci
+#   docker compose -f homelab/compose.yml run --rm render npx remotion browser ensure
+#   docker compose -f homelab/compose.yml run --rm render npm run render -- 01-utility-to-rack --frames 0-899
+services:
+  render:
+    build: .
+    working_dir: /work
+    volumes:
+      - ..:/work
+    cpus: 8          # leave headroom for Home Assistant, Scrypted and voice
+    mem_limit: 12g
+    shm_size: 2g
+    init: true

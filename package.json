@@ -1,0 +1,35 @@
+{
+  "name": "ce-video",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Remotion pipeline for the datacenter critical-environment video series",
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "vendor": "node scripts/vendor-explorer.mjs",
+    "timings": "node scripts/build-timings.mjs",
+    "tts": "node scripts/tts.mjs",
+    "voice-samples": "node scripts/voice-samples.mjs",
+    "render": "node scripts/render.mjs",
+    "stills": "node scripts/stills.mjs",
+    "bench": "node scripts/render.mjs --bench",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource/barlow": "5.3.1",
+    "@fontsource/ibm-plex-sans": "5.3.1",
+    "@remotion/bundler": "4.0.549",
+    "@remotion/cli": "4.0.549",
+    "@remotion/renderer": "4.0.549",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.549",
+    "three": "0.128.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@types/three": "0.128.0",
+    "typescript": "^5.6.0"
+  }
+}

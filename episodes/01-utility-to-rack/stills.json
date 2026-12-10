@@ -1,0 +1,8 @@
+[
+  {"at": "s01+3", "name": "hook-utility-lost"},
+  {"at": "s10+5", "name": "ups-rectifier-batteries-inverter"},
+  {"at": "s15+6.5", "name": "rack-side-a-lost"},
+  {"at": "s20+8.6", "name": "transfer-point-two-layouts"},
+  {"at": "s26+4", "name": "outage-transfer-to-generator"},
+  {"at": "s34+6", "name": "checks-infrared-hot-lug"}
+]

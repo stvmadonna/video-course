@@ -1,0 +1,10 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "locale": "en-US",
+  "rate": "0%",
+  "pitch": "0%",
+  "outputFormat": "riff-48khz-16bit-mono-pcm",
+  "trimSilence": true,
+  "sampleVoices": ["en-US-AndrewNeural", "en-US-AvaNeural", "en-US-BrianNeural"],
+  "sampleText": "When the utility fails, the office lights may blink. The servers never notice. The UPS carries the load instantly from its batteries, the ATS sends the generators a start signal, and about ten seconds later a 480 volt bus is live again. Downstream, a PDU and an RPP feed each rack on side A and side B."
+}
