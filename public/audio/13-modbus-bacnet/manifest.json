@@ -1,0 +1,230 @@
+{
+  "s01": {
+    "hash": "c6557c292094ac26",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "Two languages carry most of what a datacenter's controls say to each other."
+  },
+  "s02": {
+    "hash": "22595a7b9be3ca40",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "One is numbered boxes of numbers. The other is named objects that describe themselves. They are Modbus and BACnet."
+  },
+  "s03": {
+    "hash": "476cb764d16c1877",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "Modbus is the older and simpler one. A device is a table of numbered boxes called registers, and each holds one whole number."
+  },
+  "s04": {
+    "hash": "99fa1fa3fc068e0a",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "The client asks for a register by its number. The server, the device with the data, sends back what is in it."
+  },
+  "s05": {
+    "hash": "0c0b63511ffa4ffd",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "That is all. No name, no unit. What the number means is written in a document from the manufacturer, called the register map."
+  },
+  "s06": {
+    "hash": "583764cee4cffbc5",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "You meet it mostly on the power side: meters, power distribution units, battery systems and generators. That split is typical, not a rule."
+  },
+  "s07": {
+    "hash": "b69281e60c622e9b",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "It travels two ways: on RS-485, a twisted pair chained from device to device, or over the ordinary network, as Modbus TCP."
+  },
+  "s08": {
+    "hash": "c37db6fb4d43cba3",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "Now read one. The client asks for the register at address 100, and the meter answers 4803."
+  },
+  "s09": {
+    "hash": "cf25ed70296f8dc5",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "The map says voltage, in tenths of a volt. So 4803 means 480.3 volts. Miss the scale and you are wrong by ten times."
+  },
+  "s10": {
+    "hash": "c5c7900fc0a2f904",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "Three classic traps. First, the address. The map may call this register 40101, while on the wire it is address 100. A tool that counts the other way reads the neighbour."
+  },
+  "s11": {
+    "hash": "354c40a3d38515e1",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "Second, a big value takes two registers, and the standard does not say which comes first. Read them backwards and you get nonsense, or a believable wrong number."
+  },
+  "s12": {
+    "hash": "5ba77ad65e422d75",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "Third, the sign. Read a negative number the wrong way, and minus five degrees becomes six and a half thousand."
+  },
+  "s13": {
+    "hash": "6152ee63e6c67e09",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "BACnet, the standard language of building automation, works the other way round. Every point is an object that describes itself."
+  },
+  "s14": {
+    "hash": "3efa0bdc4ae2fca8",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "Ask an analog input for its properties and it answers with a name, a present value, its units, and whether that value can be trusted."
+  },
+  "s15": {
+    "hash": "0305a4c180415631",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "A tool can even ask the whole network who is there, and every device answers."
+  },
+  "s16": {
+    "hash": "1c215f73dd9fe425",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "It travels over the ordinary network, or on RS-485 between small controllers, where it is called MS/TP."
+  },
+  "s17": {
+    "hash": "b19c54b6762eb01c",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "Here is the same temperature both ways. Modbus hands you 680 and leaves the meaning to the map. BACnet hands you 68 degrees, supply air temperature, no fault."
+  },
+  "s18": {
+    "hash": "75fcf6b0bb5c56b7",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "One more idea. Several things may want to command the same valve: the program, an operator, a safety system."
+  },
+  "s19": {
+    "hash": "b6fcaa31241f897f",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "So every commandable point has sixteen slots. The lowest number that holds a value wins."
+  },
+  "s20": {
+    "hash": "a49d82244c419cd5",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "Here the control program writes at slot sixteen, a typical choice, and asks for 60 percent."
+  },
+  "s21": {
+    "hash": "33830bbcffe1eab6",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "For a test, an operator overrides the valve to 100 percent. That lands in slot eight, the manual operator slot, and it wins."
+  },
+  "s22": {
+    "hash": "0fda6fa842adb5a4",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "Test over, the operator types in 60 instead of releasing. The screen looks right, but slot eight still holds a value."
+  },
+  "s23": {
+    "hash": "0fa403a93981eb3d",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "Hours later the load rises and the program asks for 85. The valve does not move."
+  },
+  "s24": {
+    "hash": "0e0c3f7111aee8b2",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "The fix is to relinquish: release the slot, so it empties and the program is back in control."
+  },
+  "s25": {
+    "hash": "1dbebca116efdf9b",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "So what does a controls technician check?"
+  },
+  "s26": {
+    "hash": "c575e5d180b71e48",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "The map or the object list against the device itself. Compare the screen with the device's own display until they agree."
+  },
+  "s27": {
+    "hash": "7c0ac241ec61359f",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "Overrides left in place. Read the whole priority array, and release only by the site's procedure."
+  },
+  "s28": {
+    "hash": "d7c85c0ee8a050ac",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "A switch left in Hand at the equipment. It beats every command on the network, and it may not show on the screen."
+  },
+  "s29": {
+    "hash": "fcd7001556cc956e",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "And communication loss. A value that never changes may be a dead link, or a gateway repeating its last good number. Make sure it alarms."
+  },
+  "s30": {
+    "hash": "83c2f44dce9e3b26",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "One line to keep for an interview."
+  },
+  "s31": {
+    "hash": "a929792bdf891ef4",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "Modbus tells you a number. BACnet tells you what the number is. Check the map either way."
+  },
+  "s32": {
+    "hash": "286e6fc186641bb8",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "Three questions. One: a new meter answers, but the number on the screen is nonsense. Where do you look?"
+  },
+  "s33": {
+    "hash": "ca5948f8ce9a3444",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "At the decoding. Check the register map: the address, the scale, the sign, and which register comes first."
+  },
+  "s34": {
+    "hash": "1d3104b0e0396508",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "Two: in a priority array, which slot wins?"
+  },
+  "s35": {
+    "hash": "0a3c00fdf3e99d5a",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "The lowest number that holds a value. An operator at eight beats a program at sixteen."
+  },
+  "s36": {
+    "hash": "2a947c779b7d06be",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "Three: an operator typed in the right value instead of releasing an override. What goes wrong?"
+  },
+  "s37": {
+    "hash": "0da15435f29aaec5",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "The slot stays occupied, so the program is locked out. Relinquish it instead."
+  },
+  "s38": {
+    "hash": "01f40a48ab78b43d",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "Next time, the last episode: loops and the six faults."
+  }
+}
