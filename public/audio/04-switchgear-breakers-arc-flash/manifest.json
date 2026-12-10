@@ -1,228 +1,228 @@
 {
   "s01": {
-    "hash": "60aacece1c2110e5",
+    "hash": "1b53b87b4b73ab53",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "A short circuit can push tens of thousands of amps through a cable. One device on site is built to interrupt that: the circuit breaker."
   },
   "s02": {
-    "hash": "638febc7e61f4d16",
+    "hash": "252c44fffa5c7e3e",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "What it takes to do that safely is why switchgear is built the way it is."
   },
   "s03": {
-    "hash": "26946ee4bde1e3ac",
+    "hash": "94b12e0b44c4b294",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Start with the lineup."
   },
   "s04": {
-    "hash": "537211015835bcd5",
+    "hash": "91358abe1bd2fbdf",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Low voltage switchgear is the building's distribution hub. Power comes in through one big main breaker."
   },
   "s05": {
-    "hash": "0c2293d00d77547f",
+    "hash": "7b7a3cb1c2c12144",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "It spreads along a horizontal bus, copper bars running the length of the lineup, and drops down a vertical bus in each section."
   },
   "s06": {
-    "hash": "922a99c1de91af27",
+    "hash": "ece0cb60b022b2a6",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Each feeder breaker takes power off that bus for one load, and the cables leave from bolted lugs at the back."
   },
   "s07": {
-    "hash": "bd3d4725814ee250",
+    "hash": "f80b865c2b6fc648",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Inside each breaker, current sensors feed a trip unit: a small relay that decides when to open."
   },
   "s08": {
-    "hash": "d00947b46fd2b665",
+    "hash": "f803f1f43f7c8cf3",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "When its contacts part, an arc forms between them. Arc chutes, stacks of metal plates, split the arc and cool it until it goes out."
   },
   "s09": {
-    "hash": "3aecbb91b500e877",
+    "hash": "c686dc4c7e054054",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "A feeder breaker can also be racked out: cranked out on its rails until it lets go of the bus. Connected, test, then disconnected."
   },
   "s10": {
-    "hash": "1f0db06fc39bd975",
+    "hash": "10109e91e6675462",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "A breaker trips for three reasons. An overload trips it slowly. A short circuit trips it at once. A ground fault is current leaking to grounded metal."
   },
   "s11": {
-    "hash": "6d0ab0dc8133b28b",
+    "hash": "4bbe5c17e7a12bae",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Which breaker trips matters just as much. The one nearest the fault should open, so only that load goes dark. That is selective coordination."
   },
   "s12": {
-    "hash": "dc162569a8674d63",
+    "hash": "48cdb8b897b68836",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "If that breaker fails to trip, the main opens instead, and the whole bus goes dark."
   },
   "s13": {
-    "hash": "a40ad296e5b3c76d",
+    "hash": "bd5556c3daaa07eb",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "And settings that are too tight trip a healthy feeder on a harmless surge. So every setting comes from a coordination study."
   },
   "s14": {
-    "hash": "65b8fc91dea621da",
+    "hash": "dbf66d4afd644718",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "The worst fault is an arc flash: current jumping through the air. Extreme heat, a pressure blast and molten metal, in a fraction of a second."
   },
   "s15": {
-    "hash": "8d965c736ad3c51b",
+    "hash": "acd4c8c87b9ad81a",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Three things set how bad it is. First, how much fault current the source can deliver."
   },
   "s16": {
-    "hash": "38535aa309058ddf",
+    "hash": "4746479c4dbb7538",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Second, how long it lasts before a breaker or a relay clears it. A slow breaker means a longer arc."
   },
   "s17": {
-    "hash": "94b3a338ad91c051",
+    "hash": "06c48c914e94c417",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Third, how close you are, because the energy falls off quickly with distance."
   },
   "s18": {
-    "hash": "b74a2b6d98b07fbd",
+    "hash": "f26068e927dc372f",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "The label on the gear gives the energy at a working distance, and the arc flash boundary. It comes from the site's study, and it assumes the breakers are maintained."
   },
   "s19": {
-    "hash": "48dd1e7957fb62e1",
+    "hash": "c5a8fb05ba873205",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "So the safest way to work on switchgear is with it dead. The principle is the same everywhere, and the order matters."
   },
   "s20": {
-    "hash": "98fa7a48dc1f8eed",
+    "hash": "463cc06d77d07961",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Plan the job, and find every source that can feed it."
   },
   "s21": {
-    "hash": "6c010e5cb676bca3",
+    "hash": "b4013225f10d1643",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "De-energize: open the breaker, and rack it out where the gear allows."
   },
   "s22": {
-    "hash": "65f9672438de43e2",
+    "hash": "b9de8c95565194bc",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Lock out and tag out, so it cannot be closed while anyone is working."
   },
   "s23": {
-    "hash": "2d29ef270aa50140",
+    "hash": "437b6bc47eddd170",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Then test for absence of voltage, with a meter proven on a live source before and after."
   },
   "s24": {
-    "hash": "c1cd0fdbb83207e9",
+    "hash": "a94bd7bcbccfa7a8",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Only then, work. Your site's procedures, the label on the gear and its qualified person rules govern every step."
   },
   "s25": {
-    "hash": "0afea07fc5f45f39",
+    "hash": "cae23d238a1e7ab3",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "So what does a technician check? Four things."
   },
   "s26": {
-    "hash": "1390f189f308dc91",
+    "hash": "ba32eee0a714932e",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Infrared scans under load, looking for one lug running hotter than its twins."
   },
   "s27": {
-    "hash": "ecc3d2feb05d10ab",
+    "hash": "ac251b5fba63e9a9",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Breaker maintenance records: when each one was last operated and trip tested."
   },
   "s28": {
-    "hash": "324920e516cf666a",
+    "hash": "46dbdaaccc593c20",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Trip settings on each breaker, against the coordination study."
   },
   "s29": {
-    "hash": "5360d9a805fa1136",
+    "hash": "102d838ea3f706d7",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "And arc flash labels that are current, because a label is only as good as the study behind it."
   },
   "s30": {
-    "hash": "83c2f44dce9e3b26",
+    "hash": "dd6fad90ba9395f2",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "One line to keep for an interview."
   },
   "s31": {
-    "hash": "7d29d2f9c097abd5",
+    "hash": "cc8f49b9de09f510",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Test before touch. A breaker that says open has not proved the bus is dead."
   },
   "s32": {
-    "hash": "f722fb7c85e12604",
+    "hash": "3479695286648763",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Three questions. One: a fault on one feeder. Which breaker should trip?"
   },
   "s33": {
-    "hash": "63574dcf6436737f",
+    "hash": "14ea1a2d2764ac17",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "The one nearest the fault, and only that one."
   },
   "s34": {
-    "hash": "51e742a77644eaf5",
+    "hash": "f9aa824857d72b87",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Two: what three things set how bad an arc flash is?"
   },
   "s35": {
-    "hash": "a5e1925002c43f10",
+    "hash": "67955063b7c620d0",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "The fault current, the time to clear it, and the distance."
   },
   "s36": {
-    "hash": "45fc00fce7508b41",
+    "hash": "286b23fba736781b",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Three: a breaker is open, locked and tagged. What is still missing before anyone touches the bus?"
   },
   "s37": {
-    "hash": "166311737fd22130",
+    "hash": "6b73e70b918a9b73",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "A test for absence of voltage, with a proven meter."
   },
   "s38": {
-    "hash": "908bd033d6f3d80c",
+    "hash": "1564054dc8c1c1c9",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Next time: PDUs, lugs and infrared scans."
