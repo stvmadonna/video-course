@@ -2,7 +2,7 @@
 #   docker compose -f homelab/compose.yml build
 #   docker compose -f homelab/compose.yml run --rm render npm ci
 #   docker compose -f homelab/compose.yml run --rm render npx remotion browser ensure
-#   docker compose -f homelab/compose.yml run --rm render npm run render -- 01-utility-to-rack --frames 0-899
+#   docker compose -f homelab/compose.yml run --rm render npm run render -- 01-utility-to-rack --frames 0-899 --concurrency 4
 services:
   render:
     build: .
@@ -13,6 +13,12 @@ services:
     mem_limit: 12g
     shm_size: 2g
     init: true
+    devices:           # the Intel UHD 630, for GPU-backed WebGL (angle-egl; --gl vulkan cannot create a WebGL context here)
+      - /dev/dri:/dev/dri
+    group_add:
+      - "993"          # the host's render group, which owns /dev/dri/renderD128
+    environment:
+      REMOTION_GL: angle-egl   # GPU WebGL through Mesa (iris); about 10x faster than swangle here. --gl swangle to compare
     env_file:          # AZURE_SPEECH_KEY / AZURE_SPEECH_REGION live in ../.env on the homelab only (gitignored)
       - path: ../.env
         required: false
