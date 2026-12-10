@@ -1,246 +1,246 @@
 {
   "s01": {
-    "hash": "490e7dfadbbc46fc",
+    "hash": "7ec6fbb5da2c7fe7",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "A server cares about one thing in this room: the temperature of the air at its inlet."
   },
   "s02": {
-    "hash": "b521d5a7415646a8",
+    "hash": "4fe822ee428bc9f4",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Everything else in the hall exists to control that one number."
   },
   "s03": {
-    "hash": "02bc4f43d83a0db9",
+    "hash": "937d197c6cd79821",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "This episode opens up the cooler, a computer room air handler, or CRAH, then follows the air around the hall."
   },
   "s04": {
-    "hash": "6db18a3937edc57b",
+    "hash": "4e0d8b3a8c3366f3",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Warm air from the hall enters at the top, and passes through filters that keep dust off the coil."
   },
   "s05": {
-    "hash": "2016422c8ce84273",
+    "hash": "338e304036227f6d",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Then it crosses the coil: copper tubes with thin fins, full of chilled water from the plant."
   },
   "s06": {
-    "hash": "82be58701f4a9481",
+    "hash": "3124268b9feeb19a",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "The air gives its heat to the water. A control valve meters how much water flows through the coil."
   },
   "s07": {
-    "hash": "2e539a5a0544f019",
+    "hash": "de26ecebf7d2d3e4",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Fans at the bottom pull the air through, and push it back out to the room, cool."
   },
   "s08": {
-    "hash": "e0f3b4369faef617",
+    "hash": "166266002cbd15e1",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Sensors watch the return and supply air, and a controller runs the valve and the fans."
   },
   "s09": {
-    "hash": "bec44b7acd82d333",
+    "hash": "a0c0f0ddfa815bff",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "A CRAH has no compressor: it needs chilled water from a plant. A CRAC, a computer room air conditioner, has its own compressor and refrigerant."
   },
   "s10": {
-    "hash": "62943cd7603589d3",
+    "hash": "73770bcb1647061c",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Now the room. The CRAH blows cool air into the room, and server fans pull it in at the front of each rack."
   },
   "s11": {
-    "hash": "f35801c43936c1c0",
+    "hash": "000c7ef15a704f41",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Inside the servers the air picks up heat, typically 20 to 30 degrees, and comes out the back."
   },
   "s12": {
-    "hash": "83804a5025607863",
+    "hash": "194c924a551dbf3f",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "The backs face each other across a hot aisle, closed in with doors and a roof. That is containment."
   },
   "s13": {
-    "hash": "169f04b6e2123a8e",
+    "hash": "d44a9644c4f967a7",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "The hot air rises into the ceiling space and returns to the top of the CRAH."
   },
   "s14": {
-    "hash": "cdb47e339a6b077d",
+    "hash": "c1eb8f119ea5eee6",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Mixing is the enemy. An open door or a missing blanking panel lets hot air leak back to the server inlets."
   },
   "s15": {
-    "hash": "1edbe8b1b973cd19",
+    "hash": "4dc02790edae3d69",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "This is one common layout. Other halls use a raised floor, fan walls, or liquid cooling at the rack."
   },
   "s16": {
-    "hash": "771f60713b162cd5",
+    "hash": "b25c2b049d717ae5",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "The CRAH controls two things. The valve holds the supply air temperature: more water through the coil, cooler air."
   },
   "s17": {
-    "hash": "c4d278709d260b45",
+    "hash": "3a4aceedcb269d9f",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "The target is the server inlet. A widely used guideline, from ASHRAE, recommends about 64 to 81 degrees there."
   },
   "s18": {
-    "hash": "16e4bce7ddcb31a8",
+    "hash": "a8c514b6a7dc48f2",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "The fans hold the airflow. In many halls their speed follows the small pressure difference between the cold and hot sides."
   },
   "s19": {
-    "hash": "c0923331f8f89281",
+    "hash": "5b9a047df99bef29",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "The setpoints are site settings. So is the dew point limit that keeps cold pipes and coils dry."
   },
   "s20": {
-    "hash": "7c86f2c4a6e2b602",
+    "hash": "4a67a38b6f16b834",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Now a failure: one of the three fans in a CRAH stops. The times and numbers here are one example."
   },
   "s21": {
-    "hash": "d3dd9566649a016e",
+    "hash": "13a0d79d47d20c1f",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "That unit loses about a third of its airflow. Within seconds the controls speed up the other fans to cover."
   },
   "s22": {
-    "hash": "816c0b1058701bb1",
+    "hash": "23a086dc27364abf",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "A few minutes later the racks nearest the unit read a few degrees warmer. The rest of the hall holds."
   },
   "s23": {
-    "hash": "bd41b13add52f8a7",
+    "hash": "b24c843f1cf3bc62",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Nothing is in danger, but the spare capacity is now in use until a technician swaps the fan."
   },
   "s24": {
-    "hash": "ba4c26408ed6049f",
+    "hash": "ac3537dfb722f674",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Other failures are quieter. A valve stuck shut blows hot air into the cold aisle, which is worse than a unit that is off."
   },
   "s25": {
-    "hash": "6b35bd0ed4a4c768",
+    "hash": "23c68629ba9c1318",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "A drifting sensor makes a unit under-cool while it reports that all is well. Independent rack sensors catch it."
   },
   "s26": {
-    "hash": "aabb91321a878b7f",
+    "hash": "769f3039f91ea499",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "And after a power blip, every unit should restart by itself. One that waits for a person leaves the hall warming."
   },
   "s27": {
-    "hash": "dcc26d588ff3738a",
+    "hash": "9ad0a226462c5cac",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "So what does a technician check? Five things."
   },
   "s28": {
-    "hash": "542e9169a70dbce5",
+    "hash": "db7ee3882d8feb85",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Filter pressure drop. Filters are changed when the drop reaches its limit, not by the calendar alone."
   },
   "s29": {
-    "hash": "3f20383af949b1f2",
+    "hash": "ceaeb184d85aae5a",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "The valve: stroked fully open and fully shut, with the supply air following the command."
   },
   "s30": {
-    "hash": "6ec81bb5fa364fed",
+    "hash": "59a267dd2b16d1b8",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "The sensors: compared against a calibrated meter, and against the rack inlet sensors."
   },
   "s31": {
-    "hash": "0375d7482befacc7",
+    "hash": "6a7c3a8a82274174",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Leak detection under the unit and along the pipes, tested."
   },
   "s32": {
-    "hash": "0eaa5622aa4e97d4",
+    "hash": "9f59a62f5c7b8802",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "And containment: doors closed, panels in place, and a blanking panel in every empty slot."
   },
   "s33": {
-    "hash": "83c2f44dce9e3b26",
+    "hash": "dd6fad90ba9395f2",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "One line to keep for an interview."
   },
   "s34": {
-    "hash": "06845257df7808b6",
+    "hash": "ce00965e35c2de5d",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Measure at the server inlet. That is the only temperature the load feels."
   },
   "s35": {
-    "hash": "d2856d8a9bbb8996",
+    "hash": "eacfc2686d3d669e",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Three questions. One: what is the difference between a CRAH and a CRAC?"
   },
   "s36": {
-    "hash": "a602d2bd3ab64095",
+    "hash": "240be40dd93ece64",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "A CRAH uses chilled water from a plant. A CRAC has its own compressor and refrigerant."
   },
   "s37": {
-    "hash": "6f4b5d239bdda177",
+    "hash": "d70c0e3e9310a328",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Two: a containment door is left open. What happens at the server inlets nearby?"
   },
   "s38": {
-    "hash": "7c5fffa5f00f01c6",
+    "hash": "63cd455632cbc2cc",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Hot air leaks back and mixes with the supply, so those inlets get warmer."
   },
   "s39": {
-    "hash": "31549fa68389637b",
+    "hash": "85dcb626ebe4aa9b",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Three: supply air is as warm as return air, but the screen shows the valve fully open. Why?"
   },
   "s40": {
-    "hash": "1e6a5e8f4cf3f602",
+    "hash": "e9c545c98fa57dcf",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "The valve is stuck shut, or its actuator has failed. No water is flowing through the coil."
   },
   "s41": {
-    "hash": "5b29e01f8ae04e95",
+    "hash": "51334e1655dd6f84",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Next time: redundancy. What N, N plus one and two N really mean."
