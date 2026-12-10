@@ -1,192 +1,192 @@
 {
   "s01": {
-    "hash": "cc9a799c314754cc",
+    "hash": "6f381b415c746458",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Two in the morning. The phone rings. A high temperature alarm, in one data hall."
   },
   "s02": {
-    "hash": "95d794c89b256a2a",
+    "hash": "ac9d6adeb75e8eb5",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "You cannot fix it from the phone, and you do not have to. What you control is the first five minutes, and they decide how the next five hours go."
   },
   "s03": {
-    "hash": "821b7b1e354c1e2a",
+    "hash": "96b2c979e1333810",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "So: what to ask, in what order, and what to write down."
   },
   "s04": {
-    "hash": "aaeb4f82a4a754d4",
+    "hash": "6d16c78645446399",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "The first question is never about the equipment. Is anyone hurt or in danger? Any smoke, fire, or water near electrical gear?"
   },
   "s05": {
-    "hash": "c30d7822c22aa41c",
+    "hash": "74fe3a3a3b34ae9f",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "If yes, people come first, and the site's emergency procedure runs before anything else."
   },
   "s06": {
-    "hash": "df7d0df77d974f3a",
+    "hash": "367d415bf84f8b89",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Second: is the load still up, and how long do we have? Here the clock is how fast the air is warming. On a power call, it is battery minutes."
   },
   "s07": {
-    "hash": "5116c61797dcfb78",
+    "hash": "50baa84f3023ac7c",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Third: what exactly do you see? Ask for readings, not conclusions. \"It looks fine\" tells you nothing. \"The display says fan two fault\" is something you can use."
   },
   "s08": {
-    "hash": "7923690dddfd6ee8",
+    "hash": "92d7f37fc224ea08",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "One question at a time, and repeat the answer back. A calm voice gets better answers than a fast one."
   },
   "s09": {
-    "hash": "49053bc9b2274520",
+    "hash": "69a17224f73a6b47",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Now the rule that matters most: stabilise before you diagnose."
   },
   "s10": {
-    "hash": "21af61645fc28135",
+    "hash": "3c306e3e7921fc74",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Here, one fan has failed in a computer room air handler, a CRAH. You do not need to know why yet. You need to know the hall is still being cooled."
   },
   "s11": {
-    "hash": "b848abcd2e9d5d44",
+    "hash": "98260634b39dab35",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "And it is. The neighbouring units have sped up, and they are carrying the heat. The spare unit is no longer spare."
   },
   "s12": {
-    "hash": "47430b232fcd65c7",
+    "hash": "969ad2e7686c1cc5",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "So protect what is left. Planned work that leans on those units stops now, and nobody resets or restarts anything just to see what happens."
   },
   "s13": {
-    "hash": "5ad239ea23aea5a1",
+    "hash": "9b95296a5b1de147",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Then look at the clock again. Is the temperature holding, or still climbing? Holding means you have time to think."
   },
   "s14": {
-    "hash": "62832d22ef92ae51",
+    "hash": "e57a837080c7c48d",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Now diagnose, and read the system in order. Three steps, and one warning."
   },
   "s15": {
-    "hash": "a80a93e993cdc316",
+    "hash": "78c7556b6e0db45b",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "First, the alarms, sorted by time. The earliest one is usually nearest the cause. The rest are consequences."
   },
   "s16": {
-    "hash": "f19d7d6b20a7aa83",
+    "hash": "26128b27bf459f5c",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Second, the trends. If the chilled water supply is flat, the plant is fine and this is one unit. If it is climbing too, look upstream, at the chillers."
   },
   "s17": {
-    "hash": "59d060bfdf22f893",
+    "hash": "b5e6aaf619e55e60",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Third, walk it. Someone goes to the unit and reads its own display. If the unit and the control room screen disagree, that is a finding in itself."
   },
   "s18": {
-    "hash": "db312a29c6a74f1c",
+    "hash": "4d604af281a428c9",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "And the warning: do not trust one sensor. Check it against its neighbours, or against a handheld meter. And a screen where nothing moves may just have lost its link."
   },
   "s19": {
-    "hash": "da6ea914bd024ea3",
+    "hash": "62c2e89ca494fa80",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Escalate early, and with facts. What happened, where, since when, and what has been done. Then say when your next update will be, and keep that time."
   },
   "s20": {
-    "hash": "fe9db57cf511d1a9",
+    "hash": "f42928ff8238c3b0",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Who to call, and how fast, is set by each operator. The habit is the same everywhere: an early call that turns out small costs little."
   },
   "s21": {
-    "hash": "d22a97f78c633d59",
+    "hash": "4fee979fa8f0c674",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "For the fix, follow the EOP, the emergency operating procedure. It was written on a calm day by people who know the equipment. Improvising comes last."
   },
   "s22": {
-    "hash": "b77ac50de47db47d",
+    "hash": "ca1fb22e6808c3b4",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Afterward, write it up: the timeline, the root cause, and what will change. If you wrote the times down as you went, the timeline is already done."
   },
   "s23": {
-    "hash": "6c3058d1b3ea4a32",
+    "hash": "84a74c24ec7a3718",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Keep it blameless, specific and dated. \"Technician error\" is not a root cause. Ask why the system allowed it, and give every fix an owner and a date."
   },
   "s24": {
-    "hash": "83c2f44dce9e3b26",
+    "hash": "dd6fad90ba9395f2",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "One line to keep for an interview."
   },
   "s25": {
-    "hash": "123bb61c1f20b391",
+    "hash": "a20ba26af75e53bd",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Stabilise, then diagnose, then fix. And write down the time at each step."
   },
   "s26": {
-    "hash": "71b12e1e25ea8507",
+    "hash": "1efcca57a5038863",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Three questions. One: what is the first question on any incident call?"
   },
   "s27": {
-    "hash": "0b952df382275d1a",
+    "hash": "a5e6b140fbdce599",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Is anyone hurt or in danger?"
   },
   "s28": {
-    "hash": "2145cb208a220cf0",
+    "hash": "330e42c3d49954c2",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Two: a unit has failed and the hall is warm. What comes before finding the cause?"
   },
   "s29": {
-    "hash": "0a66fa9c715f143c",
+    "hash": "ea5fc27ebe4b1a72",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Stabilise. Confirm the remaining units are carrying the load, and stop any work that leans on them."
   },
   "s30": {
-    "hash": "5edd2bd3ba011825",
+    "hash": "5b0eb6f0374fe915",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Three: what goes into an escalation?"
   },
   "s31": {
-    "hash": "88b2f876970f3353",
+    "hash": "a54bbe693f0b21ae",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "What happened, where, since when, what has been done, and the time of the next update."
   },
   "s32": {
-    "hash": "6291f5832e13fd41",
+    "hash": "3190f859552774ee",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Next time: controls, in layers, and the signals between them."
