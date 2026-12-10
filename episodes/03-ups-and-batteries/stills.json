@@ -1,0 +1,8 @@
+[
+  {"at": "s02+4.6", "name": "hook-flicker-output-unbroken"},
+  {"at": "s07+4", "name": "inside-double-conversion"},
+  {"at": "s10+9", "name": "inside-one-open-block"},
+  {"at": "s14+8", "name": "discharge-rectifier-ramps-in"},
+  {"at": "s17+6", "name": "bypass-static-switch"},
+  {"at": "s27+5", "name": "checks-readings-on-every-block"}
+]
