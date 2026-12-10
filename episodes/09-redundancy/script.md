@@ -7,7 +7,6 @@ courseDay: 10
 next: Maintenance and MOPs
 titleCard: 4
 endCard: 3.5
-gap: 0.2
 ---
 
 # Episode 9: Redundancy: N, N+1 and 2N

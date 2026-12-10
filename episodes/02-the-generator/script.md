@@ -7,7 +7,6 @@ courseDay: 3
 next: UPS and batteries
 titleCard: 4
 endCard: 3.5
-gap: 0.2
 ---
 
 # Episode 2: The generator

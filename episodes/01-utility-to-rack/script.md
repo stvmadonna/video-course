@@ -7,7 +7,6 @@ courseDay: 1
 next: The generator
 titleCard: 4
 endCard: 3.5
-gap: 0.2
 ---
 
 # Episode 1: From the utility to the rack

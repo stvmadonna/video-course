@@ -59,19 +59,28 @@ export function parseScript(id) {
   return {id, dir, meta, chapters, segments};
 }
 
+// Series pacing, in seconds of silence. An episode's front matter can override either one.
+//   gap         after every segment (one or two sentences), so the voice takes a breath
+//   chapterGap  where the next segment opens a new "## Chapter": the pause between subjects
+// Voice clips are trimmed of their own silence, so these gaps are all the silence there is.
+export const PACING = {gap: 0.5, chapterGap: 1.1};
+
 /**
  * Lay segments end to end. `durations[i]` is the spoken length of segment i in seconds.
- * Title card first, then each segment, a gap, and any pause the script asks for; end card last.
+ * Title card first, then each segment, a gap (the longer chapter gap before a new chapter),
+ * and any pause the script asks for; end card last.
  */
 export function layout(parsed, durations, extra = {}) {
   const {meta, chapters, segments} = parsed;
   const r = (x) => Math.round(x * 1000) / 1000;
-  const gap = Number(meta.gap ?? 0.25);
+  const gap = Number(meta.gap ?? PACING.gap);
+  const chapterGap = Math.max(gap, Number(meta.chapterGap ?? PACING.chapterGap));
   let t = Number(meta.titleCard ?? 4);
   const segs = segments.map((s, i) => {
     const start = t;
     const end = start + durations[i];
-    t = end + gap + s.pause;
+    const next = segments[i + 1];
+    t = end + (next && next.chapter !== s.chapter ? chapterGap : gap) + s.pause;
     return {id: s.id, n: s.n, chapter: s.chapter, text: s.text, words: s.words, start: r(start), end: r(end), duration: r(durations[i]), pauseAfter: s.pause, ...(extra.perSegment ? extra.perSegment(s, i) : {})};
   });
   const duration = r(t + Number(meta.endCard ?? 4));
@@ -92,6 +101,7 @@ export function layout(parsed, durations, extra = {}) {
     titleCard: Number(meta.titleCard ?? 4),
     endCard: Number(meta.endCard ?? 4),
     gap,
+    chapterGap,
     duration,
     words: segments.reduce((a, s) => a + s.words, 0),
     chapters: chs,

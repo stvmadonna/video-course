@@ -10,8 +10,9 @@
   "next": "Cooling towers",
   "titleCard": 4,
   "endCard": 3.5,
-  "gap": 0.2,
-  "duration": 306.4,
+  "gap": 0.5,
+  "chapterGap": 1.1,
+  "duration": 323.5,
   "words": 705,
   "chapters": [
     {
@@ -20,71 +21,71 @@
       "start": 4,
       "firstSegment": "s01",
       "lastSegment": "s03",
-      "end": 27.8
+      "end": 29.3
     },
     {
       "id": "the-heat-path",
       "title": "The heat path",
-      "start": 27.8,
+      "start": 29.3,
       "firstSegment": "s04",
       "lastSegment": "s07",
-      "end": 66.6
+      "end": 69.9
     },
     {
       "id": "the-chilled-water-loop",
       "title": "The chilled water loop",
-      "start": 66.6,
+      "start": 69.9,
       "firstSegment": "s08",
       "lastSegment": "s10",
-      "end": 85.2
+      "end": 90
     },
     {
       "id": "inside-a-chiller",
       "title": "Inside a chiller",
-      "start": 85.2,
+      "start": 90,
       "firstSegment": "s11",
       "lastSegment": "s15",
-      "end": 124.2
+      "end": 131.1
     },
     {
       "id": "pumps-and-free-cooling",
       "title": "Pumps and free cooling",
-      "start": 124.2,
+      "start": 131.1,
       "firstSegment": "s16",
       "lastSegment": "s20",
-      "end": 168
+      "end": 177
     },
     {
       "id": "a-chiller-trip",
       "title": "A chiller trip",
-      "start": 168,
+      "start": 177,
       "firstSegment": "s21",
       "lastSegment": "s27",
-      "end": 223.4
+      "end": 235.1
     },
     {
       "id": "what-a-tech-checks",
       "title": "What a tech checks",
-      "start": 223.4,
+      "start": 235.1,
       "firstSegment": "s28",
       "lastSegment": "s32",
-      "end": 254.4
+      "end": 268.2
     },
     {
       "id": "the-one-line",
       "title": "The one line",
-      "start": 254.4,
+      "start": 268.2,
       "firstSegment": "s33",
       "lastSegment": "s34",
-      "end": 263.8
+      "end": 278.8
     },
     {
       "id": "recap",
       "title": "Recap",
-      "start": 263.8,
+      "start": 278.8,
       "firstSegment": "s35",
       "lastSegment": "s41",
-      "end": 306.4
+      "end": 323.5
     }
   ],
   "segments": [
@@ -106,8 +107,8 @@
       "chapter": "hook",
       "text": "Three loops carry it out: air in the hall, chilled water in the middle, and condenser water out to the cooling towers.",
       "words": 22,
-      "start": 12.6,
-      "end": 21.4,
+      "start": 12.9,
+      "end": 21.7,
       "duration": 8.8,
       "pauseAfter": 0,
       "audio": null
@@ -118,8 +119,8 @@
       "chapter": "hook",
       "text": "This episode follows the middle loop, and the machine at its centre: the chiller.",
       "words": 14,
-      "start": 21.6,
-      "end": 27.2,
+      "start": 22.2,
+      "end": 27.8,
       "duration": 5.6,
       "pauseAfter": 0.4,
       "audio": null
@@ -130,8 +131,8 @@
       "chapter": "the-heat-path",
       "text": "Follow the heat. Server fans blow it into the hall air, and the hot air is drawn into a CRAH, a computer room air handler.",
       "words": 25,
-      "start": 27.8,
-      "end": 37.8,
+      "start": 29.3,
+      "end": 39.3,
       "duration": 10,
       "pauseAfter": 0,
       "audio": null
@@ -142,8 +143,8 @@
       "chapter": "the-heat-path",
       "text": "There, a coil full of chilled water takes the heat out of the air. The water leaves warmer and flows back to the plant.",
       "words": 24,
-      "start": 38,
-      "end": 47.6,
+      "start": 39.8,
+      "end": 49.4,
       "duration": 9.6,
       "pauseAfter": 0,
       "audio": null
@@ -154,8 +155,8 @@
       "chapter": "the-heat-path",
       "text": "The chiller moves that heat into a second loop, the condenser water. Cooling towers outside give it to the sky.",
       "words": 20,
-      "start": 47.8,
-      "end": 55.8,
+      "start": 49.9,
+      "end": 57.9,
       "duration": 8,
       "pauseAfter": 0,
       "audio": null
@@ -166,8 +167,8 @@
       "chapter": "the-heat-path",
       "text": "This is a water-cooled chiller plant, one common layout. Other sites use air-cooled chillers, outside air and evaporation, or liquid piped straight to the chips.",
       "words": 25,
-      "start": 56,
-      "end": 66,
+      "start": 58.4,
+      "end": 68.4,
       "duration": 10,
       "pauseAfter": 0.4,
       "audio": null
@@ -178,8 +179,8 @@
       "chapter": "the-chilled-water-loop",
       "text": "The chilled water loop is closed. The same treated water goes round for years.",
       "words": 14,
-      "start": 66.6,
-      "end": 72.2,
+      "start": 69.9,
+      "end": 75.5,
       "duration": 5.6,
       "pauseAfter": 0,
       "audio": null
@@ -190,8 +191,8 @@
       "chapter": "the-chilled-water-loop",
       "text": "Typical numbers: it leaves the chiller near 58 degrees Fahrenheit and comes back near 70. Real setpoints are site settings.",
       "words": 20,
-      "start": 72.4,
-      "end": 80.4,
+      "start": 76,
+      "end": 84,
       "duration": 8,
       "pauseAfter": 0,
       "audio": null
@@ -202,8 +203,8 @@
       "chapter": "the-chilled-water-loop",
       "text": "Pumps drive the loop: usually one lead and one standby.",
       "words": 10,
-      "start": 80.6,
-      "end": 84.6,
+      "start": 84.5,
+      "end": 88.5,
       "duration": 4,
       "pauseAfter": 0.4,
       "audio": null
@@ -214,8 +215,8 @@
       "chapter": "inside-a-chiller",
       "text": "Now the chiller. It does not make cold. It moves heat, using a refrigerant that boils and condenses.",
       "words": 18,
-      "start": 85.2,
-      "end": 92.4,
+      "start": 90,
+      "end": 97.2,
       "duration": 7.2,
       "pauseAfter": 0,
       "audio": null
@@ -226,8 +227,8 @@
       "chapter": "inside-a-chiller",
       "text": "In the evaporator, cold liquid refrigerant boils around tubes full of chilled water. Boiling takes heat, and that heat comes out of the water.",
       "words": 24,
-      "start": 92.6,
-      "end": 102.2,
+      "start": 97.7,
+      "end": 107.3,
       "duration": 9.6,
       "pauseAfter": 0,
       "audio": null
@@ -238,8 +239,8 @@
       "chapter": "inside-a-chiller",
       "text": "The compressor squeezes that vapour. Its pressure and temperature jump.",
       "words": 10,
-      "start": 102.4,
-      "end": 106.4,
+      "start": 107.8,
+      "end": 111.8,
       "duration": 4,
       "pauseAfter": 0,
       "audio": null
@@ -250,8 +251,8 @@
       "chapter": "inside-a-chiller",
       "text": "In the condenser, the hot vapour turns back to liquid on tubes full of condenser water, and hands the heat over.",
       "words": 21,
-      "start": 106.6,
-      "end": 115,
+      "start": 112.3,
+      "end": 120.7,
       "duration": 8.4,
       "pauseAfter": 0,
       "audio": null
@@ -262,8 +263,8 @@
       "chapter": "inside-a-chiller",
       "text": "An expansion valve drops the pressure, the liquid turns cold again, and the cycle repeats. The two water loops never mix.",
       "words": 21,
-      "start": 115.2,
-      "end": 123.6,
+      "start": 121.2,
+      "end": 129.6,
       "duration": 8.4,
       "pauseAfter": 0.4,
       "audio": null
@@ -274,8 +275,8 @@
       "chapter": "pumps-and-free-cooling",
       "text": "Each pump has a VFD, a variable frequency drive, setting its speed. A pressure sensor out on the loop tells the pumps how hard to work, so flow follows load.",
       "words": 30,
-      "start": 124.2,
-      "end": 136.2,
+      "start": 131.1,
+      "end": 143.1,
       "duration": 12,
       "pauseAfter": 0,
       "audio": null
@@ -286,8 +287,8 @@
       "chapter": "pumps-and-free-cooling",
       "text": "If the lead pump's drive trips, the standby should start within seconds.",
       "words": 12,
-      "start": 136.4,
-      "end": 141.2,
+      "start": 143.6,
+      "end": 148.4,
       "duration": 4.8,
       "pauseAfter": 0,
       "audio": null
@@ -298,8 +299,8 @@
       "chapter": "pumps-and-free-cooling",
       "text": "When it is cold enough outside, the plant can rest the compressors. This is free cooling.",
       "words": 16,
-      "start": 141.4,
-      "end": 147.8,
+      "start": 148.9,
+      "end": 155.3,
       "duration": 6.4,
       "pauseAfter": 0,
       "audio": null
@@ -310,8 +311,8 @@
       "chapter": "pumps-and-free-cooling",
       "text": "Tower water and chilled water pass on opposite sides of thin steel plates. Heat crosses the plates, and the two waters never touch.",
       "words": 23,
-      "start": 148,
-      "end": 157.2,
+      "start": 155.8,
+      "end": 165,
       "duration": 9.2,
       "pauseAfter": 0,
       "audio": null
@@ -322,8 +323,8 @@
       "chapter": "pumps-and-free-cooling",
       "text": "On a mild day the exchanger takes part of the heat and a chiller finishes the job. On a hot day it is valved off.",
       "words": 25,
-      "start": 157.4,
-      "end": 167.4,
+      "start": 165.5,
+      "end": 175.5,
       "duration": 10,
       "pauseAfter": 0.4,
       "audio": null
@@ -334,8 +335,8 @@
       "chapter": "a-chiller-trip",
       "text": "Now a failure: the running chiller trips. The times shown are one example.",
       "words": 13,
-      "start": 168,
-      "end": 173.2,
+      "start": 177,
+      "end": 182.2,
       "duration": 5.2,
       "pauseAfter": 0,
       "audio": null
@@ -346,8 +347,8 @@
       "chapter": "a-chiller-trip",
       "text": "A safety cutout stops the compressor. Here it is high condenser pressure. Low evaporator temperature, surge and low oil pressure are others.",
       "words": 22,
-      "start": 173.4,
-      "end": 182.2,
+      "start": 182.7,
+      "end": 191.5,
       "duration": 8.8,
       "pauseAfter": 0,
       "audio": null
@@ -358,8 +359,8 @@
       "chapter": "a-chiller-trip",
       "text": "The pumps keep running, so water still circulates. But nothing is taking the heat out of it.",
       "words": 17,
-      "start": 182.4,
-      "end": 189.2,
+      "start": 192,
+      "end": 198.8,
       "duration": 6.8,
       "pauseAfter": 0,
       "audio": null
@@ -370,8 +371,8 @@
       "chapter": "a-chiller-trip",
       "text": "The building management system, the BMS, calls the standby chiller. It needs minutes to prove flow and step through its start.",
       "words": 21,
-      "start": 189.4,
-      "end": 197.8,
+      "start": 199.3,
+      "end": 207.7,
       "duration": 8.4,
       "pauseAfter": 0,
       "audio": null
@@ -382,8 +383,8 @@
       "chapter": "a-chiller-trip",
       "text": "Until then the hall lives on the cold water already in the pipes and the buffer tank. That is thermal ride-through.",
       "words": 21,
-      "start": 198,
-      "end": 206.4,
+      "start": 208.2,
+      "end": 216.6,
       "duration": 8.4,
       "pauseAfter": 0,
       "audio": null
@@ -394,8 +395,8 @@
       "chapter": "a-chiller-trip",
       "text": "The standby loads up, and the supply temperature peaks and comes back down. Now the site has no spare chiller.",
       "words": 20,
-      "start": 206.6,
-      "end": 214.6,
+      "start": 217.1,
+      "end": 225.1,
       "duration": 8,
       "pauseAfter": 0,
       "audio": null
@@ -406,8 +407,8 @@
       "chapter": "a-chiller-trip",
       "text": "And nobody resets the tripped chiller until the cause is known. If the cause is shared, the standby is next.",
       "words": 20,
-      "start": 214.8,
-      "end": 222.8,
+      "start": 225.6,
+      "end": 233.6,
       "duration": 8,
       "pauseAfter": 0.4,
       "audio": null
@@ -418,8 +419,8 @@
       "chapter": "what-a-tech-checks",
       "text": "So what does a technician check? Four things.",
       "words": 8,
-      "start": 223.4,
-      "end": 226.6,
+      "start": 235.1,
+      "end": 238.3,
       "duration": 3.2,
       "pauseAfter": 0,
       "audio": null
@@ -430,8 +431,8 @@
       "chapter": "what-a-tech-checks",
       "text": "Approach temperatures on each chiller, logged daily. A gap that widens over weeks means fouled tubes.",
       "words": 16,
-      "start": 226.8,
-      "end": 233.2,
+      "start": 238.8,
+      "end": 245.2,
       "duration": 6.4,
       "pauseAfter": 0,
       "audio": null
@@ -442,8 +443,8 @@
       "chapter": "what-a-tech-checks",
       "text": "Pump vibration, bearings and seals. A growl, a hot bearing or a drip are early signs.",
       "words": 16,
-      "start": 233.4,
-      "end": 239.8,
+      "start": 245.7,
+      "end": 252.1,
       "duration": 6.4,
       "pauseAfter": 0,
       "audio": null
@@ -454,8 +455,8 @@
       "chapter": "what-a-tech-checks",
       "text": "Differential pressure on the loop against its setpoint, and every valve back in position after maintenance.",
       "words": 16,
-      "start": 240,
-      "end": 246.4,
+      "start": 252.6,
+      "end": 259,
       "duration": 6.4,
       "pauseAfter": 0,
       "audio": null
@@ -466,8 +467,8 @@
       "chapter": "what-a-tech-checks",
       "text": "And rotation: lead and standby swap on a schedule, so the standby is proven before it is needed.",
       "words": 18,
-      "start": 246.6,
-      "end": 253.8,
+      "start": 259.5,
+      "end": 266.7,
       "duration": 7.2,
       "pauseAfter": 0.4,
       "audio": null
@@ -478,8 +479,8 @@
       "chapter": "the-one-line",
       "text": "One line to keep for an interview.",
       "words": 7,
-      "start": 254.4,
-      "end": 257.2,
+      "start": 268.2,
+      "end": 271,
       "duration": 2.8,
       "pauseAfter": 0,
       "audio": null
@@ -490,8 +491,8 @@
       "chapter": "the-one-line",
       "text": "Chillers don't make cold. They move heat, and the tower gets rid of it.",
       "words": 14,
-      "start": 257.4,
-      "end": 263,
+      "start": 271.5,
+      "end": 277.1,
       "duration": 5.6,
       "pauseAfter": 0.6,
       "audio": null
@@ -502,8 +503,8 @@
       "chapter": "recap",
       "text": "Three questions. One: what happens to the refrigerant in the evaporator?",
       "words": 11,
-      "start": 263.8,
-      "end": 268.2,
+      "start": 278.8,
+      "end": 283.2,
       "duration": 4.4,
       "pauseAfter": 1.6,
       "audio": null
@@ -514,8 +515,8 @@
       "chapter": "recap",
       "text": "It boils, and takes heat out of the chilled water.",
       "words": 10,
-      "start": 270,
-      "end": 274,
+      "start": 285.3,
+      "end": 289.3,
       "duration": 4,
       "pauseAfter": 0,
       "audio": null
@@ -526,8 +527,8 @@
       "chapter": "recap",
       "text": "Two: a chiller trips. What keeps the hall cool for the next few minutes?",
       "words": 14,
-      "start": 274.2,
-      "end": 279.8,
+      "start": 289.8,
+      "end": 295.4,
       "duration": 5.6,
       "pauseAfter": 1.6,
       "audio": null
@@ -538,8 +539,8 @@
       "chapter": "recap",
       "text": "The cold water already in the loop, as long as the pumps and fans keep running.",
       "words": 16,
-      "start": 281.6,
-      "end": 288,
+      "start": 297.5,
+      "end": 303.9,
       "duration": 6.4,
       "pauseAfter": 0,
       "audio": null
@@ -550,8 +551,8 @@
       "chapter": "recap",
       "text": "Three: what is free cooling?",
       "words": 5,
-      "start": 288.2,
-      "end": 290.2,
+      "start": 304.4,
+      "end": 306.4,
       "duration": 2,
       "pauseAfter": 1.6,
       "audio": null
@@ -562,8 +563,8 @@
       "chapter": "recap",
       "text": "Cold tower water cools the chilled water through a plate heat exchanger, and the compressors rest.",
       "words": 16,
-      "start": 292,
-      "end": 298.4,
+      "start": 308.5,
+      "end": 314.9,
       "duration": 6.4,
       "pauseAfter": 0.5,
       "audio": null
@@ -574,8 +575,8 @@
       "chapter": "recap",
       "text": "Next time: cooling towers, where the heat finally leaves.",
       "words": 9,
-      "start": 299.1,
-      "end": 302.7,
+      "start": 315.9,
+      "end": 319.5,
       "duration": 3.6,
       "pauseAfter": 0,
       "audio": null

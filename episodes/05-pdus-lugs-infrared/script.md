@@ -7,7 +7,6 @@ courseDay: 9
 next: Chilled water and chillers
 titleCard: 4
 endCard: 3.5
-gap: 0.2
 ---
 
 # Episode 5: PDUs, lugs and infrared scans

@@ -7,7 +7,6 @@ courseDay: 6
 next: Redundancy: N, N+1 and 2N
 titleCard: 4
 endCard: 3.5
-gap: 0.2
 ---
 
 # Episode 8: CRAHs and containment

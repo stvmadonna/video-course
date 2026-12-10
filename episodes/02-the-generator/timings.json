@@ -10,8 +10,9 @@
   "next": "UPS and batteries",
   "titleCard": 4,
   "endCard": 3.5,
-  "gap": 0.2,
-  "duration": 292,
+  "gap": 0.5,
+  "chapterGap": 1.1,
+  "duration": 307.9,
   "words": 671,
   "chapters": [
     {
@@ -20,55 +21,55 @@
       "start": 4,
       "firstSegment": "s01",
       "lastSegment": "s03",
-      "end": 23.8
+      "end": 25.3
     },
     {
       "id": "the-parts",
       "title": "The parts",
-      "start": 23.8,
+      "start": 25.3,
       "firstSegment": "s04",
       "lastSegment": "s11",
-      "end": 88.6
+      "end": 93.1
     },
     {
       "id": "the-start",
       "title": "The start",
-      "start": 88.6,
+      "start": 93.1,
       "firstSegment": "s12",
       "lastSegment": "s21",
-      "end": 165.4
+      "end": 173.5
     },
     {
       "id": "what-stops-it",
       "title": "What stops it",
-      "start": 165.4,
+      "start": 173.5,
       "firstSegment": "s22",
       "lastSegment": "s26",
-      "end": 208
+      "end": 218.2
     },
     {
       "id": "what-a-tech-checks",
       "title": "What a tech checks",
-      "start": 208,
+      "start": 218.2,
       "firstSegment": "s27",
       "lastSegment": "s32",
-      "end": 243.2
+      "end": 255.8
     },
     {
       "id": "the-one-line",
       "title": "The one line",
-      "start": 243.2,
+      "start": 255.8,
       "firstSegment": "s33",
       "lastSegment": "s34",
-      "end": 252.2
+      "end": 266
     },
     {
       "id": "recap",
       "title": "Recap",
-      "start": 252.2,
+      "start": 266,
       "firstSegment": "s35",
       "lastSegment": "s41",
-      "end": 292
+      "end": 307.9
     }
   ],
   "segments": [
@@ -90,8 +91,8 @@
       "chapter": "hook",
       "text": "Four things have to go right inside those ten seconds. If one of them fails, the UPS batteries are all that is left.",
       "words": 23,
-      "start": 11.8,
-      "end": 21,
+      "start": 12.1,
+      "end": 21.3,
       "duration": 9.2,
       "pauseAfter": 0,
       "audio": null
@@ -102,8 +103,8 @@
       "chapter": "hook",
       "text": "So let's open one up.",
       "words": 5,
-      "start": 21.2,
-      "end": 23.2,
+      "start": 21.8,
+      "end": 23.8,
       "duration": 2,
       "pauseAfter": 0.4,
       "audio": null
@@ -114,8 +115,8 @@
       "chapter": "the-parts",
       "text": "A generator set is two machines on one shaft. A diesel engine makes rotation, and an alternator turns that rotation into electricity.",
       "words": 22,
-      "start": 23.8,
-      "end": 32.6,
+      "start": 25.3,
+      "end": 34.1,
       "duration": 8.8,
       "pauseAfter": 0,
       "audio": null
@@ -126,8 +127,8 @@
       "chapter": "the-parts",
       "text": "Engine speed sets the frequency. The strength of the alternator's spinning magnet sets the voltage.",
       "words": 15,
-      "start": 32.8,
-      "end": 38.8,
+      "start": 34.6,
+      "end": 40.6,
       "duration": 6,
       "pauseAfter": 0,
       "audio": null
@@ -138,8 +139,8 @@
       "chapter": "the-parts",
       "text": "Everything else keeps those two running. A radiator and fan carry the engine's heat away, and the exhaust leaves through a silencer on the roof.",
       "words": 25,
-      "start": 39,
-      "end": 49,
+      "start": 41.1,
+      "end": 51.1,
       "duration": 10,
       "pauseAfter": 0,
       "audio": null
@@ -150,8 +151,8 @@
       "chapter": "the-parts",
       "text": "Fuel comes from a small day tank at the engine, refilled by a pump from the site's bulk tank.",
       "words": 19,
-      "start": 49.2,
-      "end": 56.8,
+      "start": 51.6,
+      "end": 59.2,
       "duration": 7.6,
       "pauseAfter": 0,
       "audio": null
@@ -162,8 +163,8 @@
       "chapter": "the-parts",
       "text": "A controller starts, protects and stops the engine. It answers a start signal only when it is left in Auto.",
       "words": 20,
-      "start": 57,
-      "end": 65,
+      "start": 59.7,
+      "end": 67.7,
       "duration": 8,
       "pauseAfter": 0,
       "audio": null
@@ -174,8 +175,8 @@
       "chapter": "the-parts",
       "text": "Beside it, the generator breaker connects the alternator to the site.",
       "words": 11,
-      "start": 65.2,
-      "end": 69.6,
+      "start": 68.2,
+      "end": 72.6,
       "duration": 4.4,
       "pauseAfter": 0,
       "audio": null
@@ -186,8 +187,8 @@
       "chapter": "the-parts",
       "text": "Two small parts matter more than their size: the starting batteries with their charger, and the block heater.",
       "words": 18,
-      "start": 69.8,
-      "end": 77,
+      "start": 73.1,
+      "end": 80.3,
       "duration": 7.2,
       "pauseAfter": 0,
       "audio": null
@@ -198,8 +199,8 @@
       "chapter": "the-parts",
       "text": "The charger keeps the batteries full and the heater keeps the coolant warm, all year. That is why the engine can fire and take load within seconds.",
       "words": 27,
-      "start": 77.2,
-      "end": 88,
+      "start": 80.8,
+      "end": 91.6,
       "duration": 10.8,
       "pauseAfter": 0.4,
       "audio": null
@@ -210,8 +211,8 @@
       "chapter": "the-start",
       "text": "Now the start, on a clock. These times are typical, and the real ones are site settings.",
       "words": 17,
-      "start": 88.6,
-      "end": 95.4,
+      "start": 93.1,
+      "end": 99.9,
       "duration": 6.8,
       "pauseAfter": 0,
       "audio": null
@@ -222,8 +223,8 @@
       "chapter": "the-start",
       "text": "Utility fails. At the transfer point, the controls wait a moment, then close a contact: two wires that tell the generator to start.",
       "words": 23,
-      "start": 95.6,
-      "end": 104.8,
+      "start": 100.4,
+      "end": 109.6,
       "duration": 9.2,
       "pauseAfter": 0,
       "audio": null
@@ -234,8 +235,8 @@
       "chapter": "the-start",
       "text": "The controller is in Auto, so it engages the starter, and the batteries crank the engine.",
       "words": 16,
-      "start": 105,
-      "end": 111.4,
+      "start": 110.1,
+      "end": 116.5,
       "duration": 6.4,
       "pauseAfter": 0,
       "audio": null
@@ -246,8 +247,8 @@
       "chapter": "the-start",
       "text": "Fuel flows and the engine fires. It runs up to speed, and the alternator builds to full voltage and frequency.",
       "words": 20,
-      "start": 111.6,
-      "end": 119.6,
+      "start": 117,
+      "end": 125,
       "duration": 8,
       "pauseAfter": 0,
       "audio": null
@@ -258,8 +259,8 @@
       "chapter": "the-start",
       "text": "The transfer controls check that both are in range, and only then move the load across.",
       "words": 16,
-      "start": 119.8,
-      "end": 126.2,
+      "start": 125.5,
+      "end": 131.9,
       "duration": 6.4,
       "pauseAfter": 0,
       "audio": null
@@ -270,8 +271,8 @@
       "chapter": "the-start",
       "text": "About ten seconds, start to finish. All that time, the UPS batteries were carrying the servers.",
       "words": 16,
-      "start": 126.4,
-      "end": 132.8,
+      "start": 132.4,
+      "end": 138.8,
       "duration": 6.4,
       "pauseAfter": 0,
       "audio": null
@@ -282,8 +283,8 @@
       "chapter": "the-start",
       "text": "Big sites run several generators onto one shared bus. That takes one more step.",
       "words": 14,
-      "start": 133,
-      "end": 138.6,
+      "start": 139.3,
+      "end": 144.9,
       "duration": 5.6,
       "pauseAfter": 0,
       "audio": null
@@ -294,8 +295,8 @@
       "chapter": "the-start",
       "text": "The first one up to speed closes onto a dead bus. There is nothing to match yet.",
       "words": 17,
-      "start": 138.8,
-      "end": 145.6,
+      "start": 145.4,
+      "end": 152.2,
       "duration": 6.8,
       "pauseAfter": 0,
       "audio": null
@@ -306,8 +307,8 @@
       "chapter": "the-start",
       "text": "Every generator after it must match the bus first: the same voltage, the same frequency, and the waves in step. That is synchronizing.",
       "words": 23,
-      "start": 145.8,
-      "end": 155,
+      "start": 152.7,
+      "end": 161.9,
       "duration": 9.2,
       "pauseAfter": 0,
       "audio": null
@@ -318,8 +319,8 @@
       "chapter": "the-start",
       "text": "Only then does its breaker close, and the generators share the load. Many sites skip all this, with one generator for each transfer switch.",
       "words": 24,
-      "start": 155.2,
-      "end": 164.8,
+      "start": 162.4,
+      "end": 172,
       "duration": 9.6,
       "pauseAfter": 0.4,
       "audio": null
@@ -330,8 +331,8 @@
       "chapter": "what-stops-it",
       "text": "Five things stop a generator. First, it never starts. Weak starting batteries are the usual reason, or a controller left in Off.",
       "words": 22,
-      "start": 165.4,
-      "end": 174.2,
+      "start": 173.5,
+      "end": 182.3,
       "duration": 8.8,
       "pauseAfter": 0,
       "audio": null
@@ -342,8 +343,8 @@
       "chapter": "what-stops-it",
       "text": "Second, it runs but will not synchronize. Its breaker stays open, so a healthy engine adds nothing.",
       "words": 17,
-      "start": 174.4,
-      "end": 181.2,
+      "start": 182.8,
+      "end": 189.6,
       "duration": 6.8,
       "pauseAfter": 0,
       "audio": null
@@ -354,8 +355,8 @@
       "chapter": "what-stops-it",
       "text": "Third, fuel. Dirty diesel plugs the filters, or the day tank stops refilling, and the engine starves hours into a run.",
       "words": 21,
-      "start": 181.4,
-      "end": 189.8,
+      "start": 190.1,
+      "end": 198.5,
       "duration": 8.4,
       "pauseAfter": 0,
       "audio": null
@@ -366,8 +367,8 @@
       "chapter": "what-stops-it",
       "text": "Fourth, heat. A clogged radiator only shows under real load, after the temperature has had time to climb.",
       "words": 18,
-      "start": 190,
-      "end": 197.2,
+      "start": 199,
+      "end": 206.2,
       "duration": 7.2,
       "pauseAfter": 0,
       "audio": null
@@ -378,8 +379,8 @@
       "chapter": "what-stops-it",
       "text": "Fifth, reverse power. An engine that stops making power gets spun by the others like a motor, so a relay trips it off the bus.",
       "words": 25,
-      "start": 197.4,
-      "end": 207.4,
+      "start": 206.7,
+      "end": 216.7,
       "duration": 10,
       "pauseAfter": 0.4,
       "audio": null
@@ -390,8 +391,8 @@
       "chapter": "what-a-tech-checks",
       "text": "So what does a technician check? Five things, most of them on a walk-down.",
       "words": 14,
-      "start": 208,
-      "end": 213.6,
+      "start": 218.2,
+      "end": 223.8,
       "duration": 5.6,
       "pauseAfter": 0,
       "audio": null
@@ -402,8 +403,8 @@
       "chapter": "what-a-tech-checks",
       "text": "Starting batteries and their charger, because that is where most failed starts begin.",
       "words": 13,
-      "start": 213.8,
-      "end": 219,
+      "start": 224.3,
+      "end": 229.5,
       "duration": 5.2,
       "pauseAfter": 0,
       "audio": null
@@ -414,8 +415,8 @@
       "chapter": "what-a-tech-checks",
       "text": "Block heater warm, and fuel and coolant at level.",
       "words": 9,
-      "start": 219.2,
-      "end": 222.8,
+      "start": 230,
+      "end": 233.6,
       "duration": 3.6,
       "pauseAfter": 0,
       "audio": null
@@ -426,8 +427,8 @@
       "chapter": "what-a-tech-checks",
       "text": "A monthly run under real load, started from the transfer point, with the readings compared against last month's.",
       "words": 18,
-      "start": 223,
-      "end": 230.2,
+      "start": 234.1,
+      "end": 241.3,
       "duration": 7.2,
       "pauseAfter": 0,
       "audio": null
@@ -438,8 +439,8 @@
       "chapter": "what-a-tech-checks",
       "text": "A yearly load bank test where those runs are too light, held long enough for temperatures to level off.",
       "words": 19,
-      "start": 230.4,
-      "end": 238,
+      "start": 241.8,
+      "end": 249.4,
       "duration": 7.6,
       "pauseAfter": 0,
       "audio": null
@@ -450,8 +451,8 @@
       "chapter": "what-a-tech-checks",
       "text": "And last, before leaving the yard: the controller, back in Auto.",
       "words": 11,
-      "start": 238.2,
-      "end": 242.6,
+      "start": 249.9,
+      "end": 254.3,
       "duration": 4.4,
       "pauseAfter": 0.4,
       "audio": null
@@ -462,8 +463,8 @@
       "chapter": "the-one-line",
       "text": "One line to keep for an interview.",
       "words": 7,
-      "start": 243.2,
-      "end": 246,
+      "start": 255.8,
+      "end": 258.6,
       "duration": 2.8,
       "pauseAfter": 0,
       "audio": null
@@ -474,8 +475,8 @@
       "chapter": "the-one-line",
       "text": "A generator that starts is not proven. A generator that carries load is.",
       "words": 13,
-      "start": 246.2,
-      "end": 251.4,
+      "start": 259.1,
+      "end": 264.3,
       "duration": 5.2,
       "pauseAfter": 0.6,
       "audio": null
@@ -486,8 +487,8 @@
       "chapter": "recap",
       "text": "Three questions. One: what is the most common reason a standby generator fails to start?",
       "words": 15,
-      "start": 252.2,
-      "end": 258.2,
+      "start": 266,
+      "end": 272,
       "duration": 6,
       "pauseAfter": 1.6,
       "audio": null
@@ -498,8 +499,8 @@
       "chapter": "recap",
       "text": "Weak or dead starting batteries.",
       "words": 5,
-      "start": 260,
-      "end": 262,
+      "start": 274.1,
+      "end": 276.1,
       "duration": 2,
       "pauseAfter": 0,
       "audio": null
@@ -510,8 +511,8 @@
       "chapter": "recap",
       "text": "Two: what must match before a second generator closes onto a live bus?",
       "words": 13,
-      "start": 262.2,
-      "end": 267.4,
+      "start": 276.6,
+      "end": 281.8,
       "duration": 5.2,
       "pauseAfter": 1.6,
       "audio": null
@@ -522,8 +523,8 @@
       "chapter": "recap",
       "text": "Voltage, frequency and timing.",
       "words": 4,
-      "start": 269.2,
-      "end": 270.8,
+      "start": 283.9,
+      "end": 285.5,
       "duration": 1.6,
       "pauseAfter": 0,
       "audio": null
@@ -534,8 +535,8 @@
       "chapter": "recap",
       "text": "Three: why run it under load, and not just start it?",
       "words": 11,
-      "start": 271,
-      "end": 275.4,
+      "start": 286,
+      "end": 290.4,
       "duration": 4.4,
       "pauseAfter": 1.6,
       "audio": null
@@ -546,8 +547,8 @@
       "chapter": "recap",
       "text": "Because fuel, cooling and load sharing only show their faults under load.",
       "words": 12,
-      "start": 277.2,
-      "end": 282,
+      "start": 292.5,
+      "end": 297.3,
       "duration": 4.8,
       "pauseAfter": 0.5,
       "audio": null
@@ -558,8 +559,8 @@
       "chapter": "recap",
       "text": "Next time: the UPS and its batteries, and why it never has to switch.",
       "words": 14,
-      "start": 282.7,
-      "end": 288.3,
+      "start": 298.3,
+      "end": 303.9,
       "duration": 5.6,
       "pauseAfter": 0,
       "audio": null

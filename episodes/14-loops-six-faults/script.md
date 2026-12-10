@@ -6,7 +6,6 @@ track: Controls
 courseDay: 6 and 10
 titleCard: 4
 endCard: 6
-gap: 0.2
 ---
 
 # Episode 14: Loops and the six faults

@@ -7,7 +7,6 @@ courseDay: 3 and 4
 next: Modbus and BACnet
 titleCard: 4
 endCard: 3.5
-gap: 0.2
 ---
 
 # Episode 12: Controls: layers and signals

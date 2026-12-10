@@ -7,7 +7,6 @@ courseDay: 8
 next: Cooling towers
 titleCard: 4
 endCard: 3.5
-gap: 0.2
 ---
 
 # Episode 6: Chilled water and chillers

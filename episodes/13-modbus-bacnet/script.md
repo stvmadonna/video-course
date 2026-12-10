@@ -7,7 +7,6 @@ courseDay: 5 and 7
 next: Loops and the six faults
 titleCard: 4
 endCard: 3.5
-gap: 0.2
 ---
 
 # Episode 13: Modbus and BACnet

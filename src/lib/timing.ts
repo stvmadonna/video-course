@@ -26,6 +26,8 @@ export type Timings = {
   titleCard: number;
   endCard: number;
   gap: number;
+  /** Silence before a new chapter. Absent in timings written before chapter gaps existed. */
+  chapterGap?: number;
   duration: number;
   words: number;
   chapters: Chapter[];

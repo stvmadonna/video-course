@@ -10,8 +10,9 @@
   "next": "Switchgear, breakers and arc flash",
   "titleCard": 4,
   "endCard": 3.5,
-  "gap": 0.2,
-  "duration": 275,
+  "gap": 0.5,
+  "chapterGap": 1.1,
+  "duration": 290.6,
   "words": 628,
   "chapters": [
     {
@@ -20,55 +21,55 @@
       "start": 4,
       "firstSegment": "s01",
       "lastSegment": "s03",
-      "end": 22
+      "end": 23.5
     },
     {
       "id": "double-conversion",
       "title": "Double conversion",
-      "start": 22,
+      "start": 23.5,
       "firstSegment": "s04",
       "lastSegment": "s11",
-      "end": 85.2
+      "end": 89.7
     },
     {
       "id": "on-battery",
       "title": "On battery",
-      "start": 85.2,
+      "start": 89.7,
       "firstSegment": "s12",
       "lastSegment": "s15",
-      "end": 117.2
+      "end": 123.5
     },
     {
       "id": "bypass-and-faults",
       "title": "Bypass and faults",
-      "start": 117.2,
+      "start": 123.5,
       "firstSegment": "s16",
       "lastSegment": "s25",
-      "end": 198
+      "end": 207.9
     },
     {
       "id": "what-a-tech-checks",
       "title": "What a tech checks",
-      "start": 198,
+      "start": 207.9,
       "firstSegment": "s26",
       "lastSegment": "s31",
-      "end": 227.6
+      "end": 239.9
     },
     {
       "id": "the-one-line",
       "title": "The one line",
-      "start": 227.6,
+      "start": 239.9,
       "firstSegment": "s32",
       "lastSegment": "s33",
-      "end": 237.8
+      "end": 251.3
     },
     {
       "id": "recap",
       "title": "Recap",
-      "start": 237.8,
+      "start": 251.3,
       "firstSegment": "s34",
       "lastSegment": "s40",
-      "end": 275
+      "end": 290.6
     }
   ],
   "segments": [
@@ -90,8 +91,8 @@
       "chapter": "hook",
       "text": "The UPS, the uninterruptible power supply, is the only thing between the two. And it works by never switching.",
       "words": 19,
-      "start": 12.2,
-      "end": 19.8,
+      "start": 12.5,
+      "end": 20.1,
       "duration": 7.6,
       "pauseAfter": 0,
       "audio": null
@@ -102,8 +103,8 @@
       "chapter": "hook",
       "text": "Here is how.",
       "words": 3,
-      "start": 20,
-      "end": 21.4,
+      "start": 20.6,
+      "end": 22,
       "duration": 1.4,
       "pauseAfter": 0.4,
       "audio": null
@@ -114,8 +115,8 @@
       "chapter": "double-conversion",
       "text": "Power comes in as AC. A rectifier turns it into DC.",
       "words": 11,
-      "start": 22,
-      "end": 26.4,
+      "start": 23.5,
+      "end": 27.9,
       "duration": 4.4,
       "pauseAfter": 0,
       "audio": null
@@ -126,8 +127,8 @@
       "chapter": "double-conversion",
       "text": "The DC runs along a bus in the middle of the machine, with capacitors to smooth it.",
       "words": 17,
-      "start": 26.6,
-      "end": 33.4,
+      "start": 28.4,
+      "end": 35.2,
       "duration": 6.8,
       "pauseAfter": 0,
       "audio": null
@@ -138,8 +139,8 @@
       "chapter": "double-conversion",
       "text": "Then an inverter builds brand new AC from it, clean and steady, for the load.",
       "words": 15,
-      "start": 33.6,
-      "end": 39.6,
+      "start": 35.7,
+      "end": 41.7,
       "duration": 6,
       "pauseAfter": 0,
       "audio": null
@@ -150,8 +151,8 @@
       "chapter": "double-conversion",
       "text": "AC to DC, and back to AC: that is double conversion. The servers always run from the inverter.",
       "words": 18,
-      "start": 39.8,
-      "end": 47,
+      "start": 42.2,
+      "end": 49.4,
       "duration": 7.2,
       "pauseAfter": 0,
       "audio": null
@@ -162,8 +163,8 @@
       "chapter": "double-conversion",
       "text": "The battery hangs on that DC bus. It is many blocks wired in series, one long string, always on charge.",
       "words": 20,
-      "start": 47.2,
-      "end": 55.2,
+      "start": 49.9,
+      "end": 57.9,
       "duration": 8,
       "pauseAfter": 0,
       "audio": null
@@ -174,8 +175,8 @@
       "chapter": "double-conversion",
       "text": "So when the input dies, nothing has to switch. The battery holds the bus up, and the inverter carries on.",
       "words": 20,
-      "start": 55.4,
-      "end": 63.4,
+      "start": 58.4,
+      "end": 66.4,
       "duration": 8,
       "pauseAfter": 0,
       "audio": null
@@ -186,8 +187,8 @@
       "chapter": "double-conversion",
       "text": "Series has a catch. The same current runs through every block, so one weak block limits the whole string, and one open block breaks it.",
       "words": 25,
-      "start": 63.6,
-      "end": 73.6,
+      "start": 66.9,
+      "end": 76.9,
       "duration": 10,
       "pauseAfter": 0,
       "audio": null
@@ -198,8 +199,8 @@
       "chapter": "double-conversion",
       "text": "Runtime is short on purpose: typically five to ten minutes at full load. It only has to cover the generator start, with margin for a slow one.",
       "words": 27,
-      "start": 73.8,
-      "end": 84.6,
+      "start": 77.4,
+      "end": 88.2,
       "duration": 10.8,
       "pauseAfter": 0.4,
       "audio": null
@@ -210,8 +211,8 @@
       "chapter": "on-battery",
       "text": "Watch one outage from inside the UPS. The times are typical.",
       "words": 11,
-      "start": 85.2,
-      "end": 89.6,
+      "start": 89.7,
+      "end": 94.1,
       "duration": 4.4,
       "pauseAfter": 0,
       "audio": null
@@ -222,8 +223,8 @@
       "chapter": "on-battery",
       "text": "The input is lost. The battery is discharging, and a clock is running: generator power has to arrive before it runs out.",
       "words": 22,
-      "start": 89.8,
-      "end": 98.6,
+      "start": 94.6,
+      "end": 103.4,
       "duration": 8.8,
       "pauseAfter": 0,
       "audio": null
@@ -234,8 +235,8 @@
       "chapter": "on-battery",
       "text": "About ten seconds on, generator power reaches the input. The rectifier takes the load back gently, so it does not hit the engines all at once.",
       "words": 26,
-      "start": 98.8,
-      "end": 109.2,
+      "start": 103.9,
+      "end": 114.3,
       "duration": 10.4,
       "pauseAfter": 0,
       "audio": null
@@ -246,8 +247,8 @@
       "chapter": "on-battery",
       "text": "Then it recharges the battery. Until that is done, a second outage has less runtime to draw on.",
       "words": 18,
-      "start": 109.4,
-      "end": 116.6,
+      "start": 114.8,
+      "end": 122,
       "duration": 7.2,
       "pauseAfter": 0.4,
       "audio": null
@@ -258,8 +259,8 @@
       "chapter": "bypass-and-faults",
       "text": "There are two ways around the inverter. The first is the static bypass: an electronic switch that puts the load straight on the source, in a few thousandths of a second.",
       "words": 31,
-      "start": 117.2,
-      "end": 129.6,
+      "start": 123.5,
+      "end": 135.9,
       "duration": 12.4,
       "pauseAfter": 0,
       "audio": null
@@ -270,8 +271,8 @@
       "chapter": "bypass-and-faults",
       "text": "The UPS goes there by itself when the inverter cannot carry the load. It is silent, and the servers do not notice.",
       "words": 22,
-      "start": 129.8,
-      "end": 138.6,
+      "start": 136.4,
+      "end": 145.2,
       "duration": 8.8,
       "pauseAfter": 0,
       "audio": null
@@ -282,8 +283,8 @@
       "chapter": "bypass-and-faults",
       "text": "The second is the maintenance bypass: manual breakers around the whole UPS, so it can be shut down and worked on.",
       "words": 21,
-      "start": 138.8,
-      "end": 147.2,
+      "start": 145.7,
+      "end": 154.1,
       "duration": 8.4,
       "pauseAfter": 0,
       "audio": null
@@ -294,8 +295,8 @@
       "chapter": "bypass-and-faults",
       "text": "On either one, the load is on raw source power, and the battery is not protecting it.",
       "words": 17,
-      "start": 147.4,
-      "end": 154.2,
+      "start": 154.6,
+      "end": 161.4,
       "duration": 6.8,
       "pauseAfter": 0,
       "audio": null
@@ -306,8 +307,8 @@
       "chapter": "bypass-and-faults",
       "text": "So the first questions never change. Is the other side healthy, and can it carry everything alone?",
       "words": 17,
-      "start": 154.4,
-      "end": 161.2,
+      "start": 161.9,
+      "end": 168.7,
       "duration": 6.8,
       "pauseAfter": 0,
       "audio": null
@@ -318,8 +319,8 @@
       "chapter": "bypass-and-faults",
       "text": "Most faults end on static bypass. An inverter fault goes there at once.",
       "words": 13,
-      "start": 161.4,
-      "end": 166.6,
+      "start": 169.2,
+      "end": 174.4,
       "duration": 5.2,
       "pauseAfter": 0,
       "audio": null
@@ -330,8 +331,8 @@
       "chapter": "bypass-and-faults",
       "text": "Capacitors on the DC bus dry out with age.",
       "words": 9,
-      "start": 166.8,
-      "end": 170.4,
+      "start": 174.9,
+      "end": 178.5,
       "duration": 3.6,
       "pauseAfter": 0,
       "audio": null
@@ -342,8 +343,8 @@
       "chapter": "bypass-and-faults",
       "text": "Fans wear out too, and filters clog. Capacitors and fans are both replaced on a schedule, before they fail.",
       "words": 19,
-      "start": 170.6,
-      "end": 178.2,
+      "start": 179,
+      "end": 186.6,
       "duration": 7.6,
       "pauseAfter": 0,
       "audio": null
@@ -354,8 +355,8 @@
       "chapter": "bypass-and-faults",
       "text": "Overload: the inverter can run above its rating only briefly, then it transfers too.",
       "words": 14,
-      "start": 178.4,
-      "end": 184,
+      "start": 187.1,
+      "end": 192.7,
       "duration": 5.6,
       "pauseAfter": 0,
       "audio": null
@@ -366,8 +367,8 @@
       "chapter": "bypass-and-faults",
       "text": "The battery has its own failure, thermal runaway: a block heats, draws more charging current, and heats more. Lead-acid and lithium fail in different ways, so follow the site's plan for its chemistry.",
       "words": 33,
-      "start": 184.2,
-      "end": 197.4,
+      "start": 193.2,
+      "end": 206.4,
       "duration": 13.2,
       "pauseAfter": 0.4,
       "audio": null
@@ -378,8 +379,8 @@
       "chapter": "what-a-tech-checks",
       "text": "So what does a technician check? Five things.",
       "words": 8,
-      "start": 198,
-      "end": 201.2,
+      "start": 207.9,
+      "end": 211.1,
       "duration": 3.2,
       "pauseAfter": 0,
       "audio": null
@@ -390,8 +391,8 @@
       "chapter": "what-a-tech-checks",
       "text": "Readings on every block, trended, because the string's total voltage can hide one bad block.",
       "words": 15,
-      "start": 201.4,
-      "end": 207.4,
+      "start": 211.6,
+      "end": 217.6,
       "duration": 6,
       "pauseAfter": 0,
       "audio": null
@@ -402,8 +403,8 @@
       "chapter": "what-a-tech-checks",
       "text": "Battery room temperature, because heat shortens battery life fast.",
       "words": 9,
-      "start": 207.6,
-      "end": 211.2,
+      "start": 218.1,
+      "end": 221.7,
       "duration": 3.6,
       "pauseAfter": 0,
       "audio": null
@@ -414,8 +415,8 @@
       "chapter": "what-a-tech-checks",
       "text": "The alarms and the event log, for transfers nobody noticed.",
       "words": 10,
-      "start": 211.4,
-      "end": 215.4,
+      "start": 222.2,
+      "end": 226.2,
       "duration": 4,
       "pauseAfter": 0,
       "audio": null
@@ -426,8 +427,8 @@
       "chapter": "what-a-tech-checks",
       "text": "The age of the capacitors and fans, against the manufacturer's schedule.",
       "words": 11,
-      "start": 215.6,
-      "end": 220,
+      "start": 226.7,
+      "end": 231.1,
       "duration": 4.4,
       "pauseAfter": 0,
       "audio": null
@@ -438,8 +439,8 @@
       "chapter": "what-a-tech-checks",
       "text": "And a planned transfer to bypass and back, under a written procedure, to prove both paths work.",
       "words": 17,
-      "start": 220.2,
-      "end": 227,
+      "start": 231.6,
+      "end": 238.4,
       "duration": 6.8,
       "pauseAfter": 0.4,
       "audio": null
@@ -450,8 +451,8 @@
       "chapter": "the-one-line",
       "text": "One line to keep for an interview.",
       "words": 7,
-      "start": 227.6,
-      "end": 230.4,
+      "start": 239.9,
+      "end": 242.7,
       "duration": 2.8,
       "pauseAfter": 0,
       "audio": null
@@ -462,8 +463,8 @@
       "chapter": "the-one-line",
       "text": "On double conversion there is nothing to switch. On bypass there is nothing protecting the load.",
       "words": 16,
-      "start": 230.6,
-      "end": 237,
+      "start": 243.2,
+      "end": 249.6,
       "duration": 6.4,
       "pauseAfter": 0.6,
       "audio": null
@@ -474,8 +475,8 @@
       "chapter": "recap",
       "text": "Three questions. One: in normal running, what feeds the load?",
       "words": 10,
-      "start": 237.8,
-      "end": 241.8,
+      "start": 251.3,
+      "end": 255.3,
       "duration": 4,
       "pauseAfter": 1.6,
       "audio": null
@@ -486,8 +487,8 @@
       "chapter": "recap",
       "text": "The inverter, always.",
       "words": 3,
-      "start": 243.6,
-      "end": 245,
+      "start": 257.4,
+      "end": 258.8,
       "duration": 1.4,
       "pauseAfter": 0,
       "audio": null
@@ -498,8 +499,8 @@
       "chapter": "recap",
       "text": "Two: the display says load on static bypass. What has that side lost?",
       "words": 13,
-      "start": 245.2,
-      "end": 250.4,
+      "start": 259.3,
+      "end": 264.5,
       "duration": 5.2,
       "pauseAfter": 1.6,
       "audio": null
@@ -510,8 +511,8 @@
       "chapter": "recap",
       "text": "Its battery protection. It is on raw source power.",
       "words": 9,
-      "start": 252.2,
-      "end": 255.8,
+      "start": 266.6,
+      "end": 270.2,
       "duration": 3.6,
       "pauseAfter": 0,
       "audio": null
@@ -522,8 +523,8 @@
       "chapter": "recap",
       "text": "Three: why is the string's total voltage not enough to trust a battery?",
       "words": 13,
-      "start": 256,
-      "end": 261.2,
+      "start": 270.7,
+      "end": 275.9,
       "duration": 5.2,
       "pauseAfter": 1.6,
       "audio": null
@@ -534,8 +535,8 @@
       "chapter": "recap",
       "text": "Because one weak or open block can hide inside a normal total.",
       "words": 12,
-      "start": 263,
-      "end": 267.8,
+      "start": 278,
+      "end": 282.8,
       "duration": 4.8,
       "pauseAfter": 0.5,
       "audio": null
@@ -546,8 +547,8 @@
       "chapter": "recap",
       "text": "Next time: switchgear, breakers and arc flash.",
       "words": 7,
-      "start": 268.5,
-      "end": 271.3,
+      "start": 283.8,
+      "end": 286.6,
       "duration": 2.8,
       "pauseAfter": 0,
       "audio": null

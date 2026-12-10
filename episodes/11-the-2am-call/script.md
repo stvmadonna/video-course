@@ -7,7 +7,6 @@ courseDay: 12
 next: Controls: layers and signals
 titleCard: 4
 endCard: 3.5
-gap: 0.2
 ---
 
 # Episode 11: The 2 AM call

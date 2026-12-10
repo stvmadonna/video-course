@@ -52,7 +52,7 @@ out/                           renders and stills
 1. **Copy the pilot's folder** to `episodes/NN-short-name/` and clear `scenes/`.
 
 2. **Write `script.md`.** Front matter (`id`, `episode`, `title`, `track`, `courseDay`, `next`,
-   `titleCard`, `endCard`, `gap`), then `## Chapter` headings and numbered segments:
+   `titleCard`, `endCard`), then `## Chapter` headings and numbered segments:
 
    ```markdown
    ## The path
@@ -61,6 +61,13 @@ out/                           renders and stills
       - Visuals: site close-up on the utility pole. Callout "Utility feed".
       - Pause: 0.4
    ```
+
+   **Pacing.** The silence between segments is set once for the series, in `PACING` at the top
+   of `scripts/lib/script-parse.mjs`: `gap` (0.5 s) after every segment and `chapterGap` (1.1 s)
+   before a new chapter, so there is a breath between sentences and a real pause between
+   subjects. Front matter `gap:` or `chapterGap:` overrides it for one episode, and a segment's
+   `Pause:` adds to it. Changing a gap needs no new voice clips: run `npm run tts` (clips are
+   reused) and render again. The voice's own speed is `rate` in `voice.config.json`.
 
    One or two sentences per segment: each becomes one voice clip and one or two captions.
    Number them continuously; scenes refer to them as `s01`, `s02` and so on. Aim for 600 to 750

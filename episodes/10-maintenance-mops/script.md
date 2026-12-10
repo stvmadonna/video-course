@@ -7,7 +7,6 @@ courseDay: 10 and 11
 next: The 2 AM call
 titleCard: 4
 endCard: 3.5
-gap: 0.2
 ---
 
 # Episode 10: Maintenance and MOPs

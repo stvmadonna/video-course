@@ -7,7 +7,6 @@ courseDay: 5
 next: PDUs, lugs and infrared scans
 titleCard: 4
 endCard: 3.5
-gap: 0.2
 ---
 
 # Episode 4: Switchgear, breakers and arc flash

@@ -7,7 +7,6 @@ courseDay: 7
 next: CRAHs and containment
 titleCard: 4
 endCard: 3.5
-gap: 0.2
 ---
 
 # Episode 7: Cooling towers
