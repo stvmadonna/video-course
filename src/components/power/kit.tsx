@@ -45,3 +45,13 @@ export function listState(clock: SceneClock, segs: string[], hasIntro: boolean) 
   const fade = intro ? 1 - ramp(t, starts[0] - 0.5, starts[0] - 0.15) : Math.min(ramp(local, -0.15, 0.2), 1 - ramp(t, next - 0.45, next - 0.15));
   return {starts, intro, cur, local, next, fade};
 }
+
+/** Which of several pictures is on screen, from the times each one starts, fading through between them. */
+export function phaseAt(t: number, starts: number[], dur: number) {
+  let cur = 0;
+  for (let i = 0; i < starts.length; i++) if (t >= starts[i] - 0.15) cur = i;
+  const local = t - starts[cur];
+  const next = cur + 1 < starts.length ? starts[cur + 1] : dur + 1;
+  const fade = Math.min(cur === 0 ? 1 : ramp(local, -0.15, 0.2), 1 - ramp(t, next - 0.45, next - 0.15));
+  return {cur, local, fade};
+}
