@@ -39,7 +39,7 @@ if (!id) {
 }
 
 const cfg = loadVoiceConfig();
-const terms = loadLexicon();
+const terms = loadLexicon(id); // series lexicon plus episodes/<id>/lexicon.json if present
 const parsed = parseScript(id);
 const piper = cfg.provider === 'piper';
 const pcfg = cfg.piper || {};

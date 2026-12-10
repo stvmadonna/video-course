@@ -40,6 +40,7 @@ src/explorer/                  the vendored explorer (generated) and its determi
 src/theme.ts                   the series theme: colours, fonts, type scale
 scripts/                       timings, tts, voice-samples, render, stills, vendor-explorer
 lexicon.json                   pronunciations (SSML, or plain text for Piper) for the series vocabulary
+episodes/<id>/lexicon.json     optional: terms only this episode needs, same format; wins over the series entry
 voice.config.json              the voice and provider (azure or piper), in one place
 voices/                        Piper voice models (gitignored, downloaded on first use)
 public/audio/<id>/             generated voice clips
@@ -83,8 +84,8 @@ out/                           renders and stills
    with it.
 
 5. **List the scenes in `Episode.tsx`** (`{id, first: 's09', component: Ups}`): a scene runs from
-   its first segment to the next scene's first segment. Register the episode in `src/Root.tsx`
-   (one line in `EPISODES`).
+   its first segment to the next scene's first segment. Export `Episode` and `timings` from
+   it, as the pilot does: `src/Root.tsx` picks up every `episodes/<id>/Episode.tsx` by itself.
 
 6. **Look before rendering.** `npm run stills -- <id> --at s05+3,s12+6` saves single frames in
    about 3 seconds each. Check for labels on top of each other, text under the captions, and
@@ -189,7 +190,8 @@ npm run render -- 01-utility-to-rack  # -> out/01-utility-to-rack.mp4, with voic
 - **Pronunciation:** `lexicon.json`. Each term is spoken through an SSML `<sub alias>`, an IPA
   `<phoneme>`, or spelled out (for Piper: the alias, the `say` text, or the letters). It covers
   BACnet, Modbus, CRAH, CRAC, ATS, UPS, PDU, RPP, VFD, kVA, N+1, 2N and the rest of the series
-  vocabulary. Add a term once and every episode gets it.
+  vocabulary. Add a term once and every episode gets it. A term only one episode needs can go
+  in `episodes/<id>/lexicon.json` (same format); it wins over the series entry for that episode.
 - **Re-runs are cheap:** a segment is re-synthesized only if its text, the provider, the voice,
   the Piper settings or the lexicon changed. `--only s05,s12` redoes named segments; `--force`
   redoes all.

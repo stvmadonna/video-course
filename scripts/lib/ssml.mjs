@@ -14,14 +14,27 @@ export function loadVoiceConfig() {
   return cfg;
 }
 
-export function loadLexicon() {
-  const lex = JSON.parse(fs.readFileSync(path.join(ROOT, 'lexicon.json'), 'utf8'));
-  for (const t of lex.terms) {
-    const kinds = ['alias', 'ipa', 'spell'].filter((k) => t[k]);
-    if (!t.term || kinds.length !== 1) throw new Error(`lexicon.json: "${t.term}" needs exactly one of alias, ipa or spell`);
-    if (t.say != null && (!t.ipa || typeof t.say !== 'string' || !t.say.trim())) throw new Error(`lexicon.json: "${t.term}": "say" is plain text for an ipa term (alias and spell need none)`);
+/**
+ * The series lexicon (lexicon.json), plus the episode's own episodes/<id>/lexicon.json when
+ * `id` is given and that file exists. An episode's entry replaces a series entry for the same term.
+ */
+export function loadLexicon(id) {
+  const read = (file, label) => {
+    const lex = JSON.parse(fs.readFileSync(file, 'utf8'));
+    if (!Array.isArray(lex.terms)) throw new Error(`${label}: needs a "terms" array`);
+    for (const t of lex.terms) {
+      const kinds = ['alias', 'ipa', 'spell'].filter((k) => t[k]);
+      if (!t.term || kinds.length !== 1) throw new Error(`${label}: "${t.term}" needs exactly one of alias, ipa or spell`);
+      if (t.say != null && (!t.ipa || typeof t.say !== 'string' || !t.say.trim())) throw new Error(`${label}: "${t.term}": "say" is plain text for an ipa term (alias and spell need none)`);
+    }
+    return lex.terms;
+  };
+  const byTerm = new Map(read(path.join(ROOT, 'lexicon.json'), 'lexicon.json').map((t) => [t.term, t]));
+  if (id) {
+    const own = path.join(ROOT, 'episodes', id, 'lexicon.json');
+    if (fs.existsSync(own)) for (const t of read(own, `episodes/${id}/lexicon.json`)) byTerm.set(t.term, t);
   }
-  return lex.terms;
+  return [...byTerm.values()];
 }
 
 const reEscape = (s) => s.replace(/[.*+?^${}()|[\]\\/]/g, '\\$&');
