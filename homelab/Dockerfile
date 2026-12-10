@@ -8,5 +8,11 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
       libdrm2 libxshmfence1 libx11-xcb1 \
       libegl1 libgl1-mesa-dri \
     && rm -rf /var/lib/apt/lists/*
+# Piper: local neural TTS, the voice provider when Azure is unavailable (voice.config.json "provider": "piper").
+# Voice models are downloaded into voices/ (gitignored) on first use.
+RUN apt-get update && apt-get install -y --no-install-recommends python3 python3-venv \
+    && rm -rf /var/lib/apt/lists/* \
+    && python3 -m venv /opt/piper && /opt/piper/bin/pip install --no-cache-dir piper-tts==1.9.0
+ENV PATH="/opt/piper/bin:$PATH"
 WORKDIR /work
 CMD ["bash"]
