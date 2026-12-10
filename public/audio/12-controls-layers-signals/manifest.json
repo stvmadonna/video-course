@@ -1,0 +1,242 @@
+{
+  "s01": {
+    "hash": "f36be82644372d89",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "Nothing in the plant moves unless a signal tells it to. A valve opens because something measured, and something decided."
+  },
+  "s02": {
+    "hash": "11109f39f5277376",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "So before protocols and loops, start with where signals come from, and how they reach a screen."
+  },
+  "s03": {
+    "hash": "3b595b01e5458408",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "Every control system in the building has the same shape: three layers."
+  },
+  "s04": {
+    "hash": "7a31a15765da850b",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "At the bottom, field devices. Sensors measure, and actuators move things. They decide nothing."
+  },
+  "s05": {
+    "hash": "6d870d1c3b174a07",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "In the middle, controllers: small industrial computers beside the equipment. Each reads its sensors, runs its program, and drives its outputs."
+  },
+  "s06": {
+    "hash": "4f4da2493a62c934",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "At the top, supervisory systems, where people look: screens, alarms and trends."
+  },
+  "s07": {
+    "hash": "17f9069f47da8b6e",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "The BMS, the building management system, watches and commands the mechanical plant. The EPMS, the electrical power monitoring system, mostly watches the power path."
+  },
+  "s08": {
+    "hash": "129403886010e647",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "The rule that matters most: control lives low, visibility lives high."
+  },
+  "s09": {
+    "hash": "72d940b04c2c50b6",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "If the server or the network dies, a well-designed controller keeps running its loop. You lose sight, alarms and remote commands, not control."
+  },
+  "s10": {
+    "hash": "e1aa3c193dc864f5",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "Here is the field layer on a CRAH, a computer room air handler. Sensors in the air, an actuator on the chilled water valve, and fans with speed control."
+  },
+  "s11": {
+    "hash": "7b79126d3691b9da",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "Each one is wired to a point on a controller. There are four kinds of point."
+  },
+  "s12": {
+    "hash": "fda3a27c00e6cc19",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "An analog input is a value that varies, coming in: supply air temperature. An analog output is a varying command going out: valve position."
+  },
+  "s13": {
+    "hash": "f3c6b095c461341d",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "A binary input is an on or off status coming in: fan running. A binary output is a start or stop command going out."
+  },
+  "s14": {
+    "hash": "aa333a03161f6b5c",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "In a controls panel, each point is a pair of terminals on an input or output module."
+  },
+  "s15": {
+    "hash": "da97ca96c91c5155",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "This is one common arrangement. Many units ship with a controller built in, and some plants use PLCs, programmable logic controllers."
+  },
+  "s16": {
+    "hash": "0e60d58cb773fbcc",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "How does a temperature travel down a wire? Often as a current: the 4 to 20 mA signal."
+  },
+  "s17": {
+    "hash": "a26e3de547a1ecdb",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "The transmitter sets the current in a loop of wire. 4 mA means the bottom of its range, and 20 mA the top."
+  },
+  "s18": {
+    "hash": "10a6eaf9f156326a",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "Current is the same all the way round a loop, so long cables and electrical noise barely change it."
+  },
+  "s19": {
+    "hash": "79efe030efcaaba2",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "And why start at 4, not zero? So that zero can only mean a fault: a broken wire or a dead transmitter."
+  },
+  "s20": {
+    "hash": "e22da842753f0660",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "That is called a live zero. The other common signal, zero to ten volts, cannot tell zero percent from a wire that fell off."
+  },
+  "s21": {
+    "hash": "42951718b4393269",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "The controller scales the current onto the sensor's range. Set that range wrong, and a healthy signal becomes a wrong number."
+  },
+  "s22": {
+    "hash": "68802eeceeb667f0",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "Now follow one reading from the duct to the screen. Four hops, and each can go wrong."
+  },
+  "s23": {
+    "hash": "c4040c2e27ffa3a7",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "Hop one, the sensor. If it drifts, every hop after it faithfully carries the wrong number."
+  },
+  "s24": {
+    "hash": "a477ce5a2af938e0",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "Hop two, the wire and its terminal. A loose terminal makes the reading jump or drop out, and the valve hunts."
+  },
+  "s25": {
+    "hash": "2fc2f8e6142f80c8",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "Hop three, the controller and its input. If the panel's small transformer or its fuse fails, every point goes offline at once."
+  },
+  "s26": {
+    "hash": "8a187896828f4eca",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "Hop four, the network to the server and the screen. Lose it and the values on screen freeze, while the controller carries on."
+  },
+  "s27": {
+    "hash": "5074837aaffedf35",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "So what does a controls technician check? The same path, one point at a time."
+  },
+  "s28": {
+    "hash": "b1d61a2044ed3eb7",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "The reading at the device against the screen, with a calibrated meter beside the sensor."
+  },
+  "s29": {
+    "hash": "d6820cc9ab782f0e",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "Command against feedback: what the controller asked for, and what the valve actually did."
+  },
+  "s30": {
+    "hash": "df5d1690188a56b5",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "Terminals tight, and labelled to match the wiring diagram. Inside a live panel, site procedures and qualified-person rules govern."
+  },
+  "s31": {
+    "hash": "b1ccef96087de143",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "And the points list: every point, its type, its range and where it lands. Ask for it first."
+  },
+  "s32": {
+    "hash": "83c2f44dce9e3b26",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "One line to keep for an interview."
+  },
+  "s33": {
+    "hash": "b5e9ca013afac57e",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "When a screen and a meter disagree, walk the signal one hop at a time."
+  },
+  "s34": {
+    "hash": "27754f9dc01421e7",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "Three questions. One: the BMS server goes down. What happens to the cooling?"
+  },
+  "s35": {
+    "hash": "ef7fdb348503e0ea",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "It should keep running. Control lives in the controllers. You lose sight, alarms and remote commands."
+  },
+  "s36": {
+    "hash": "442fa75ab75e7a10",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "Two: why does 4 to 20 mA start at 4?"
+  },
+  "s37": {
+    "hash": "22e7e712fda7e621",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "So that zero can only mean a fault: a broken wire or a dead transmitter."
+  },
+  "s38": {
+    "hash": "cf7ac1df98eaae84",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "Three: the command says 100 percent and the feedback says 35. What does that tell you?"
+  },
+  "s39": {
+    "hash": "92a375c6dd01b9bc",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "The valve did not obey. Look at the actuator before the program."
+  },
+  "s40": {
+    "hash": "fbb31b4612b04acd",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "Next time: Modbus and BACnet, the two languages that carry these points to the screen."
+  }
+}
