@@ -1,246 +1,246 @@
 {
   "s01": {
-    "hash": "cbe04b47dfc0c6e7",
+    "hash": "62af49aacbb9dc71",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "In a well-built site, a lot of outages start the same way: with someone working on the equipment."
   },
   "s02": {
-    "hash": "730648ac7fb958ec",
+    "hash": "348d2536f52e5fe5",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "The answer is not to stop the work. It is to make the work boring, and the tool for that is the MOP."
   },
   "s03": {
-    "hash": "e32080e67cd032b9",
+    "hash": "765d590c17436c0c",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Let's see what maintenance is, then build a MOP and run one."
   },
   "s04": {
-    "hash": "9114f19bed463a31",
+    "hash": "9772f73a11dccc83",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Maintenance comes in three kinds. Preventive work runs on a calendar or on run hours, whether or not anything looks wrong."
   },
   "s05": {
-    "hash": "866684cf010ce15f",
+    "hash": "c4ba7a7c0142cb9a",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Predictive work follows readings: an infrared scan, a vibration trend, a battery block drifting away from its neighbours."
   },
   "s06": {
-    "hash": "d6edc7d2e66661b3",
+    "hash": "a44aeefa18fd9921",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Corrective work fixes what failed, or what the other two found."
   },
   "s07": {
-    "hash": "7cb73aac0d92e15a",
+    "hash": "3ea5f4b4246584bf",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "A healthy program does preventive work on time, and turns predictive findings into planned repairs."
   },
   "s08": {
-    "hash": "42ab2d4f7969173d",
+    "hash": "c3ea9d956459d9d2",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "All three put hands on live systems. So all three need a plan."
   },
   "s09": {
-    "hash": "32b6b6df5d0b9264",
+    "hash": "2c1496e61c5faee9",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "MOP stands for method of procedure. It is one job, written step by step: who does what, when, and how to back out."
   },
   "s10": {
-    "hash": "5dcb08de0f703883",
+    "hash": "3df0851ce640b255",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Formats differ from one operator to the next, but a good one has the same bones."
   },
   "s11": {
-    "hash": "d8a16f395091c56d",
+    "hash": "d1561d88fa734478",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Scope: exactly which equipment, by the name on its label and on the drawing. A wrong name in a switching step is how the wrong breaker gets opened."
   },
   "s12": {
-    "hash": "c26c81211f002586",
+    "hash": "97cf8bdef28d89cf",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Risk and prerequisites: what protection the work removes, and what must be true before it starts."
   },
   "s13": {
-    "hash": "c392dbcf0f8dcbc5",
+    "hash": "c65f0c8d8a0a94a8",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Then the steps, the hold points, a plan to back out, and a sign-off at the end."
   },
   "s14": {
-    "hash": "1c3851ae4c72da2b",
+    "hash": "f7bf245bd59d2bac",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Look at one step. \"Transfer the UPS to bypass\" is an action, and nothing more."
   },
   "s15": {
-    "hash": "deb7ba5d447b8dd5",
+    "hash": "221e66894a727cf5",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "A good step adds the expected result: what the display should read, and which alarms should appear."
   },
   "s16": {
-    "hash": "b2b6cad6583ddd87",
+    "hash": "082f185328e055f2",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "And it names who does it and who checks it. One acts, the other confirms the result, and only then does the next step start."
   },
   "s17": {
-    "hash": "8b188ac5004141be",
+    "hash": "43b189c0626145c0",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "A hold point is a planned stop. Work waits there until a stated condition is checked and signed, usually just before redundancy is removed."
   },
   "s18": {
-    "hash": "f77df2009ed9fe4c",
+    "hash": "5db2036787c4edeb",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Now run one: a UPS goes into maintenance bypass for its yearly service, and comes back."
   },
   "s19": {
-    "hash": "9837418b4fb78c88",
+    "hash": "c5c70bfb91aefa10",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "This is a simplified outline. The real switching order comes from the manufacturer and the site's approved MOP."
   },
   "s20": {
-    "hash": "a01f66149ad14c9f",
+    "hash": "b0ecb78ed05cdcf4",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "First, a hold point. Is the other side healthy, and can it carry everything alone? Readings, not opinions."
   },
   "s21": {
-    "hash": "ec42433f62574c40",
+    "hash": "5f32787984e82e90",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Then the load moves to static bypass. The display should say so, and the output should hold steady."
   },
   "s22": {
-    "hash": "2a926cf7611b129e",
+    "hash": "577b40019ef87c6c",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "The maintenance bypass breaker closes around the UPS, and the UPS is opened and isolated. From here, this side has no battery behind it."
   },
   "s23": {
-    "hash": "b69e45a094841aa4",
+    "hash": "3809721fe4d8d73a",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Before hands go in, the isolation is locked and tagged, and a qualified person tests that it is dead. The site's own procedure governs every part of that."
   },
   "s24": {
-    "hash": "603ea19ab230890a",
+    "hash": "12530259c8936917",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "The work is done, and the steps run in reverse. Returning to normal is often the riskiest part, so it gets its own steps and its own hold point."
   },
   "s25": {
-    "hash": "6cc6fbfdfed398b2",
+    "hash": "9dd33e873136f410",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Back on the inverter, battery behind the load, alarms clear. Then the MOP is signed off."
   },
   "s26": {
-    "hash": "1189292e16d9a550",
+    "hash": "b165176d70f5ca81",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Before any of that, someone reviews the MOP. Four things to look for."
   },
   "s27": {
-    "hash": "6d0b6e55cd8e05df",
+    "hash": "19c6b626a8954c16",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "One: a single point of failure during the work. What protects the load while this unit is out?"
   },
   "s28": {
-    "hash": "2e46574b51fd7f84",
+    "hash": "39386b2852b73ae4",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Two: missing verification. Every step needs an expected result and a second person."
   },
   "s29": {
-    "hash": "43569ee607258ad3",
+    "hash": "885207b70541d43f",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Three: vague steps. \"Verify the other side is healthy\" means nothing without readings."
   },
   "s30": {
-    "hash": "95eafe015366b208",
+    "hash": "5dfe15d5bf270503",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Four: no stop condition. Who can stop the work, and what is the back-out from each point?"
   },
   "s31": {
-    "hash": "03ce2478ecc02b49",
+    "hash": "b8b1ada91094dd66",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Two cousins of the MOP. An SOP, a standard operating procedure, covers routine tasks."
   },
   "s32": {
-    "hash": "3b7a4c834dae932e",
+    "hash": "b398eab1bc0ab4e0",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "An EOP, an emergency operating procedure, says what to do, in order, when something fails."
   },
   "s33": {
-    "hash": "83c2f44dce9e3b26",
+    "hash": "dd6fad90ba9395f2",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "One line to keep for an interview."
   },
   "s34": {
-    "hash": "c3f92c4dae124508",
+    "hash": "0b37dcec22e30f34",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "If a step has no expected result, it is not a step. It is a hope."
   },
   "s35": {
-    "hash": "359cf45d677303b1",
+    "hash": "097c250781c71417",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Three questions. One: what are the three kinds of maintenance?"
   },
   "s36": {
-    "hash": "b4f8afee718df743",
+    "hash": "d6070d0d5342d987",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Preventive, by calendar or run hours. Predictive, from readings. Corrective, after a failure or a finding."
   },
   "s37": {
-    "hash": "4469b1b39a0eff2e",
+    "hash": "18815bd3266d3fe1",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Two: what does every step in a MOP need?"
   },
   "s38": {
-    "hash": "95ce60106eb73a30",
+    "hash": "f9084be293cbcb9a",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "An expected result, and someone who verifies it."
   },
   "s39": {
-    "hash": "5bb3ad7fbe52d13d",
+    "hash": "4b736e79b1b3e0bb",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Three: what is a hold point?"
   },
   "s40": {
-    "hash": "bdfe61ff6ddbd33b",
+    "hash": "e7b03d0f87bd604f",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "A planned stop, until a stated condition is checked and signed."
   },
   "s41": {
-    "hash": "7a2d5a707d579270",
+    "hash": "6a83a80ec928818d",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Next time: the 2 AM call, and the first five minutes of an incident."
