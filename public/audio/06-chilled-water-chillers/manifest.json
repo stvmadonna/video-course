@@ -1,246 +1,246 @@
 {
   "s01": {
-    "hash": "7cc845a8078f3071",
+    "hash": "81587a96fd6dfa6c",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Every watt a server uses turns into heat. In this kind of plant, that heat leaves the building as warm water."
   },
   "s02": {
-    "hash": "378a20ecdb32e053",
+    "hash": "8f92cb06c5639ea5",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Three loops carry it out: air in the hall, chilled water in the middle, and condenser water out to the cooling towers."
   },
   "s03": {
-    "hash": "3b37a2b802ece453",
+    "hash": "c6d638c0ce9ea89b",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "This episode follows the middle loop, and the machine at its centre: the chiller."
   },
   "s04": {
-    "hash": "e975b9ab3576695c",
+    "hash": "c887b1bed6aa65a2",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Follow the heat. Server fans blow it into the hall air, and the hot air is drawn into a CRAH, a computer room air handler."
   },
   "s05": {
-    "hash": "559df0dfc1867851",
+    "hash": "3a146239f88026dc",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "There, a coil full of chilled water takes the heat out of the air. The water leaves warmer and flows back to the plant."
   },
   "s06": {
-    "hash": "3653150e65257f4a",
+    "hash": "53ceb5adb0f9e820",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "The chiller moves that heat into a second loop, the condenser water. Cooling towers outside give it to the sky."
   },
   "s07": {
-    "hash": "8f171369eb980b8e",
+    "hash": "17e27a0ddde73e11",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "This is a water-cooled chiller plant, one common layout. Other sites use air-cooled chillers, outside air and evaporation, or liquid piped straight to the chips."
   },
   "s08": {
-    "hash": "b371cd30a9780c2c",
+    "hash": "51442de77e7f905e",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "The chilled water loop is closed. The same treated water goes round for years."
   },
   "s09": {
-    "hash": "8818744d9d741607",
+    "hash": "0c03fb20ef13ec22",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Typical numbers: it leaves the chiller near 58 degrees Fahrenheit and comes back near 70. Real setpoints are site settings."
   },
   "s10": {
-    "hash": "c110d86bb2f837fe",
+    "hash": "5afb5896813c93c7",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Pumps drive the loop: usually one lead and one standby."
   },
   "s11": {
-    "hash": "5f6d29ed323a0e79",
+    "hash": "2f1f8fcd2399a945",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Now the chiller. It does not make cold. It moves heat, using a refrigerant that boils and condenses."
   },
   "s12": {
-    "hash": "33d556a9c3ba10a0",
+    "hash": "c9e9dabbf7c7d43d",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "In the evaporator, cold liquid refrigerant boils around tubes full of chilled water. Boiling takes heat, and that heat comes out of the water."
   },
   "s13": {
-    "hash": "d6a709690885ac7f",
+    "hash": "c7edfb3a9155a3f3",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "The compressor squeezes that vapour. Its pressure and temperature jump."
   },
   "s14": {
-    "hash": "59600524f5bbe84f",
+    "hash": "fdb359230d1aaef2",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "In the condenser, the hot vapour turns back to liquid on tubes full of condenser water, and hands the heat over."
   },
   "s15": {
-    "hash": "24056d1f1cf02c09",
+    "hash": "328b37febea5a70d",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "An expansion valve drops the pressure, the liquid turns cold again, and the cycle repeats. The two water loops never mix."
   },
   "s16": {
-    "hash": "1a7e05be1a9f7e5a",
+    "hash": "05cd0c1d1535ef0c",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Each pump has a VFD, a variable frequency drive, setting its speed. A pressure sensor out on the loop tells the pumps how hard to work, so flow follows load."
   },
   "s17": {
-    "hash": "ec0e6626d8f53eb2",
+    "hash": "be1fdd98d255e272",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "If the lead pump's drive trips, the standby should start within seconds."
   },
   "s18": {
-    "hash": "4c5a233e0c5792ef",
+    "hash": "48f74ef0a5b2dab2",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "When it is cold enough outside, the plant can rest the compressors. This is free cooling."
   },
   "s19": {
-    "hash": "655a0eaf5eaec7ad",
+    "hash": "972652a1e64ac58a",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Tower water and chilled water pass on opposite sides of thin steel plates. Heat crosses the plates, and the two waters never touch."
   },
   "s20": {
-    "hash": "8a7e63c2caec05ed",
+    "hash": "cb597b8d7d557a17",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "On a mild day the exchanger takes part of the heat and a chiller finishes the job. On a hot day it is valved off."
   },
   "s21": {
-    "hash": "dd6abb3317689ee0",
+    "hash": "3b08151aa78ee33e",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Now a failure: the running chiller trips. The times shown are one example."
   },
   "s22": {
-    "hash": "65c84f3e3f1acaa1",
+    "hash": "d302a1487aff2892",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "A safety cutout stops the compressor. Here it is high condenser pressure. Low evaporator temperature, surge and low oil pressure are others."
   },
   "s23": {
-    "hash": "f74b9be5cb0f1561",
+    "hash": "e952987cd058559c",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "The pumps keep running, so water still circulates. But nothing is taking the heat out of it."
   },
   "s24": {
-    "hash": "a3d7e517060ef168",
+    "hash": "faed12bb49b23125",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "The building management system, the BMS, calls the standby chiller. It needs minutes to prove flow and step through its start."
   },
   "s25": {
-    "hash": "72119e3ac85a5d0a",
+    "hash": "5620fa95a68431b0",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Until then the hall lives on the cold water already in the pipes and the buffer tank. That is thermal ride-through."
   },
   "s26": {
-    "hash": "447ff24a247f1a6a",
+    "hash": "b88483d50e11250c",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "The standby loads up, and the supply temperature peaks and comes back down. Now the site has no spare chiller."
   },
   "s27": {
-    "hash": "e2fd0b010ec2edb3",
+    "hash": "4278e9f0657519f2",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "And nobody resets the tripped chiller until the cause is known. If the cause is shared, the standby is next."
   },
   "s28": {
-    "hash": "0afea07fc5f45f39",
+    "hash": "cae23d238a1e7ab3",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "So what does a technician check? Four things."
   },
   "s29": {
-    "hash": "812a968b9ab0cf5d",
+    "hash": "3e82cfc0ee3147c1",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Approach temperatures on each chiller, logged daily. A gap that widens over weeks means fouled tubes."
   },
   "s30": {
-    "hash": "6e400d9edd149875",
+    "hash": "c4c92437be8b9aa3",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Pump vibration, bearings and seals. A growl, a hot bearing or a drip are early signs."
   },
   "s31": {
-    "hash": "57507835d1a8c0d0",
+    "hash": "71a9b9ebc8e08e99",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Differential pressure on the loop against its setpoint, and every valve back in position after maintenance."
   },
   "s32": {
-    "hash": "e8525c90306a7c75",
+    "hash": "6962214d0583a97e",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "And rotation: lead and standby swap on a schedule, so the standby is proven before it is needed."
   },
   "s33": {
-    "hash": "83c2f44dce9e3b26",
+    "hash": "dd6fad90ba9395f2",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "One line to keep for an interview."
   },
   "s34": {
-    "hash": "ca111f964857aa28",
+    "hash": "72853708d235a88d",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Chillers don't make cold. They move heat, and the tower gets rid of it."
   },
   "s35": {
-    "hash": "f49e219fa87a6c08",
+    "hash": "39f054668064b885",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Three questions. One: what happens to the refrigerant in the evaporator?"
   },
   "s36": {
-    "hash": "99295ace91336a6a",
+    "hash": "d102b4e439999751",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "It boils, and takes heat out of the chilled water."
   },
   "s37": {
-    "hash": "cc2711cafb7de712",
+    "hash": "d0bd12b4c161705d",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Two: a chiller trips. What keeps the hall cool for the next few minutes?"
   },
   "s38": {
-    "hash": "c5464ffa03934ee4",
+    "hash": "734b8ef0c788fe00",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "The cold water already in the loop, as long as the pumps and fans keep running."
   },
   "s39": {
-    "hash": "6f952ae5cdb51055",
+    "hash": "cb1c4fa6ca8f3a15",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Three: what is free cooling?"
   },
   "s40": {
-    "hash": "416874b3bfb8ffd3",
+    "hash": "e97db0ad6c91e25e",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Cold tower water cools the chilled water through a plate heat exchanger, and the compressors rest."
   },
   "s41": {
-    "hash": "ae36690f38480c28",
+    "hash": "09ec42d87301d93c",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Next time: cooling towers, where the heat finally leaves."
