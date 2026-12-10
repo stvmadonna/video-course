@@ -48,6 +48,7 @@
     {"term": "480 volt", "alias": "four eighty volt"},
     {"term": "480 V", "alias": "four eighty volts"},
     {"term": "4 to 20 mA", "alias": "four to twenty milliamps"},
-    {"term": "one-line", "alias": "one line"}
+    {"term": "one-line", "alias": "one line"},
+    {"term": "retransfer", "alias": "re-transfer", "note": "stress on trans, not on the last syllable"}
   ]
 }
