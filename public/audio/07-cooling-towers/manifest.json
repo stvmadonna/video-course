@@ -1,0 +1,242 @@
+{
+  "s01": {
+    "hash": "02e0f3dd2f0f7e70",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "Every bit of heat the hall makes ends up here, at the cooling tower. This is where it finally leaves the site."
+  },
+  "s02": {
+    "hash": "19f4082d09de71c9",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "It leaves mostly by evaporation. A small part of the water turns to vapour, and takes the heat into the sky with it."
+  },
+  "s03": {
+    "hash": "0cfdd83ded6131c9",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "This episode opens up one tower cell, then looks at the water that keeps it healthy."
+  },
+  "s04": {
+    "hash": "5a3e3d7c153b97bc",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "Warm condenser water from the chillers arrives at the top. A hot water basin spreads it through rows of nozzles."
+  },
+  "s05": {
+    "hash": "738f939fa784625a",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "It falls through the fill: sheets of textured plastic that spread the water into a thin film."
+  },
+  "s06": {
+    "hash": "4391910ca43ebf6d",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "A big, slow fan on top pulls outside air in through the louvers and across the falling water."
+  },
+  "s07": {
+    "hash": "0c0482f3593a140f",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "Drift eliminators, rows of zig-zag blades, catch droplets so they do not blow out with the air."
+  },
+  "s08": {
+    "hash": "899d987d8e8b12fb",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "The cooled water collects in the cold water basin, and pumps send it back to the chillers."
+  },
+  "s09": {
+    "hash": "044e332f136cc530",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "This is a crossflow tower, one common design. Other sites use counterflow towers, closed circuit coolers, dry coolers or adiabatic systems."
+  },
+  "s10": {
+    "hash": "ad133b932b0bf091",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "Evaporation does the work. Turning water into vapour takes a lot of heat, and that heat comes out of the water left behind."
+  },
+  "s11": {
+    "hash": "cc68dbaea1ab50d5",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "But there is a limit: the wet-bulb temperature. It is the lowest temperature evaporation can reach in today's air."
+  },
+  "s12": {
+    "hash": "215e1c31edf36e44",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "The approach is how close the tower gets: the water leaving the tower, minus the wet-bulb."
+  },
+  "s13": {
+    "hash": "cc0e46497b1ba0f3",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "Typical numbers: water in near 95 degrees Fahrenheit, out near 85, on a day with a wet-bulb of 78. That is an approach of 7 degrees."
+  },
+  "s14": {
+    "hash": "4263e510eff146b2",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "Evaporation leaves the minerals behind, so the water gets more concentrated. Blowdown drains some away, and make-up water replaces what is lost."
+  },
+  "s15": {
+    "hash": "50a09b43fc21e3d4",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "Cycles of concentration tracks this: how many times more concentrated the tower water is than the make-up water."
+  },
+  "s16": {
+    "hash": "e752195d99ce0f28",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "If treatment slips, minerals plate out as scale, on the fill and inside the chiller's tubes."
+  },
+  "s17": {
+    "hash": "23945de3b97d4b97",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "Warm, open water also grows bacteria, including Legionella, a health hazard. The site's water management plan governs testing, treatment and cleaning."
+  },
+  "s18": {
+    "hash": "e95f194b0f60af11",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "In winter the risk is ice, so basin heaters keep an idle basin from freezing."
+  },
+  "s19": {
+    "hash": "408385d349c13f05",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "In summer the risk is margin. On a hot, humid day the wet-bulb is high, and the tower has the least to give."
+  },
+  "s20": {
+    "hash": "135a92266bc5fb6a",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "Here is a slow failure, over six weeks. The times and numbers are one example."
+  },
+  "s21": {
+    "hash": "fa79b6b00a79d05a",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "Week one: water treatment slips. Nothing alarms, and the minerals start to concentrate."
+  },
+  "s22": {
+    "hash": "f8bb4bd63597e4d1",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "By week four scale has formed, and the approach has widened from 7 degrees to 10."
+  },
+  "s23": {
+    "hash": "2ce338acf239c91d",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "By week six the chiller is working harder. Its condenser pressure is up, and still no alarm has sounded."
+  },
+  "s24": {
+    "hash": "786f6d1acb0e4a1f",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "Then the first hot, humid afternoon. The tower cannot shed the heat, and chiller one trips on high condenser pressure."
+  },
+  "s25": {
+    "hash": "115e0f6f7d79fae9",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "The standby starts on the same warm water, and trips on the same cutout. A spare does not protect against a shared cause."
+  },
+  "s26": {
+    "hash": "dcc26d588ff3738a",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "So what does a technician check? Five things."
+  },
+  "s27": {
+    "hash": "3abffcc63606dc4e",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "Basin level and make-up water. A basin can empty in well under an hour, and then the pumps lose suction."
+  },
+  "s28": {
+    "hash": "0c5a63fce1cebfce",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "The fan and its gearbox: oil level, noise and vibration."
+  },
+  "s29": {
+    "hash": "a5cc73cf3a9fbaa4",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "The water chemistry log, and the approach trend beside it."
+  },
+  "s30": {
+    "hash": "074e1b6d9d59dbb4",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "The fill, the nozzles and the drift eliminators: clean, wet all over, and undamaged."
+  },
+  "s31": {
+    "hash": "64c96e452f76b641",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "And the Legionella controls that the water management plan calls for. Site procedures govern that work."
+  },
+  "s32": {
+    "hash": "83c2f44dce9e3b26",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "One line to keep for an interview."
+  },
+  "s33": {
+    "hash": "b724c1754bd9f687",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "Watch the approach. A tower that is slowly losing shows it there first."
+  },
+  "s34": {
+    "hash": "325fa2038f91ca75",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "Three questions. One: what is the lowest temperature a tower can cool water toward?"
+  },
+  "s35": {
+    "hash": "1cc60984083cdc63",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "The outdoor wet-bulb temperature. The approach is the gap that remains."
+  },
+  "s36": {
+    "hash": "cd927691bd4c309f",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "Two: why does a tower need blowdown and make-up water?"
+  },
+  "s37": {
+    "hash": "be9fbb89ff3ccec0",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "Evaporation leaves minerals behind. Blowdown drains them away, and make-up replaces the water."
+  },
+  "s38": {
+    "hash": "3f0f1122d5b10eea",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "Three: on a hot day both chillers trip, one after the other. Why did the spare not help?"
+  },
+  "s39": {
+    "hash": "90a3313dc79992ba",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "They shared a cause: the same warm tower water."
+  },
+  "s40": {
+    "hash": "17dffcdeccc635ab",
+    "provider": "azure",
+    "voice": "en-US-AndrewNeural",
+    "text": "Next time: CRAHs and containment, the air side of the hall."
+  }
+}
