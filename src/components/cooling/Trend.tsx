@@ -39,8 +39,10 @@ export const Trend: React.FC<{
   limit?: {v: number; label: string};
   /** Names along the time axis: [progress, text]. */
   ticks?: Array<[number, string]>;
+  /** Put the "now" value under its dot instead of above it, for a line that runs close under a limit. */
+  labelBelow?: boolean;
   show?: number;
-}> = ({x, y, w, h, title, sub, series, now, min, max, fmt = (v) => `${Math.round(v)}°F`, limit, ticks = [], show = 1}) => {
+}> = ({x, y, w, h, title, sub, series, now, min, max, fmt = (v) => `${Math.round(v)}°F`, limit, ticks = [], labelBelow = false, show = 1}) => {
   const s = easeOut(clamp(show));
   if (s <= 0) return null;
   const head = sub ? 78 : 50;
@@ -90,7 +92,7 @@ export const Trend: React.FC<{
             <g key={k}>
               <path d={d.join(' ')} fill="none" stroke={se.colour} strokeWidth={5} strokeLinecap="round" strokeLinejoin="round" strokeDasharray={se.dashed ? '4 11' : undefined} />
               <circle cx={X(end)} cy={Y(v)} r={8} fill={se.colour} stroke="#0b1016" strokeWidth={3} />
-              <text x={X(end) + 14} y={Y(v) + (k % 2 ? 26 : -8)} fill={se.colour} style={{font: `700 ${type.small}px ${theme.fontHead}`}}>
+              <text x={X(end) + 14} y={Y(v) + (labelBelow || k % 2 ? (labelBelow ? 32 : 26) : -8)} fill={se.colour} style={{font: `700 ${type.small}px ${theme.fontHead}`}}>
                 {fmt(v)}
               </text>
             </g>
