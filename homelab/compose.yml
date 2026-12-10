@@ -13,3 +13,6 @@ services:
     mem_limit: 12g
     shm_size: 2g
     init: true
+    env_file:          # AZURE_SPEECH_KEY / AZURE_SPEECH_REGION live in ../.env on the homelab only (gitignored)
+      - path: ../.env
+        required: false
