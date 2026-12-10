@@ -56,7 +56,7 @@ export const PriorityArray: React.FC<{
           return (
             <div key={n} style={{position: 'absolute', left: 0, right: 0, top: (n - 1) * rowH, height: rowH - 4, opacity: a, display: 'flex', alignItems: 'center', gap: 12, borderRadius: 8, background: isWin ? 'rgba(28, 39, 51, 0.98)' : 'rgba(17, 24, 32, 0.9)', border: `${isWin || ring === n ? 2.5 : 1}px solid ${ring === n ? theme.warn : isWin ? col : theme.rule}`, boxSizing: 'border-box', padding: '0 10px 0 6px'}}>
               <span style={{flex: 'none', width: 42, height: rowH - 12, borderRadius: 6, background: k > 0.5 ? col : theme.dead, color: '#0b1016', font: `700 24px ${theme.fontHead}`, display: 'inline-flex', alignItems: 'center', justifyContent: 'center'}}>{n}</span>
-              <span style={{flex: 1, font: `${named ? 600 : 500} 24px ${theme.fontHead}`, color: named ? theme.ink : theme.dead, whiteSpace: 'nowrap', overflow: 'hidden'}}>{sl?.by && k > 0.5 ? sl.by : named || 'available'}</span>
+              <span style={{flex: 1, font: `${named ? 600 : 500} 24px ${theme.fontHead}`, color: named || (sl?.by && k > 0.5) ? theme.ink : theme.dead, whiteSpace: 'nowrap', overflow: 'hidden'}}>{sl?.by && k > 0.5 ? sl.by : named || 'available'}</span>
               <span style={{flex: 'none', minWidth: 96, textAlign: 'right', font: `700 26px ${theme.fontHead}`, color: k > 0.5 ? (isWin ? '#fff' : theme.mute) : theme.dead, opacity: k > 0 && k < 1 ? 0.35 + 0.65 * Math.abs(k * 2 - 1) : 1}}>{k > 0.5 ? sl!.value : 'empty'}</span>
               {isWin ? <span style={{flex: 'none', padding: '0 10px 2px', borderRadius: 6, background: col, color: '#0b1016', font: `700 22px ${theme.fontHead}`}}>wins</span> : null}
             </div>

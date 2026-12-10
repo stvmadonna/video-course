@@ -20,7 +20,7 @@ export type TrendSeries = {
   quiet?: boolean;
 };
 export type TrendPane = {min: number; max: number; unit?: string; ticks?: number[]; /** Relative height. */ weight?: number; label?: string};
-export type TrendMark = {at: number; label?: string; colour?: string};
+export type TrendMark = {at: number; label?: string; colour?: string; /** Lift the label this many rows, so neighbours do not collide. */ row?: number};
 
 /** Deterministic small wobble, so a healthy value never draws as a ruler-straight line. */
 export const wobble = (x: number, amp = 1, seed = 0) => amp * (0.55 * Math.sin(x * 0.83 + seed * 1.7) + 0.3 * Math.sin(x * 2.1 + seed * 0.6) + 0.15 * Math.sin(x * 4.7 + seed * 2.9));
@@ -149,7 +149,7 @@ export const TrendChart: React.FC<{
             <g key={i}>
               <line x1={X(m.at)} y1={plotY} x2={X(m.at)} y2={plotY + plotH} stroke={m.colour || theme.warn} strokeWidth={2.5} strokeDasharray="7 6" />
               {m.label ? (
-                <text x={X(m.at) + (X(m.at) > plotX + plotW * 0.7 ? -8 : 8)} y={plotY + plotH - 10} textAnchor={X(m.at) > plotX + plotW * 0.7 ? 'end' : 'start'} fill={m.colour || theme.warn} style={{font: `600 22px ${theme.fontHead}`}}>
+                <text x={X(m.at) + (X(m.at) > plotX + plotW * 0.7 ? -8 : 8)} y={plotY + plotH - 10 - (m.row || 0) * 30} textAnchor={X(m.at) > plotX + plotW * 0.7 ? 'end' : 'start'} fill={m.colour || theme.warn} style={{font: `600 22px ${theme.fontHead}`}}>
                   {m.label}
                 </text>
               ) : null}

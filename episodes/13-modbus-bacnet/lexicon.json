@@ -1,0 +1,10 @@
+{
+  "_about": "Terms only episode 13 needs, in the same format as the series lexicon.json (which already covers BACnet, Modbus, RS-485, MS/TP and TCP/IP). An entry here wins over a series entry for the same term.",
+  "terms": [
+    {"term": "Modbus TCP", "alias": "mod bus T C P"},
+    {"term": "40101", "alias": "four oh one oh one", "note": "an old-style register number, read digit by digit as people do on site"},
+    {"term": "4803", "alias": "four thousand eight hundred and three", "note": "a raw register value"},
+    {"term": "480.3 volts", "alias": "four hundred and eighty point three volts"},
+    {"term": "680", "alias": "six hundred and eighty", "note": "a raw register value"}
+  ]
+}

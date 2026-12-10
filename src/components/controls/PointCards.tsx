@@ -93,6 +93,8 @@ export const RegisterTable: React.FC<{
   title?: string;
   /** Index of the row being read (fractions slide between rows); null for none. */
   active?: number | null;
+  /** How many rows the ring covers, for a value that takes two registers. Default 1. */
+  activeSpan?: number;
   /** How many rows are filled in (fractions fade the next one). Default: all. */
   filled?: number;
   mapShow?: number;
@@ -101,15 +103,17 @@ export const RegisterTable: React.FC<{
   rowH?: number;
   /** Colour for the active row. */
   accent?: string;
-}> = ({x, y, w, rows, title = 'Holding registers', active = null, filled, mapShow = 0, mapTitle = 'Register map', show = 1, rowH = 58, accent = theme.warn}) => {
+}> = ({x, y, w, rows, title = 'Holding registers', active = null, activeSpan = 1, filled, mapShow = 0, mapTitle = 'Register map', show = 1, rowH = 58, accent = theme.warn}) => {
   const s = easeOut(clamp(show));
   if (s <= 0) return null;
   const ms = easeOut(clamp(mapShow));
-  const tableW = ms > 0 ? Math.min(w * 0.44, 430) : w;
+  // the map's place is kept free even before it is shown, so the table never jumps
+  const tableW = Math.min(w * 0.44, 430);
   const mapX = tableW + 26;
   const mapW = w - mapX;
   const headH = 92;
   const nFilled = filled ?? rows.length;
+  const inRing = (i: number) => active != null && i >= Math.round(active) && i < Math.round(active) + activeSpan;
   return (
     <div style={{position: 'absolute', left: x, top: y, width: w, opacity: s, pointerEvents: 'none'}}>
       <div style={{position: 'absolute', left: 0, top: 0, width: tableW, borderRadius: 14, background: 'rgba(11, 16, 22, 0.95)', border: `1.5px solid ${theme.rule}`, overflow: 'hidden'}}>
@@ -121,7 +125,7 @@ export const RegisterTable: React.FC<{
           </div>
         </div>
         <div style={{position: 'relative', height: rows.length * rowH}}>
-          {active != null ? <div style={{position: 'absolute', left: 6, right: 6, top: active * rowH + 4, height: rowH - 8, borderRadius: 9, background: 'rgba(245, 176, 65, 0.16)', border: `2.5px solid ${accent}`}} /> : null}
+          {active != null ? <div style={{position: 'absolute', left: 6, right: 6, top: active * rowH + 4, height: activeSpan * rowH - 8, borderRadius: 9, background: 'rgba(245, 176, 65, 0.16)', border: `2.5px solid ${accent}`}} /> : null}
           {rows.map((r, i) => (
             <div key={i} style={{position: 'absolute', left: 0, right: 0, top: i * rowH, height: rowH, display: 'flex', alignItems: 'center', padding: '0 20px', borderTop: i ? `1px solid ${theme.rule}` : 'none', boxSizing: 'border-box'}}>
               <span style={{width: '46%', font: `600 ${type.label}px ${theme.fontHead}`, color: theme.mute}}>{r.addr}</span>
@@ -134,11 +138,11 @@ export const RegisterTable: React.FC<{
         <div style={{position: 'absolute', left: mapX, top: 0, width: mapW, opacity: ms, transform: `translateX(${(1 - ms) * 18}px)`, borderRadius: 6, background: '#e9e4d4', border: '1.5px solid #b9b29b', boxShadow: '0 10px 28px rgba(0,0,0,.4)', overflow: 'hidden'}}>
           <div style={{height: headH, padding: '10px 20px 0', boxSizing: 'border-box', borderBottom: '1.5px solid #b9b29b'}}>
             <div style={{font: `700 ${type.label}px/1.15 ${theme.fontHead}`, color: '#2a2a24'}}>{mapTitle}</div>
-            <div style={{marginTop: 8, font: `600 22px ${theme.fontHead}`, letterSpacing: '0.06em', textTransform: 'uppercase', color: '#6b6658'}}>A document from the maker</div>
+            <div style={{marginTop: 8, font: `600 22px ${theme.fontHead}`, letterSpacing: '0.06em', textTransform: 'uppercase', color: '#6b6658', whiteSpace: 'nowrap', overflow: 'hidden'}}>From the manufacturer</div>
           </div>
           <div style={{position: 'relative', height: rows.length * rowH}}>
             {rows.map((r, i) => (
-              <div key={i} style={{position: 'absolute', left: 0, right: 0, top: i * rowH, height: rowH, display: 'flex', alignItems: 'center', padding: '0 20px', borderTop: i ? '1px solid #cfc8b2' : 'none', boxSizing: 'border-box', background: active != null && Math.round(active) === i ? 'rgba(245, 176, 65, 0.4)' : 'transparent', font: `${active != null && Math.round(active) === i ? 700 : 500} ${type.small}px/1.1 ${theme.fontBody}`, color: '#2a2a24', whiteSpace: 'nowrap'}}>
+              <div key={i} style={{position: 'absolute', left: 0, right: 0, top: i * rowH, height: rowH, display: 'flex', alignItems: 'center', padding: '0 20px', borderTop: i ? '1px solid #cfc8b2' : 'none', boxSizing: 'border-box', background: inRing(i) ? 'rgba(245, 176, 65, 0.4)' : 'transparent', font: `${inRing(i) ? 700 : 500} ${type.small}px/1.1 ${theme.fontBody}`, color: '#2a2a24', whiteSpace: 'nowrap'}}>
                 {r.meaning || ''}
               </div>
             ))}

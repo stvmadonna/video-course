@@ -1,0 +1,8 @@
+[
+  {"at": "s02+6.5", "name": "hook-two-languages"},
+  {"at": "s05+7", "name": "registers-and-the-register-map"},
+  {"at": "s09+8", "name": "reading-one-register-scale"},
+  {"at": "s17+10.5", "name": "same-temperature-both-ways"},
+  {"at": "s23+5.5", "name": "priority-array-override-left-behind"},
+  {"at": "s29+7", "name": "checks-communication-loss"}
+]
