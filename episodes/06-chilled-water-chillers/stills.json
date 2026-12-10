@@ -1,0 +1,8 @@
+[
+  {"at": "s02+6", "name": "hook-heat-path-eight-stops"},
+  {"at": "s09+6", "name": "chilled-water-loop-typical-temperatures"},
+  {"at": "s15+6", "name": "chiller-cutaway-four-steps"},
+  {"at": "s20+3", "name": "plate-exchanger-partial-free-cooling"},
+  {"at": "s26+5", "name": "chiller-trip-standby-loading"},
+  {"at": "s30+5", "name": "checks-pump-bearing-and-seal"}
+]
