@@ -1,246 +1,246 @@
 {
   "s01": {
-    "hash": "4ca8a7f4ae01c055",
+    "hash": "fbc605a018072a90",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "N is what the load needs. Everything after the N is what you can lose."
   },
   "s02": {
-    "hash": "fc4935077ccc8544",
+    "hash": "8caa6080d8b76f4f",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "That is all redundancy is: counting what you need, and counting your spares."
   },
   "s03": {
-    "hash": "8468c0cde5abeb61",
+    "hash": "f6781199a99ea161",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Let's count on an example site, then see how the count goes wrong."
   },
   "s04": {
-    "hash": "826f1f6b1fb95277",
+    "hash": "4923a9663ec430ca",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Start with the load. Say it needs three cooling units running, so N is three."
   },
   "s05": {
-    "hash": "9de3bc194da94c44",
+    "hash": "784ade8d20d52ab5",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "With exactly N, there is no margin. Lose one unit, to a failure or to maintenance, and the hall is short."
   },
   "s06": {
-    "hash": "a6f2560dda56eeb0",
+    "hash": "b0e1db8ab27d2693",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "So add one spare. That is N+1: four units installed where three are needed."
   },
   "s07": {
-    "hash": "016ef44dfbff5b20",
+    "hash": "bcaf4f93197929e1",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Now any one unit can fail, or come out for service, and the load never notices."
   },
   "s08": {
-    "hash": "151ba257dceb6621",
+    "hash": "aca2d69135134a24",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "But that spare shares the pipes, the bus and the controls with the rest. One shared part can still take all four down."
   },
   "s09": {
-    "hash": "61e3ae5b767cfe20",
+    "hash": "5551eb2a558c2453",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "2N goes further: two complete systems, side A and side B, each able to carry the whole load alone."
   },
   "s10": {
-    "hash": "497be77b8458e3bd",
+    "hash": "c56b590fa294e6fb",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Lose a unit, a pipe, or a whole side, and the other side carries on."
   },
   "s11": {
-    "hash": "47fc7e4e5f55989a",
+    "hash": "81a61143e94b2454",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Real sites mix these, and some share spares across blocks of equipment: distributed redundant and block redundant designs. Formal ratings come from published standards, so describe what you can count."
   },
   "s12": {
-    "hash": "ddfd6bdb4228e144",
+    "hash": "d249770851eebb59",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Now find them on a site. This is one example layout. Your site's own drawings are the authority."
   },
   "s13": {
-    "hash": "9dd39c9104013f15",
+    "hash": "c10f7defa85c7935",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Generators first. This load needs one, and there are two: N+1."
   },
   "s14": {
-    "hash": "3e9f5d26671f661b",
+    "hash": "008156520cf41167",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "The UPS is built twice, on side A and on side B. That is 2N, and it runs all the way to two power supplies in every server."
   },
   "s15": {
-    "hash": "67a9c58f62003c79",
+    "hash": "8fa8eb6c2a604661",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "In the plant, one chiller carries the load and a second stands ready: N+1 again."
   },
   "s16": {
-    "hash": "0f666a9718138b2e",
+    "hash": "446238ec1d60c0d2",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "The hall has six CRAHs, computer room air handlers, where five are enough. One spare, shared by the whole room."
   },
   "s17": {
-    "hash": "35df49cd73c3d2ef",
+    "hash": "b2a0434449b8accf",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "So one site can be 2N on power and N+1 on cooling. Always ask about each system separately."
   },
   "s18": {
-    "hash": "9275e36e737d575d",
+    "hash": "ab4c9f9da1fab7ad",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Here is the catch. Redundancy is a count, and maintenance changes the count."
   },
   "s19": {
-    "hash": "bfc540f0d1baa297",
+    "hash": "b8ef9d5089749bbe",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Normal running: two chillers, one needed. The plant is at N+1."
   },
   "s20": {
-    "hash": "300ede75274a6296",
+    "hash": "ee85743dd6024709",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Chiller 2 comes out for its yearly service. Nothing is wrong, but the plant is now at N."
   },
   "s21": {
-    "hash": "6f9ea691b880b593",
+    "hash": "b316132276f5bf0a",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Then chiller 1 trips. With the spare already apart, nothing is left to start."
   },
   "s22": {
-    "hash": "896fcb2d3c169588",
+    "hash": "d14bff6672428654",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "The hall lives on the cold water stored in its pipes and tank, typically for minutes, while the temperature climbs."
   },
   "s23": {
-    "hash": "0d9cc39784e31571",
+    "hash": "bab4f6ff6084e2e3",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "N+1 covers one unit out, for maintenance or for a failure. Not both at once."
   },
   "s24": {
-    "hash": "934c3993b0c04c2b",
+    "hash": "0fe4a8cd694aebf0",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "The second catch is load. In 2N, each side must be able to carry both halves."
   },
   "s25": {
-    "hash": "e8ce6f1b15296ef9",
+    "hash": "70c2ff230ee89d18",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "So each side normally runs below half of its rating. Lose side A, and side B doubles, and holds."
   },
   "s26": {
-    "hash": "ac15cf930d60e7e0",
+    "hash": "8244a155e15bbe45",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Let the load creep past half on each side, and the same failure overloads the survivor. The redundancy was only on the drawing."
   },
   "s27": {
-    "hash": "3107f7dc13012fd9",
+    "hash": "30a3341b5b28af00",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "And every server needs one cord on each side, or it goes down with its side."
   },
   "s28": {
-    "hash": "23c74ff77aaaf197",
+    "hash": "d63d3214b43cc3b2",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "So before any unit comes out of service, a technician answers four questions."
   },
   "s29": {
-    "hash": "ea43179003821f68",
+    "hash": "db464a230e2c09c2",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "One: what does the load need right now? That is N today, not on the day the site was built."
   },
   "s30": {
-    "hash": "1eb169c4620d57c8",
+    "hash": "da283749d5ee881e",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Two: what is really available? A unit in alarm, or one left out of automatic, does not count."
   },
   "s31": {
-    "hash": "bfd653792176ec66",
+    "hash": "3842e3dbed2f8e98",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Three: what will the site be at while this unit is out?"
   },
   "s32": {
-    "hash": "d18ec4c56f970bd4",
+    "hash": "e93d4e2b58bdcbf7",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Four: what would the next failure do, and how fast can this unit go back?"
   },
   "s33": {
-    "hash": "83c2f44dce9e3b26",
+    "hash": "dd6fad90ba9395f2",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "One line to keep for an interview."
   },
   "s34": {
-    "hash": "20370188012ec168",
+    "hash": "1072f47806755859",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Before you take a unit out, say what the site is at now, and what it will be at when you are done."
   },
   "s35": {
-    "hash": "a11aa946148442ff",
+    "hash": "be774ba8937af005",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Three questions. One: what does N stand for?"
   },
   "s36": {
-    "hash": "8f960a14d0689be9",
+    "hash": "b4ac5f25910f46f2",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "The number of units the load needs, with no spare."
   },
   "s37": {
-    "hash": "78b9ae67666a3c9a",
+    "hash": "361c1f22ecb3e5f1",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Two: a plant built N+1 has one unit out for service. What is it at now?"
   },
   "s38": {
-    "hash": "714cf6fcdc184f89",
+    "hash": "e00e549fc03a632f",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "N. One more failure, and it cannot carry the load."
   },
   "s39": {
-    "hash": "63672c2983d7002c",
+    "hash": "54f1943687516e00",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Three: in a 2N design, how heavily can each side be loaded?"
   },
   "s40": {
-    "hash": "5016fbe49dc02e6e",
+    "hash": "1ee2e8284c772158",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Below half of its rating, so one side can carry everything."
   },
   "s41": {
-    "hash": "b13b504338e3eae2",
+    "hash": "efcfadd995b99a26",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Next time: maintenance and MOPs, and how risky work is made boring."
