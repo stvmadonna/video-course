@@ -1,216 +1,216 @@
 {
   "s01": {
-    "hash": "bc8396374dd972d5",
+    "hash": "4042d272b3ccb603",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "The last hundred feet of the power path has more connections than all the rest of it. And every connection is a place to get hot."
   },
   "s02": {
-    "hash": "2d939de104266e4e",
+    "hash": "3f2c3ec94081114f",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "This is where a thermal camera, and the habit of comparing, earn their keep."
   },
   "s03": {
-    "hash": "bc198d78811a1e97",
+    "hash": "3854936de95afd76",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Follow the power in."
   },
   "s04": {
-    "hash": "f81f6b7961f85d8d",
+    "hash": "3dcb0001cbff2e30",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "The PDU, the power distribution unit, takes power from the UPS through an input breaker."
   },
   "s05": {
-    "hash": "3fcf6af4c5716182",
+    "hash": "4632693552cb16ef",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "A transformer steps it down to the voltage the servers use. That voltage differs from site to site, so read the nameplate."
   },
   "s06": {
-    "hash": "1c968a74f53fa8d6",
+    "hash": "03cfedf5900f38ab",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Output panels split it into many small circuits, each with its own breaker and its own current sensor."
   },
   "s07": {
-    "hash": "0345c75185736f86",
+    "hash": "0f6df68873ef18c3",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "From there, there are three common ways to reach a rack. The first is a whip, a flexible cable, straight from a panel."
   },
   "s08": {
-    "hash": "9213e1d77763d029",
+    "hash": "931af89afb0c7bc9",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "The second is a remote power panel, an RPP, set closer to the racks. The third is busway overhead, with a tap box plugged in for each rack."
   },
   "s09": {
-    "hash": "5f471a25a296a9ec",
+    "hash": "0895a8782421f4e1",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Every rack gets two feeds, A and B, by two separate paths. Each server has a power supply on each."
   },
   "s10": {
-    "hash": "c88ed01d54cd6344",
+    "hash": "75f150e8a021b2b2",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Lose side A, and the B supplies carry everything. Nothing switches."
   },
   "s11": {
-    "hash": "8dfbe088967a3bc4",
+    "hash": "31e1053daae9e5c4",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "But that only works if B has room. A typical rule of thumb: keep each circuit under forty percent of its breaker, so that doubling it stays under the eighty percent a breaker may carry continuously."
   },
   "s12": {
-    "hash": "84b5f2a5a912f9ac",
+    "hash": "ce4eb74c12991267",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "A circuit above that runs fine for months, then trips on the day the other side fails. So does a server with both cords plugged into the same side."
   },
   "s13": {
-    "hash": "3f3eda0c3d0e1fea",
+    "hash": "8883066c5c235a19",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Now the connections. Every lug, joint and plug is two pieces of metal pressed together."
   },
   "s14": {
-    "hash": "bbbd6fd45ad81d0f",
+    "hash": "398172b8f6842f22",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "If one works loose, it has more resistance. Current through resistance makes heat, and heat loosens it further."
   },
   "s15": {
-    "hash": "71731e84031c63e2",
+    "hash": "2cd852c1e5e21406",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Your eyes cannot see that. A thermal camera can, as long as the circuit is carrying load."
   },
   "s16": {
-    "hash": "ab12dd8b2cf3530b",
+    "hash": "d08b42a83042db88",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "And the reading that matters is not the temperature alone. It is the difference between one phase and its twins, which carry the same current."
   },
   "s17": {
-    "hash": "6c614e76870198d9",
+    "hash": "ce09b04dce223218",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "How big a difference calls for what action comes from the site's standard. So ask which one they use."
   },
   "s18": {
-    "hash": "1d18f30d02a9612c",
+    "hash": "4e5ce29f78aaa3f9",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "A finding gets a work order, a repair under a planned procedure with the power off, and a second scan under load to prove the fix."
   },
   "s19": {
-    "hash": "01d65839fbceb758",
+    "hash": "f4018f794a027ea8",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Between scans, the monitoring watches every circuit. The EPMS, the electrical power monitoring system, sees current, the load on each phase, and breaker positions."
   },
   "s20": {
-    "hash": "2777b677e2c02fe6",
+    "hash": "86d842e8e6a2d4ff",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "It catches phases drifting out of balance, as racks are added one circuit at a time."
   },
   "s21": {
-    "hash": "483a611c367ca0ac",
+    "hash": "e9e290af90ccbd40",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "What it cannot see is a loose joint. A hot lug carries normal current, right up until it fails."
   },
   "s22": {
-    "hash": "57f950918978c970",
+    "hash": "992f70d21d288738",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "And monitoring can mislead. A sensor drifts, or a value freezes when the network drops, so check a second source before you trust a number."
   },
   "s23": {
-    "hash": "0afea07fc5f45f39",
+    "hash": "cae23d238a1e7ab3",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "So what does a technician check? Four things."
   },
   "s24": {
-    "hash": "e46783e28317b56a",
+    "hash": "3bcf199675bd2094",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Infrared scans under load, with every finding compared against its twins and scanned again after the repair."
   },
   "s25": {
-    "hash": "6f42d4a6671f924e",
+    "hash": "9bd8364482868c79",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Torque marks on bolted joints: a paint line that shows if a bolt has moved."
   },
   "s26": {
-    "hash": "1aacff7e5306cb82",
+    "hash": "aa2962eefbc38b0e",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Panel schedules against the labels, because a wrong label opens the wrong breaker."
   },
   "s27": {
-    "hash": "8e206461b1e395dc",
+    "hash": "740e6d28cdd9cd1d",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "And phase balance and branch loading, from the monitoring reports."
   },
   "s28": {
-    "hash": "83c2f44dce9e3b26",
+    "hash": "dd6fad90ba9395f2",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "One line to keep for an interview."
   },
   "s29": {
-    "hash": "a980594dff266920",
+    "hash": "06d31cb7a3b0f723",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Compare a connection with its twins on the other phases. The odd one out is the finding."
   },
   "s30": {
-    "hash": "c35dddc5e8be3e95",
+    "hash": "062674b638dc3796",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Three questions. One: why keep each rack circuit under about forty percent of its breaker?"
   },
   "s31": {
-    "hash": "272c6c00b4bfa918",
+    "hash": "f09deb5097645b30",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "So that when the other side is lost, it doubles and still stays under eighty."
   },
   "s32": {
-    "hash": "6caada22d0f43cfc",
+    "hash": "ea25bdd63b81982c",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Two: why does an infrared scan have to be done under load?"
   },
   "s33": {
-    "hash": "25ce3d17a19e790c",
+    "hash": "74a7ae09a2041d0c",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Because a loose joint only heats when current flows through it."
   },
   "s34": {
-    "hash": "c81607f0e2e1ff87",
+    "hash": "bd12a0b18c3fa46f",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Three: what can the monitoring not see?"
   },
   "s35": {
-    "hash": "eec0161bdbee3f58",
+    "hash": "c6fad348db514645",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "A loose connection. It carries normal current until it fails."
   },
   "s36": {
-    "hash": "304129d24568ed12",
+    "hash": "75bc02c70b1758f0",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Next time: chilled water and chillers."
