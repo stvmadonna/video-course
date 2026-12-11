@@ -1,246 +1,246 @@
 {
   "s01": {
-    "hash": "d37a3e7be2589fc5",
+    "hash": "ce6cee99e3bc14d0",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "A control loop does one thing, forever. It measures, it compares, and it corrects."
   },
   "s02": {
-    "hash": "f7dcfd66e39e7a45",
+    "hash": "3019915c7217ec7e",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Most controls problems are one of six ways that goes wrong. Each leaves its own fingerprint on a trend."
   },
   "s03": {
-    "hash": "87e70be793bf4a21",
+    "hash": "7ec751486fd8cae9",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Here is one loop, on a CRAH, a computer room air handler. A sensor measures the air it supplies to the hall."
   },
   "s04": {
-    "hash": "9778c4e873dacd66",
+    "hash": "8739562e7a704e20",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "The controller compares that reading with the setpoint. The difference is called the error."
   },
   "s05": {
-    "hash": "b25f4de06c192006",
+    "hash": "9aaee072122529d1",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "It turns the error into an output, from zero to a hundred percent, and the output moves the chilled water valve."
   },
   "s06": {
-    "hash": "759e2084cc1a5603",
+    "hash": "96db0af74e95e661",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "More water through the coil cools the air, the sensor sees it, and round it goes. Some sites control on return air instead."
   },
   "s07": {
-    "hash": "bdf6113dfae39e01",
+    "hash": "3a67fa23b857d694",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "The arithmetic inside is called PID, after its three parts."
   },
   "s08": {
-    "hash": "466c675163fd4feb",
+    "hash": "1eb42dfba7301442",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "P, proportional, pushes in proportion to the error right now. Alone, it settles a little off target."
   },
   "s09": {
-    "hash": "0322e0421819def9",
+    "hash": "d0e945c33db44538",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "I, integral, adds up the error over time, and keeps pushing until it is gone."
   },
   "s10": {
-    "hash": "67a176f28a1a812c",
+    "hash": "ca06ce54cac33778",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "D, derivative, reacts to how fast the error is changing. It amplifies sensor noise, so most heating and cooling loops leave it off."
   },
   "s11": {
-    "hash": "8447838edd21436b",
+    "hash": "5a3a232c21667f59",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "On a trend, a loop that hunts swings up and down and never settles. Too much gain, or a sticking valve."
   },
   "s12": {
-    "hash": "8c3c4e94d9600b0f",
+    "hash": "ab6563e71a11f98c",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "A sluggish loop takes many minutes to come back after a change. Its gains are too low."
   },
   "s13": {
-    "hash": "5b388c99e9568807",
+    "hash": "f892c99f4807e125",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "A well tuned loop takes one bump and settles. Trend three things together: the setpoint, the measured value and the output."
   },
   "s14": {
-    "hash": "0fa3c9397a0da305",
+    "hash": "21cb3baa8248d194",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Now the six faults, and the fingerprint each one leaves."
   },
   "s15": {
-    "hash": "395d0d73f19066f3",
+    "hash": "8446b87d2de969f0",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "One, a stuck actuator. The command moves. The feedback and the process do not."
   },
   "s16": {
-    "hash": "6359fd5d3d31b5af",
+    "hash": "8dbaa8cb63e5df1f",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Confirm it: stroke the valve from zero to a hundred percent and watch it. Check its power, its linkage and its manual release."
   },
   "s17": {
-    "hash": "6bcae27a055e50a4",
+    "hash": "ce82e953754acdc4",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Two, a drifted sensor. The loop looks perfect: the reading sits on setpoint. But the hall disagrees, and the valve sits somewhere unusual."
   },
   "s18": {
-    "hash": "c454bbd7e448c71e",
+    "hash": "49c714a3dd221e1c",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Confirm it with a calibrated reference beside the sensor."
   },
   "s19": {
-    "hash": "d8f54934d99049d7",
+    "hash": "4e187e94a1013a63",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Three, communication loss. Every point from one controller goes perfectly flat at the same moment. Other controllers keep moving."
   },
   "s20": {
-    "hash": "85638532965d67af",
+    "hash": "afc0c58383b87109",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Confirm it by the last update time, the controller's heartbeat, the network path and power to the panel."
   },
   "s21": {
-    "hash": "1cd09fd64e50fe69",
+    "hash": "06bf00243e34cf8b",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Four, an override left in the priority array. The program's output and the command disagree. The feedback follows the command."
   },
   "s22": {
-    "hash": "fffdc9e36ed20d55",
+    "hash": "264161e7a028b1e3",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Confirm it by reading the priority array."
   },
   "s23": {
-    "hash": "e843af69522594bd",
+    "hash": "b87b867496c90de4",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Five, a Hand-Off-Auto switch left in Hand. Speed command and speed feedback disagree, and the feedback is a fixed value. The loop quietly compensates."
   },
   "s24": {
-    "hash": "dc7effdee5133141",
+    "hash": "8178d72541dd40f8",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Confirm it at the drive's keypad or the switch position, on site."
   },
   "s25": {
-    "hash": "846d9f83d30953e9",
+    "hash": "5dcc0e1a62e72325",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Six, bad scaling. The reading is wrong by a factor from the moment of a change. The raw signal is healthy."
   },
   "s26": {
-    "hash": "c098a66d44bcec94",
+    "hash": "6359477fc1e61ab8",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Confirm it by comparing the raw signal, and the range printed on the transmitter, with the range set on the input."
   },
   "s27": {
-    "hash": "487204b3ab475f54",
+    "hash": "48e0c98a1267c013",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Notice how many of these the loop hides. A loop will do whatever it takes to make its own sensor read setpoint."
   },
   "s28": {
-    "hash": "55f35ce9f1e4bc08",
+    "hash": "f1d0463ac5babed1",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "So work in a fixed order. First, is it real? Find a second source: a neighbouring sensor, the unit's own display, or a person with a meter."
   },
   "s29": {
-    "hash": "f54ff7f24b1ac147",
+    "hash": "2f0f7b9041f0ad0c",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Second, is it the sensor? Put a calibrated reference beside it, and check the raw signal against its range."
   },
   "s30": {
-    "hash": "b9c95a273241ca7e",
+    "hash": "291bdd3f3ac975d2",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Third, is it the output? Compare command with feedback: what was asked for, and what happened."
   },
   "s31": {
-    "hash": "ae15599bc94a5a4e",
+    "hash": "011e16c4ee68bcec",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Last, is it the logic? Read the priority array, and ask what changed. Any test on live equipment follows the site's procedure."
   },
   "s32": {
-    "hash": "83c2f44dce9e3b26",
+    "hash": "dd6fad90ba9395f2",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "One line to keep for an interview."
   },
   "s33": {
-    "hash": "ba2c7e4547d90377",
+    "hash": "bc550da291d50d46",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Prove the sensor, then the actuator, then the logic. In that order."
   },
   "s34": {
-    "hash": "3a6a816329c7d9ea",
+    "hash": "b7b7f64515937005",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Three questions. On a trend, how do you tell a loop that hunts from one that is sluggish?"
   },
   "s35": {
-    "hash": "448440d59eb254f8",
+    "hash": "1e4abd355c57b66b",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Hunting swings and never settles. Sluggish takes many minutes to come back."
   },
   "s36": {
-    "hash": "7c3861d43a23444a",
+    "hash": "8284219844da3a6f",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "The command moves, but the feedback and the process do not. Which fault is it?"
   },
   "s37": {
-    "hash": "070fc4e26355946e",
+    "hash": "38fa4a23c5c2f35c",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "A stuck actuator. Stroke the valve and watch it."
   },
   "s38": {
-    "hash": "0c58a3fe47245716",
+    "hash": "3d4a184ac14fe189",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "The reading sits on setpoint, but the hall disagrees. What do you suspect?"
   },
   "s39": {
-    "hash": "e2da7a641d7391d2",
+    "hash": "782e0eac12165e40",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "A drifted sensor. Check it with a calibrated reference beside it."
   },
   "s40": {
-    "hash": "a926546cb571608b",
+    "hash": "a32a5b6204d1230f",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "That was the last episode. Fourteen episodes, from the utility line to the control loop."
   },
   "s41": {
-    "hash": "89d18b31ae7d7d86",
+    "hash": "77594588f771d709",
     "provider": "azure",
     "voice": "en-US-AndrewNeural",
     "text": "Power, cooling, operations and controls. The one lines and the recap questions are your revision set."
